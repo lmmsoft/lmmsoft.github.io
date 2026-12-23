@@ -8,6 +8,6 @@ permalink: /guestbook/
 ## 你好，欢迎在这里给我留言 :)
 > On the way to freedom.
 
-If you are unable to see message box by DISQUS, it is blocked :(
+Comments are powered by GitHub Discussions. Sign in with GitHub to leave a message.
 
-如果你看不到下面的DISQUS留言框，说明你需要科学上网啦~
+留言采用 GitHub Discussions，登录 GitHub 账号即可参与讨论。
