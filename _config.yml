@@ -13,7 +13,6 @@ locale: en_US
 ### Personal info and site tools info:
 twitter_username: lmm333
 github_username: lmmsoft
-disqus_shortname: lmm333
 linkedin_username: lmm333
 favicon: "/images/favicon.ico"
 aboutme: Hi, 我叫明明，职业是程序员，现从事研发效能、工程效率、DevOps、CICD方向的研发。业余爱好运动，主要玩铁人三项，越野和潜水~. # these are shown on aboutme-sidebar.
