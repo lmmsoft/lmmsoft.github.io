@@ -13,13 +13,24 @@ locale: en_US
 ### Personal info and site tools info:
 twitter_username: lmm333
 github_username: lmmsoft
-disqus_shortname: lmm333
 linkedin_username: lmm333
 favicon: "/images/favicon.ico"
 aboutme: Hi, 我叫明明，职业是程序员，现从事研发效能、工程效率、DevOps、CICD方向的研发。业余爱好运动，主要玩铁人三项，越野和潜水~. # these are shown on aboutme-sidebar.
 aboutme_photo: "/images/1-head-draw.jpeg" # your photo.
 google_analytics: G-EZY69CH7QW # put YOUR key here to enable tracking! (blank to disable) # 已改用 GA4 https://github.com/jekyll/minima/issues/555
 
+
+# Giscus 评论配置：https://giscus.app/
+# 在合并迁移 PR 前，从 Giscus 配置页获取真实 repo_id 和 category_id。
+giscus:
+  enabled: true
+  repo: "lmmsoft/lmmsoft.github.io"
+  repo_id: ""
+  category: "Announcements"
+  category_id: ""
+  mapping: "pathname"
+  theme: "light"
+  lang: "zh-CN"
 
 ### your Blogroll info, only name can be shown on the page.
 

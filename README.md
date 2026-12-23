@@ -16,6 +16,26 @@ Mingming's blog powered by Jekyll on Github, base on theme [Freshman21](http://g
 - 有已发布游记且能确认实际出行日期时，必须补充行程并添加 `travel_id`。没有文章的已完成行程，只要日期、城市和旅行性质能够确认，也可以展示。
 - 外部私人记录只能作为人工审核的候选来源，不得在仓库文档中记录其本地路径，也不得在构建时读取。未来行程、住宿、家庭住址、交通班次等隐私信息不得自动发布。
 
+
+## 评论系统（Giscus）
+
+博客文章和启用 `comments: yes` 的独立页面（包括留言簿）共用 `_includes/comments.html`。Disqus 嵌入及广告加载已移除。
+
+### 首次配置
+
+1. 在 [GitHub 仓库设置](https://github.com/lmmsoft/lmmsoft.github.io/settings) 的 Features 中启用 Discussions，或者使用已登录的 GitHub CLI：`gh repo edit lmmsoft/lmmsoft.github.io --enable-discussions`。
+2. 从 [Giscus GitHub App](https://github.com/apps/giscus) 安装应用，仅授权 `lmmsoft/lmmsoft.github.io` 仓库。
+3. 在 [Giscus 配置页](https://giscus.app/zh-CN) 输入仓库，选择 Announcements 分类（推荐类型为 Announcement），按 pathname 匹配、启用 strict matching，并获取生成的 `data-repo-id` 和 `data-category-id`。
+4. 把两个实际 ID 填入 `_config.yml` 中的 `giscus.repo_id` 和 `giscus.category_id`。如果选用其他分类，同步填写 `giscus.category`。这些 ID 并非密钥。缺失任一 ID 时不会加载 Giscus，页面会提示正在迁移；配置齐全前不要合并迁移 PR。
+5. 运行 `bundle exec jekyll build` 与 `bundle exec jekyll doctor`，预览文章和 `/guestbook/`；确认新评论与回复正常，且无 Disqus/Taboola 相关网络请求。访客需登录 GitHub 账号留言。设置 `giscus.enabled: false` 可临时关闭评论。
+
+### 历史评论备份与迁移
+
+- 合并前，在 [Disqus 管理后台的导出页](https://lmm333.disqus.com/admin/discussions/export/) 申请 XML 备份，等待并下载官方发送的导出链接。参考 [Disqus Comments Export](https://help.disqus.com/en/articles/1717164-comments-export)。
+- 导出文件可能包含邮箱、IP 等非公开字段，必须私下保存并限制访问，切勿提交到公开仓库。
+- Giscus 不会自动导入历史评论。建议先核对导出的 thread URL、当前 permalink、旧域名和重复线程，保留原始作者显示名、时间以及回复关系。若后续导入 GitHub Discussions，应明确标注为历史导入，不能冒充原评论者；strict matching 还需要按 [Giscus 进阶文档](https://github.com/giscus/giscus/blob/main/ADVANCED-USAGE.md) 写入匹配的哈希。
+- 本次迁移不删除 Disqus 账号、站点或其远程数据。历史评论暂不在新组件中显示；在取得并审阅备份后，另行实施历史评论归档或迁移。
+
 ## Local Debug in Docker
 总是 jekyll build 失败，记录下过程和相关资料，未来再说
 - https://hub.docker.com/r/jekyll/jekyll/tags
