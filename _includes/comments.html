@@ -1,10 +1,14 @@
 {% if site.giscus.enabled %}
-  {% if site.giscus.repo != blank and site.giscus.repo_id != blank and site.giscus.category != blank and site.giscus.category_id != blank %}
+  {% assign giscus_repo = site.giscus.repo | default: '' | strip %}
+  {% assign giscus_repo_id = site.giscus.repo_id | default: '' | strip %}
+  {% assign giscus_category = site.giscus.category | default: '' | strip %}
+  {% assign giscus_category_id = site.giscus.category_id | default: '' | strip %}
+  {% if giscus_repo != '' and giscus_repo_id != '' and giscus_category != '' and giscus_category_id != '' %}
     <script src="https://giscus.app/client.js"
-            data-repo="{{ site.giscus.repo | escape }}"
-            data-repo-id="{{ site.giscus.repo_id | escape }}"
-            data-category="{{ site.giscus.category | escape }}"
-            data-category-id="{{ site.giscus.category_id | escape }}"
+            data-repo="{{ giscus_repo | escape }}"
+            data-repo-id="{{ giscus_repo_id | escape }}"
+            data-category="{{ giscus_category | escape }}"
+            data-category-id="{{ giscus_category_id | escape }}"
             data-mapping="{{ site.giscus.mapping | default: 'pathname' | escape }}"
             data-strict="1"
             data-reactions-enabled="1"
