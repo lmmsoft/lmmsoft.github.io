@@ -1,0 +1,39 @@
+name: Validate Jekyll pull requests
+
+on:
+  pull_request:
+    branches:
+      - master
+      - jekyll
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+          bundler: '2.4.19'
+          bundler-cache: true
+      - name: Build Jekyll
+        run: bundle exec jekyll build
+        env:
+          JEKYLL_ENV: production
+      - name: Health check
+        run: bundle exec jekyll doctor
+      - name: Verify comment migration
+        run: |
+          ruby -ryaml -e '
+            config = YAML.load_file("_config.yml")
+            giscus = config.fetch("giscus", {})
+            enabled = giscus["enabled"] && %w[repo repo_id category category_id].all? { |key| !giscus[key].to_s.strip.empty? }
+            page = File.read("_site/guestbook/index.html")
+            abort "Disqus embed found in guestbook" if page.include?("disqus_thread") || page.match?(%r{disqus\.com/embed\.js|taboola\.com})
+            abort "Unexpected Giscus embed state" unless page.include?("https://giscus.app/client.js") == !!enabled
+          '
