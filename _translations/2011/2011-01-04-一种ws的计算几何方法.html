@@ -1,0 +1,13 @@
+---
+title: "A Sneaky Computational Geometry Trick"
+date: 2011-01-04 11:51:00 +0800
+published: true
+comments: true
+category: acm比赛
+moveForm: baidu_qing
+layout: post
+lang: en
+locale: en
+translation_of: '_posts/2011/2011-01-04-一种ws的计算几何方法.html'
+---
+<div> <p>http://poj.org/problem?id=3737</p><p>Given the surface area of a cone (including the circular base), find its maximum volume and print the height and radius.</p><p>&nbsp;</p><p>The usual approach:</p><p>Derive the formulas:</p><p>S=pi*r*l + pi*r*r</p><p>&nbsp;l=sqrt(r*r+h*h)，</p><p>Combining them gives r^2 = s*s/(pi*pi*h*h+2*pi*s).</p><p>&nbsp;V=(1/3)*pi*r*r*h，</p><p>Substitute for r^2, differentiate, and set the first derivative to zero.</p><p>That gives h=sqrt(2*s/pi).</p><p>&nbsp;r=sqrt(s*s/(pi*pi*h*h+2*pi*s))&nbsp;</p><p>Substitute h into the expression for r to get r=sqrt(s/pi/4).</p><p>v=(1.0/3.0)*(s*s)*h/(pi*h*h+2*s)</p><p>&nbsp;</p><p>Another approach:</p><p>Use binary search to solve f'(x)=0 directly.</p><p>left=0.0right=sqrt(s/2pi)...</p><p><br /></p><p>The sneaky approach:</p><p>First brute-force a fairly accurate answer for the sample in Excel (ternary search):</p><p>v=10.9254843059207</p><p>&nbsp;h=4.37019320246246</p><p>&nbsp;s=1.5450969&nbsp;</p><p>&nbsp;Suppose the input is d*d times the sample value (in other words, scale the sample uniformly by a factor of d).</p><p>&nbsp;v'=v*d*d*d</p><p>&nbsp;h'=h*d</p><p>&nbsp;s'=s*d&nbsp;</p><p>&nbsp;So if you forget the differentiation formulas in a contest, you can always pull a stunt like this ^_^</p><p>&nbsp;</p><p>P.S. Maybe it only works because the input range is small (1 ≤ <i>S</i> ≤ 10000) and the output precision requirement is low (0.01).</p><p>&nbsp;</p><p>Things to watch for:</p><p>1. The safe bet for pi is #define PI acos(double(-1)). Someone got AC using 15 digits of pi.</p><p>2. Changing %.2f to %.2lf in printf might get you AC.</p><p>3. With %.2lf I got WA in g++ but AC in c++.</p><p>With %.2f I got AC in both g++ and c++.</p><p>&nbsp;</p><p></p> </div>

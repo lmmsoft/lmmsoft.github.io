@@ -1,8 +1,8 @@
 <div class="sidebar-module">
-  <h4>{{ site.locales[site.default_locale].Recent_Posts }}</h4>
-  {% for post in site.posts limit:5 %}
+  <h4>{{ labels.Recent_Posts }}</h4>
+  {% for post in language_posts limit:5 %}
   <li>
-  <a href="{{ site.baseurl }}{{ post.url }}" title="{{ post.title }}" rel="bookmark">{{ post.title }}</a>
+  <a href="{{ site.baseurl }}{{ post.url }}" title="{{ post.title | escape }}" rel="bookmark">{{ post.title | escape }}</a>
   </li>
   {% endfor %}
 </div>

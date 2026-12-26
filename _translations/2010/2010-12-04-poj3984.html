@@ -1,0 +1,13 @@
+---
+title: "POJ 3984"
+date: 2010-12-04 05:50:00 +0800
+published: true
+comments: true
+category: acm比赛
+moveForm: baidu_qing
+layout: post
+lang: en
+locale: en
+translation_of: '_posts/2010/2010-12-04-poj3984.html'
+---
+<div> <p>Problem two in the Dingqian Cup finals. A simple BFS. The catch is that we can’t use the STL with GCC here, so we have to write our own queue.</p><p>With comments:</p><p> </p><p></p><p>#include &lt;stdio.h&gt;<br />#include &lt;stdlib.h&gt;<br />int mm[5][5];<br />int dir[4][2]={ {0,1},{0,-1},{1,0},{-1,0}};</p><p> </p><p></p><p>typedef struct<br />{<br />int x,y;// coordinates<br />int pre;// previous node<br />}node ;</p><p>node que[10005];<br />int vs[5][5];// mark visited cells</p><p><br />int judge(node a)<br />{<br />if(a.x&lt;0||a.y&lt;0||a.x&gt;=5||a.y&gt;=5)return 0; // return 0 if out of bounds<br />if(mm[a.x][a.y]==1)return 0;// wall<br />return 1;<br />}</p><p><br />void dfs(node a)// this is actually the output routine<br />{<br />if(a.pre==-1)return ;// base case (found the starting point)<br />else dfs(que[a.pre]);<br />printf(&quot;(%d, %d)\n&quot;,a.x,a.y);// print in order from the second node on, remembering the space in the middle<br />}</p><p><br />int work()// breadth-first search<br />{<br />int i;<br />node t1,t2;<br />memset(vs,0,sizeof(vs));// I doubt this matters<br />int sp,head;// sp marks the tail, head marks the front<br />// initialize the upper-left corner<br />que[0].x=0;<br />que[0].y=0;<br />que[0].pre=-1;<br />vs[0][0]=1;<br />head=0;<br />sp=1;<br />while(head&lt;sp)<br />{<br />&nbsp;&nbsp;  t1=que[head];// dequeue the front element<br />&nbsp;&nbsp;  head++;// advance the front index by 1<br />&nbsp;&nbsp;  if(t1.x==4&amp;&amp;t1.y==4)break;// found it, exit<br />&nbsp;&nbsp;  t2=t1;<br />&nbsp;&nbsp;  for(i=0;i&lt;4;i++)// try all four directions<br />&nbsp;&nbsp;  {<br />&nbsp;&nbsp;&nbsp;  t2.x+=dir[i][0];<br />&nbsp;&nbsp;&nbsp;  t2.y+=dir[i][1];<br />&nbsp;&nbsp;&nbsp;  if(judge(t2) &amp;&amp; vs[t2.x][t2.y]==0)// vs tracks visited cells<br />&nbsp;&nbsp;&nbsp;  {<br />&nbsp;&nbsp;&nbsp;&nbsp;  t2.pre=head-1;// record the previous node (its index in que)<br />&nbsp;&nbsp;&nbsp;&nbsp;  que[sp++]=t2;// enqueue<br />&nbsp;&nbsp;&nbsp;&nbsp;  vs[t2.x][t2.y]=1;// mark as visited<br />&nbsp;&nbsp;&nbsp;  }<br />&nbsp;&nbsp;  }<br />}<br />dfs(t1);<br />return 0;<br />}<br />int main ()<br />{<br />int i,j;<br />for(i=0;i&lt;5;i++)<br />{<br />&nbsp;&nbsp;  for(j=0;j&lt;5;j++)scanf(&quot;%d&quot;,&amp;mm[i][j]);<br />&nbsp;&nbsp;<br />}<br />printf(&quot;(0, 0)\n&quot;);<br />work();<br />return 0;<br />}<br /></p> </div>

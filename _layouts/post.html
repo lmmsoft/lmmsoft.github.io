@@ -1,43 +1,43 @@
 ---
 layout: default
 ---
+{% include i18n.html %}
+
 <div class="post" itemscope itemtype="http://schema.org/BlogPosting">
 
   <header class="post-header">
-    <h1 itemprop="name" class="post-title">{{ page.title }}</h1>
+    <h1 itemprop="name" class="post-title">{{ page.title | escape }}</h1>
     <meta itemprop="keywords" content="{{ page.tags | join: ',' }}" />
     <p class="post-meta">
 
-    {{ site.locales[site.default_locale].PostedInCategories }}
+    {{ labels.PostedInCategories }}
     {% for cat in page.categories %}
-    <a href="{{site.baseurl}}/category/#{{ cat }}">{{ cat }}</a>{% unless page.categories.last == cat %}, {% endunless %}
+    <a href="{{site.baseurl}}{{ language_prefix }}/category/#{{ cat }}">{{ cat | taxonomy_label: current_lang }}</a>{% unless page.categories.last == cat %}, {% endunless %}
     {% endfor %}
 
     {% if page.tags != empty %}
-    {{ site.locales[site.default_locale].Taggedwith }}
+    {{ labels.Taggedwith }}
     {% for tag in page.tags %}
-    <a href="{{ site.baseurl }}/tags/#{{ tag }}" title="{{ tag }}">{{ tag }}</a>{% unless page.tags.last == tag %}, {% endunless %}
+    <a href="{{ site.baseurl }}{{ language_prefix }}/tags/#{{ tag }}" title="{{ tag | taxonomy_label: current_lang | escape }}">{{ tag | taxonomy_label: current_lang }}</a>{% unless page.tags.last == tag %}, {% endunless %}
     {% endfor %}
     {% endif %}
 
     <time itemprop="datePublished" datetime="{{ page.date | date: '%Y-%m-%d' }}">
-    {{ site.locales[site.default_locale].PostDate }}{{ page.date | date: "%Y-%m-%d" }}
+    {{ labels.PostDate }}{{ page.date | date: "%Y-%m-%d" }}
     </time>
 
-    | 本文 {{ page.content | strip_html | strip_newlines | remove: " " | size }} 字
-
-    | 阅读全文约需 {{ page.content | strip_html | strip_newlines | remove: " " | size | divided_by: 350 | plus: 1 }} 分钟
+    {% include reading-time.html post=page %}
 
     </p>
   </header>
 
   <article class="post-content" itemprop="articleBody">
-    {{ content }}
+    {{ content | translated_links: current_lang }}
   </article>
   <hr />
 </div>
 
-<h5><span id="busuanzi_container_page_pv" style='display:none'>本文总阅读量<span id="busuanzi_value_page_pv"></span>次</span></h5>
+<h5><span id="busuanzi_container_page_pv" style='display:none'>{% if current_lang == 'en' %}Views: {% else %}本文总阅读量{% endif %}<span id="busuanzi_value_page_pv"></span>{% unless current_lang == 'en' %}次{% endunless %}</span></h5>
 
 {% include page_pagination.html%}
 {% include comments.html %}

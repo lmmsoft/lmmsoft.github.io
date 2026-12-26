@@ -1,0 +1,13 @@
+---
+title: "A Few Details About Setting Up NetBeans for C++ on Windows"
+date: 2010-12-21 14:49:00 +0800
+published: true
+comments: true
+category: acm比赛
+moveForm: baidu_qing
+layout: post
+lang: en
+locale: en
+translation_of: '_posts/2010/2010-12-21-windows下配置netbeans   C++的几点细节.html'
+---
+<div> <p>A Few Details About Setting Up NetBeans for C++ on Windows</p><p>I’ve set up several machines running Windows XP and Windows 7 lately. Even following the tutorials online, I kept running into problems that took ages to sort out. Here are a few things to try if you get stuck.</p><p>(I’ll skip the full instructions. They’re all over the web.)</p><p>1. Be sure to set the system PATH variable. Even if NetBeans points to the right bin directory, it won’t work without this. Add MinGW’s bin directory to PATH, and preferably MSYS’s as well. This was the last bug I fixed when helping someone set up a machine yesterday.</p><p>2. Don’t install MinGW or MSYS under Program Files. The space in the path sometimes causes problems.</p><p>3. You need the MSYS version of make, but the main path in NetBeans can point to MinGW. Just point make to the right executable. You don’t have to move it to MinGW’s bin folder.</p><p>4. Remember to change the default compiler and set the main project. It’s easy to waste hours puzzling over that one.</p><p>&nbsp;</p><p>That’s about it. It should work now.</p><p></p> </div>

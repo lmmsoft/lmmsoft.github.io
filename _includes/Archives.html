@@ -1,11 +1,11 @@
 <div class="sidebar-module">
-  <h4>{{ site.locales[site.default_locale].Archives }}</h4>
+  <h4>{{ labels.Archives }}</h4>
 
-  {% assign posts_by_year = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+  {% assign posts_by_year = language_posts | group_by_exp: "post", "post.date | date: '%Y'" %}
   
   {% for year in posts_by_year %}
     <li id="{{ year.name }}">
-      <a href="{{ site.baseurl }}/archives/#{{ year.name }}">
+      <a href="{{ site.baseurl }}{{ language_prefix }}/archives/#{{ year.name }}">
         {{ year.name }} ({{ year.items | size }})
       </a>
     </li>

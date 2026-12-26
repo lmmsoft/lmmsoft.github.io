@@ -74,7 +74,7 @@ document.addEventListener('DOMContentLoaded', function() {
     anchor.className = 'heading-anchor';
     anchor.href = '#' + heading.id;
     anchor.innerHTML = '#';
-    anchor.title = '链接到此章节';
+    anchor.title = document.documentElement.lang === 'en' ? 'Link to this section' : '链接到此章节';
     
     // 点击锚点时复制链接
     anchor.addEventListener('click', function(e) {
@@ -101,7 +101,7 @@ document.addEventListener('DOMContentLoaded', function() {
   function showCopySuccess() {
     var notice = document.createElement('div');
     notice.className = 'copy-success';
-    notice.textContent = '链接已复制到剪贴板';
+    notice.textContent = document.documentElement.lang === 'en' ? 'Link copied to clipboard' : '链接已复制到剪贴板';
     document.body.appendChild(notice);
     
     // 显示提示

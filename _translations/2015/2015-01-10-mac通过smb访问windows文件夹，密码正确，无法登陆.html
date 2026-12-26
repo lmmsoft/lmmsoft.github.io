@@ -1,0 +1,21 @@
+---
+title: "Can't Log In to a Windows Share from a Mac over SMB Even with the Right Password"
+categories:
+- 挨踢生涯
+tags: []
+published: true
+comments: true
+layout: post
+lang: en
+locale: en
+translation_of: '_posts/2015/2015-01-10-mac通过smb访问windows文件夹，密码正确，无法登陆.html'
+---
+<p>I cleaned the dust out of my Windows PC, plugged it back in and booted up. That afternoon I tried to access a shared folder on it from my Mac, as usual via Finder > Go > Connect to Server. To my surprise, the connection failed. The same password worked for a remote connection but failed over SMB.</p>
+
+<p>I retyped the Windows username and password. Still no luck. I was absolutely certain both were right, yet the Mac password dialog kept shaking at me.<br />
+Oddly enough, Remote Desktop and XBMC both worked fine while SMB failed. Out of ideas, I used Remote Desktop to change my Windows administrator password. Back in Finder, same problem.<br />
+I couldn't make head or tail of it. Ages on Google and Baidu turned up nothing.</p>
+
+<p>I went back into Windows via Remote Desktop and checked every setting I could think of. Nothing seemed wrong. Then I happened to notice a problem with the Windows automatic update notification in the lower right. The little flag had a red X on it. Following that clue, I discovered the PC's BIOS battery had died. When I unplugged the computer to clean it, the system clock had reset to the year 2000. I fixed the time, went back to the Mac and tried Finder > Go > Connect to Server again. Everything worked!</p>
+
+<p>Finally, here's Apple's official documentation, Mac OS X — How to connect to Windows file sharing (SMB) http://support.apple.com/zh-cn/HT1568 </p>

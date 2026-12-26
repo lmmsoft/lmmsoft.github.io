@@ -1,0 +1,15 @@
+{%- assign current_locale = page.locale | default: site.default_locale -%}
+{%- assign current_lang = page.lang | default: 'zh-CN' -%}
+{%- assign labels = site.locales[current_locale] -%}
+{%- assign language_prefix = '' -%}
+{%- assign language_posts = site.posts -%}
+{%- assign language_categories = site.categories -%}
+{%- assign language_tags = site.tags -%}
+{%- assign language_title = site.title -%}
+{%- if current_lang == 'en' -%}
+  {%- assign language_prefix = '/en' -%}
+  {%- assign language_posts = site.english_posts -%}
+  {%- assign language_categories = site.english_categories -%}
+  {%- assign language_tags = site.english_tags -%}
+  {%- assign language_title = site.english_title -%}
+{%- endif -%}

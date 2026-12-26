@@ -1,0 +1,49 @@
+{% include i18n.html %}
+
+
+<div class="home">
+  <div class="post" itemscope itemtype="http://schema.org/BlogPosting" >
+
+    {% for post in paginator.posts %}
+
+    <header class="post-header">
+      <h1 itemprop="name" class="post-title">
+        <a itemprop="url" class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title | escape }}</a>
+      </h1>
+      <meta itemprop="keywords" content="{{ post.tags | join: ',' }}" />
+      <p class="post-meta">
+      {{ labels.PostedInCategories }}
+
+      {% for cat in post.categories %}
+      <a href="{{site.baseurl}}{{ language_prefix }}/category/#{{ cat }}">{{ cat | taxonomy_label: current_lang }}</a>{% unless post.categories.last == cat%}, {% endunless %}
+      {% endfor %}
+
+      {% if post.tags != empty %}
+      {{ labels.Taggedwith }}
+      {% for tag in post.tags %}
+      <a href="{{ site.baseurl }}{{ language_prefix }}/tags/#{{ tag }}" title="{{ tag | taxonomy_label: current_lang | escape }}">{{ tag | taxonomy_label: current_lang }}</a>{% unless post.tags.last == tag %}, {% endunless %}
+      {% endfor %}
+      {% endif %}
+      <time itemprop="datePublished" datetime="{{ post.date | date: '%Y-%m-%d' }}">
+      {{ labels.PostDate }}{{ post.date | date: "%Y-%m-%d" }}
+      </time>
+
+    {% include reading-time.html post=post %}
+
+      </p>
+    </header>
+
+    <article class="post-content" itemprop="articleBody">
+      {% if post.content contains site.excerpt_separator %}
+      {{ post.excerpt | translated_links: current_lang }}
+      <p style="text-align: left"><a href="{{ post.url | prepend: site.baseurl }}">{{ labels.ReadMore }}</a></p>
+      {% else %}
+      {{ post.content | translated_links: current_lang }}
+      {% endif %}
+    </article>
+    <hr />
+
+    {% endfor %}
+
+  </div>
+</div>

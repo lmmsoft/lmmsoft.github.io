@@ -1,0 +1,61 @@
+---
+title: "CF 104 Div. 2 A — Some Beautiful Solutions"
+categories:
+- acm比赛
+tags: []
+published: true
+comments: true
+layout: post
+lang: en
+locale: en
+translation_of: '_posts/2012/2012-01-26-cf104-div2-a-几个漂亮的代码.html'
+---
+<p><pre>146A - Lucky Ticket</pre></p>
+
+<p>Given an n-digit number, print “YES” if every digit is 4 or 7 and the first half sums to the same value as the second half. Otherwise print “NO”.</p>
+
+<p>My code
+<pre class="brush:python">n=input()/2
+p=raw_input()
+for c in p:	# Look for digits other than 4 and 7
+    if c not in ["4","7"]:
+        print "NO"
+        exit()
+# Convert the input string to a list of integers and sum them
+if sum([int(c) for c in p[:n]])==sum([int(c) for c in p[n:]]):
+    print "YES"
+else:
+    print "NO"</pre>
+&nbsp;
+<pre>Here's someone else's code</pre>
+<pre class="brush:python">n = int(raw_input())
+s = raw_input()
+a = [ord(c)-ord('0') for c in s]	# Turn the string into a list of digits for easier processing
+ans = 1
+for i in a:
+        if i not in [4, 7]:
+                ans = 0
+                break
+else:
+        if sum(a[:n/2]) != sum(a[n/2:]):
+                ans = 0</pre></p>
+
+<p>print ['NO', 'YES'][ans]	# Simplify output with a list index
+&nbsp;
+<pre>I also saw some particularly elegant solutions.</pre>
+<pre class="brush:python">if set("47").issuperset(set(S)) and sum(map(int,S[:len(S)/2])) == sum(map(int,S[len(S)/2:])):
+    print "YES"
+else: print "NO"</pre>
+&nbsp;
+<pre>Check for digits other than 4 and 7 by testing whether the set of digits is a subset of the characters in "47".
+Use map(int,S) to turn a string into a list of integers for easy summation.</pre></p>
+
+<p>This one's the pick of the bunch.
+<pre class="brush:python">s=sorted	# Get a sorted list automatically
+n=input()
+z=raw_input()
+print"NYOE S"[set(z)&lt;=set("47")and s(2*s(z[:n//2]))==s(z)::2]</pre></p>
+
+<p>#set(z)&lt;=set("47")	Direct subset comparison<br />
+#s(2*s(z[:n//2]))==s(z)::2	Twice the sum of the first half
+&nbsp;</p>

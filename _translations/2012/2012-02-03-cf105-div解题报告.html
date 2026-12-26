@@ -1,0 +1,98 @@
+---
+title: "Codeforces Round 105 Div 2 Solutions"
+categories:
+- acm比赛
+tags: []
+published: true
+comments: true
+layout: post
+lang: en
+locale: en
+translation_of: '_posts/2012/2012-02-03-cf105-div解题报告.html'
+---
+<p>This contest exposed all sorts of problems. I really need to go over them afterward:</p>
+
+<p>&nbsp;</p>
+
+<p>A <a href="http://codeforces.com/problemset/problem/148/A">148A - Insomnia cure</a></p>
+
+<p>Brute force:
+<pre class="brush:python">k = [input() for i in xrange(4)]
+d = input()
+print len(set([j for i in k for j in range(1,d+1) if j%i==0]))</pre>
+&nbsp;</p>
+
+<p>B <a href="http://codeforces.com/problemset/problem/148/B">148B - Escape</a></p>
+
+<p>A simple calculation. During the contest I forgot that the dragon has to start out faster than the princess, so my solution failed the system tests.
+<!--more-->
+<pre class="brush:cpp">double eps = 0.00000001;</pre></p>
+
+<p>int main() {<br />
+    int vp, vd, t, f, c, n = 0;<br />
+    scanf("%d%d%d%d%d", &amp;vp, &amp;vd, &amp;t, &amp;f, &amp;c);<br />
+    if (vp &gt;= vd) {// If the dragon isn’t faster than the princess at the outset, it can never catch her. This cost me the system tests.<br />
+        puts("0");<br />
+        return 0;<br />
+    }<br />
+    // the princess’s head start<br />
+    double dis = t*vp;<br />
+    while (1) {<br />
+        // distance when the dragon catches the princess<br />
+        dis += dis / (vd - vp) * vp;<br />
+        if ((c - dis) &lt;=0)<br />
+            break;<br />
+        n++;<br />
+        // the princess’s distance after the dragon returns to the start and spends f units of time there<br />
+        dis += (dis / vd + f) * vp;<br />
+    }<br />
+    printf("%d\n", n);<br />
+    return 0;<br />
+}
+C. Fairly easy, but it takes some care. My code is a mess, so I’ll spare you.</p>
+
+<p>D. DP… still working on it.</p>
+
+<p>E. Grouped knapsack. Precompute the best value for each possible number of items in each group, then use the standard grouped knapsack template.
+<pre class="brush:cpp">const int MAXN = 128;
+const int MAXM = 10086;</pre></p>
+
+<p>int dp[MAXM], a[MAXN], Max[MAXN], Left[MAXN], Right[MAXN];</p>
+
+<p>int main() {<br />
+    int n, m, num, sum;<br />
+    scanf("%d%d", &amp;n, &amp;m);<br />
+    fill(dp, dp + m + 1, 0);<br />
+    sum = 0;<br />
+    for (int i = 0; i &lt; n; ++i) {<br />
+        scanf("%d", &amp;num);<br />
+        sum+=num;<br />
+        for (int i = 1; i &lt;= num; ++i) {<br />
+            scanf("%d", a + i);<br />
+        }</p>
+
+<p>        fill(Left, Left + num + 1, 0);<br />
+        fill(Right, Right + num + 1, 0);<br />
+        fill(Max, Max + num + 1, 0);</p>
+
+<p>        for (int i = 1; i &lt;= num; ++i) {// sums of i numbers from the left and from the right<br />
+            Left[i] = Left[i - 1] + a[i];<br />
+            Right[i] = Right[i - 1] + a[num - i + 1];<br />
+        }<br />
+        for (int i = 1; i &lt;= num; ++i) {<br />
+            for (int j = 0; j &lt;= i; ++j) {<br />
+                Max[i] = max(Max[i], Left[j] + Right[i - j]);<br />
+            }<br />
+        }<br />
+        // Max[i] now holds the precomputed maximum sum of i numbers</p>
+
+<p>        for (int V = m; V &gt;=0; --V) {// We could start V at min(m, sum), where sum is the number of values seen so far<br />
+            for (int i = min(num,V); i &gt;0 ; --i) {// i &lt;= V keeps the array access below in bounds, and the problem requires i &lt;= num<br />
+                dp[V] = max(dp[V], dp[V - i] + Max[i]);// i is also the amount of knapsack capacity used<br />
+            }<br />
+        }<br />
+    }<br />
+    printf("%d\n", dp[m]);<br />
+    return 0;<br />
+}
+&nbsp;</p>

@@ -1,10 +1,10 @@
 <footer class="site-footer">
 
-    <p>Copyright &copy; <a href="{{ site.baseurl }}/">{{site.title}}</a></p>
+    <p>Copyright &copy; <a href="{{ site.baseurl }}{{ language_prefix }}/">{{ language_title }}</a></p>
     <p>Powered by <a href="https://github.com/jekyll/jekyll">Jekyll</a> on <a href="https://github.com/lmmsoft/lmmsoft.github.io">Github</a>
 
     <p>
-        <span id="busuanzi_container_site_pv" style='display:none'>本站总访问量<span id="busuanzi_value_site_pv"></span>次</span>
-        <span id="busuanzi_container_site_uv" style='display:none'>访客数<span id="busuanzi_value_site_uv"></span>人次</span>
+        <span id="busuanzi_container_site_pv" style='display:none'>{% if current_lang == 'en' %}Total views: {% else %}本站总访问量{% endif %}<span id="busuanzi_value_site_pv"></span>{% unless current_lang == 'en' %}次{% endunless %}</span>
+        <span id="busuanzi_container_site_uv" style='display:none'>{% if current_lang == 'en' %}Visitors: {% else %}访客数{% endif %}<span id="busuanzi_value_site_uv"></span>{% unless current_lang == 'en' %}人次{% endunless %}</span>
     </p>
 </footer>

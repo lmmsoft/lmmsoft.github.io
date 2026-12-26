@@ -2,8 +2,10 @@
 
     <div class="wrapper">
 
-        <h1 class="site-title"><a href="{{ site.baseurl }}/">{{ site.title }}</a></h1>
+        <h1 class="site-title"><a href="{{ language_prefix | append: '/' | relative_url }}">{{ language_title }}</a></h1>
         <h3 class="site-meta">{{ site.tagline }}</h3>
+
+        {% include language-switch.html %}
 
         <nav class="site-nav">
             <a href="#" class="menu-icon">
@@ -14,21 +16,15 @@
                 </svg>
             </a>
             <div class="trigger">
-                {% assign nav_order = "/,/about/,/archives/,/category/,/tags/,/guestbook/,/list/,/travel/,/feed.xml,/running_page/" | split: "," %}
-                {% for nav_target in nav_order %}
-                  {% for page in site.pages %}
-                    {% assign nav_href = page.nav_url | default: page.url %}
-                    {% if page.title and nav_href == nav_target %}
-                      <a class="page-link" href="{{ nav_href | prepend: site.baseurl }}">{{ page.title | replace: page.title, site.locales[site.default_locale][page.title] }}</a>
-                    {% endif %}
-                  {% endfor %}
+                {% assign nav_order = 'Home:/,About:/about/,Archives:/archives/,Categories:/category/,Tags:/tags/,Guestbook:/guestbook/,List:/list/,Travel:/travel/,Subscribe:/feed.xml' | split: ',' %}
+                {% for item in nav_order %}
+                  {% assign target = item | split: ':' %}
+                  {% assign key = target.first %}
+                  <a class="page-link" href="{{ target.last | prepend: language_prefix | relative_url }}">{{ labels[key] }}</a>
                 {% endfor %}
-
-
                 {% for link in site.header_link %}
-                    <a class="page-link" target="_blank" href="{{ link.href | prepend: site.baseurl }}">{{ link.name | replace: link.name, site.locales[site.default_locale][link.name] }}</a>
+                  <a class="page-link" target="_blank" rel="noopener" href="{{ link.href }}">{{ labels[link.name] | default: link.name }}</a>
                 {% endfor %}
-
             </div>
         </nav>
 

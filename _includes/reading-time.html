@@ -1,0 +1,7 @@
+{% if current_lang == 'en' %}
+  {% assign word_count = include.post.content | strip_html | number_of_words %}
+  | {{ word_count }} words | {{ word_count | divided_by: 200 | plus: 1 }} min read
+{% else %}
+  {% assign character_count = include.post.content | strip_html | strip_newlines | remove: ' ' | size %}
+  | 本文 {{ character_count }} 字 | 阅读全文约需 {{ character_count | divided_by: 350 | plus: 1 }} 分钟
+{% endif %}

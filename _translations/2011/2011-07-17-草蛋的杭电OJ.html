@@ -1,0 +1,32 @@
+---
+title: "Damn You, HDU Online Judge"
+date: 2011-07-17 05:32:00 +0800
+published: true
+comments: true
+category: acm比赛
+moveForm: baidu_qing
+layout: post
+lang: en
+locale: en
+translation_of: '_posts/2011/2011-07-17-草蛋的杭电OJ.html'
+---
+<div><p>Today I tackled HDU 3847</p>
+    <p>, the warm-up problem at this year's World Finals, problem K.</p>
+    <p>It's straightforward and the input limits are very forgiving.</p>
+    <p>Find the minimum width of a trash can that will fit a given polygon.</p>
+    <p><img title="Damn You, HDU Online Judge - The Boy in Orange - Follow Me and Keep Going Bravely" alt="Damn You, HDU Online Judge - The Boy in Orange - Follow Me and Keep Going Bravely" src="/images/netease/netease-001.jpg" small="0"/><br/></p>
+    <p>Take the convex hull, then use rotating calipers.</p>
+    <p>&nbsp;</p>
+    <p>But I kept getting presentation errors. Just as we were all about to give up, someone cracked it after a frenzy of attempts. Suddenly the whole room was experimenting. It took me nearly 40 tries to get it. Here's the final output line.</p>
+    <p></p>
+    <p>if(T!=1)</p>
+    <p>puts(&quot;&quot;);</p>
+    <p>&nbsp; &nbsp; &nbsp; &nbsp; if (ans * 100 &gt; EPS)</p>
+    <p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; printf(&quot;Case %d: %.2lf&quot;, T++, ans+0.005);</p>
+    <p>&nbsp; &nbsp; &nbsp; &nbsp; else</p>
+    <p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; printf(&quot;Case %d: %.2lf &quot;, T++, ans);// One extra space here!!!</p>
+    <p>What absolute fucking bullshit!!!</p>
+    <p>Attached are the live standings. Apart from the alternate account in third and the person in fourth who got a tip, everyone racked up dozens of presentation errors before getting accepted. Ridiculous!!! Think how much time we wasted submitting!!!</p>
+    <p><img title="Damn You, HDU Online Judge - The Boy in Orange - Follow Me and Keep Going Bravely" alt="Damn You, HDU Online Judge - The Boy in Orange - Follow Me and Keep Going Bravely" src="/images/netease/netease-002.jpg" small="0"/><br/></p>
+    <p></p>
+    <p></p></div>

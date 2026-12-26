@@ -6,6 +6,15 @@ Mingming's blog powered by Jekyll on Github, base on theme [Freshman21](http://g
 1. 根目录里的 x.md 文件会被渲染成固定链接页面；文件名前缀保留历史命名习惯，顶部导航顺序在 `_includes/header.html` 中显式维护
 2. `_posts/` 已按年份分子目录存放，例如 `_posts/2024/2024-05-01-play_robot_with_baby.md`，命名仍需遵循 `YYYY-MM-DD-title.md`
 
+## 维护中英文版本
+
+中文首页仍是 `/`，英文首页是 `/en/`。每篇英文文章的路径是在中文固定链接前加 `/en`。导航栏可以切换到同一篇文章的另一种语言。尚无译文时，中文文章提供英文首页入口。
+
+1. 在 `_translations/` 下按原文的年份、文件名和扩展名存放英文稿。例如 `_posts/2024/2024-05-01-play_robot_with_baby.md` 对应 `_translations/2024/2024-05-01-play_robot_with_baby.md`。
+2. 复制原文的 YAML 头，删除 `permalink`，翻译标题，保留原有的发布状态。设置 `lang: en` 和 `locale: en`，再设置 `translation_of: _posts/2024/2024-05-01-play_robot_with_baby.md` 指向原稿。保留原文的 `<!--more-->` 摘要分隔符和媒体路径。
+3. 构建时，`_plugins/bilingual.rb` 根据原文确定英文地址、日期、分类、标签和行程。新增分类或标签的英文名称写在 `_data/taxonomy_en.yml`，行程标题、城市与景点的英文名称写在 `_data/travel_en.yml`。两种语言共用 `_data/travel.yml` 中的行程记录。
+4. 在项目的 Ruby 容器内运行 `JEKYLL_ENV=production bundle exec jekyll build`，再运行 `bundle exec ruby scripts/check_translations.rb`。检查包括译文配对、未发布文章、切换链接、归档、分页、旅行页和英文 RSS。构建与页面切换均不调用翻译服务。
+
 ## 旅行页维护
 
 - 页面入口为 `/travel/`，模板是 `f_travel.md`，公开数据维护在 `_data/travel.yml`。

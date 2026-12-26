@@ -1,0 +1,27 @@
+---
+layout: null
+title: Subscribe
+lang: en
+locale: en
+permalink: /en/feed.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{{ site.english_title | xml_escape }}</title>
+    <description>{{ site.description | xml_escape }}</description>
+    <language>en</language>
+    <link>{{ '/en/' | absolute_url | xml_escape }}</link>
+    <atom:link href="{{ '/en/feed.xml' | absolute_url | xml_escape }}" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>{{ site.time | date_to_rfc822 }}</lastBuildDate>
+    {% for post in site.english_posts %}
+    <item>
+      <title>{{ post.title | xml_escape }}</title>
+      <description>{{ post.content | translated_links: 'en' | xml_escape }}</description>
+      <pubDate>{{ post.date | date_to_rfc822 }}</pubDate>
+      <link>{{ post.url | absolute_url | xml_escape }}</link>
+      <guid isPermaLink="true">{{ post.url | absolute_url | xml_escape }}</guid>
+    </item>
+    {% endfor %}
+  </channel>
+</rss>
