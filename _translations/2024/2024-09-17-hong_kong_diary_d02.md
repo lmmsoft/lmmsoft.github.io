@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 2 \u2014 Mid-Autumn Lanterns in Causeway Bay and Crafts from School"
+title: "Hong Kong Diary, Day 2: Mid-Autumn Lanterns in Causeway Bay and Crafts from School"
 date: 2024-09-17T12:00:00+08:00
 author: lmm333
 comments: true

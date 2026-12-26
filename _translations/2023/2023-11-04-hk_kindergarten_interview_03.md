@@ -19,8 +19,8 @@ translation_of: '_posts/2023/2023-11-04-hk_kindergarten_interview_03.md'
 
 <!--more-->
 
-1. [Preparing to apply]()
-2. [October 28, 2023 — Munsang College Kindergarten]()
+1. Preparing to apply
+2. October 28, 2023 — Munsang College Kindergarten
 3. [November 3, 2023 — Sacred Heart Canossian Kindergarten](/hk_kindergarten_interview_Sacred_Heart_Canossian_Kindergarten)
 4. [November 4, 2023 — Tsung Tsin Primary School and Kindergarten](/hk_kindergarten_interview_Tsung_Tsin_Primary_School_Kindergarten)
 5. [November 4, 2023 — Victoria Kindergarten, Causeway Bay](/hk_kindergarten_interview_Causeway_Bay_Victoria_Kindergarten)

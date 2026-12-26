@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 25 \u2014 Trying Community Childcare and Picking Up Parcels at Cainiao"
+title: "Hong Kong Diary, Day 25: Trying Community Childcare and Picking Up Parcels at Cainiao"
 date: 2024-10-10T12:00:00+08:00
 author: lmm333
 comments: true

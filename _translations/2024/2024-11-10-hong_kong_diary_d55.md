@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 55 \u2014 A Passing Typhoon, Harbor Views from a Rooftop Pool and Nonstop Eating and Exploring in Causeway Bay"
+title: "Hong Kong Diary, Day 55: A Passing Typhoon, Harbor Views from a Rooftop Pool and Nonstop Eating and Exploring in Causeway Bay"
 date: 2024-11-10T12:00:00+08:00
 author: lmm333
 comments: true

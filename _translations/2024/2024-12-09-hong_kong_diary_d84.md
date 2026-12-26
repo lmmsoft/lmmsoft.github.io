@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 84 \u2014 Pinwheels, Cup Stacking and More Prizes Than We Could Carry at the Fire Brigade Family Carnival!"
+title: "Hong Kong Diary, Day 84: Pinwheels, Cup Stacking and More Prizes Than We Could Carry at the Fire Brigade Family Carnival!"
 date: 2024-12-09T12:00:00+08:00
 author: lmm333
 comments: true

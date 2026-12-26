@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 89 \u2014 Mom Takes the Girls to Tai Kwun, and Old Friends Talk About Pushing Kids to Excel"
+title: "Hong Kong Diary, Day 89: Mom Takes the Girls to Tai Kwun, and Old Friends Talk About Pushing Kids to Excel"
 date: 2024-12-14T12:00:00+08:00
 author: lmm333
 comments: true

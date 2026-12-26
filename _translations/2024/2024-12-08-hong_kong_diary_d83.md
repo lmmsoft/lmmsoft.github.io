@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 83 \u2014 How We Renewed Our Travel Permits in Hong Kong After Hitting a Wall in Shenzhen"
+title: "Hong Kong Diary, Day 83: How We Renewed Our Travel Permits in Hong Kong After Hitting a Wall in Shenzhen"
 date: 2024-12-08T12:00:00+08:00
 author: lmm333
 comments: true

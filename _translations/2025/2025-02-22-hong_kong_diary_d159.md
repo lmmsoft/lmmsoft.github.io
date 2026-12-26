@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 159 \u2014 Family Fun Day, a Wonderful Kindergarten Carnival"
+title: "Hong Kong Diary, Day 159: Family Fun Day, a Wonderful Kindergarten Carnival"
 date: 2025-02-22T12:00:00+08:00
 author: lmm333
 comments: true

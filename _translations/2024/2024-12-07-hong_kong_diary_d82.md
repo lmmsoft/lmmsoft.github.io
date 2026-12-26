@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 82 \u2014 I Couldn't Stop Laughing! The Girls' Wild Scribbles Stole the Show at the Water Conservation Carnival"
+title: "Hong Kong Diary, Day 82: I Couldn't Stop Laughing! The Girls' Wild Scribbles Stole the Show at the Water Conservation Carnival"
 date: 2024-12-07T12:00:00+08:00
 author: lmm333
 comments: true

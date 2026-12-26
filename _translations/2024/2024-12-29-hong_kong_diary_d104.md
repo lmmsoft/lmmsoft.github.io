@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 104 \u2014 Family Workshops and Future Trends at HKU's Family Well-Being Expo"
+title: "Hong Kong Diary, Day 104: Family Workshops and Future Trends at HKU's Family Well-Being Expo"
 date: 2024-12-29T12:00:00+08:00
 author: lmm333
 comments: true

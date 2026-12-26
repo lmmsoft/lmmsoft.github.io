@@ -15,7 +15,7 @@ lang: en
 locale: en
 translation_of: _posts/2024/2024-10-27-hong_kong_diary_d42.md
 ---
-![01_合影_城堡.jpg](/images/2024/2024-10-27-hong_kong_diary_d42/01_合影_城堡.jpg)
+![Family photo at the castle](/images/2024/2024-10-27-hong_kong_diary_d42/01_合影_城堡.jpg)
 
 October 27, 2024 · Hong Kong · Sunny
 
@@ -29,7 +29,7 @@ We left the house at 9:30 sharp. From the Island line we changed to the Tung Chu
 
 ## 2. Meeting up with family
 
-![04_gate.JPG](/images/2024/2024-10-27-hong_kong_diary_d42/04_gate.JPG)
+![Park entrance](/images/2024/2024-10-27-hong_kong_diary_d42/04_gate.JPG)
 
 Once inside, we met the girls’ uncle, Yang Chao, and headed for the Big Grizzly Mountain Runaway Mine Cars, where we planned to meet their older cousin Qiubao.
 
@@ -37,7 +37,7 @@ One small disappointment awaited us. The girls were only 103 cm tall, well short
 
 When we came off the ride, we could hear the girls crying. They missed Mom and were also pestering Uncle to buy them things. Luckily Mom turned up just in time to calm them down. Then we set off into the fantasy world of the park in search of Qiubao and more fun.
 
-![00_map.JPG](/images/2024/2024-10-27-hong_kong_diary_d42/00_map.JPG)
+![Park map](/images/2024/2024-10-27-hong_kong_diary_d42/00_map.JPG)
 
 ## 3. Fun in a world of toys
 
@@ -49,13 +49,13 @@ It felt as though we’d stepped into a child’s world of toys. The first thing
 
 Next we wanted to try the parachute ride. By the look of it you get hoisted into the sky and suddenly dropped, which ought to be quite a thrill. When we got there, though, the line was already over 20 minutes long. Just then Qiubao got in touch to say he was nearly at the front of his line. We decided to skip the parachutes and see what else we could find nearby.
 
-![02_合影_骑兵.JPG](/images/2024/2024-10-27-hong_kong_diary_d42/02_合影_骑兵.JPG)
+![Family photo with the cavalry](/images/2024/2024-10-27-hong_kong_diary_d42/02_合影_骑兵.JPG)
 
 ### Hunting for treasure in a mysterious house
 
 After a little wandering we came to Mystic Manor. Inside was a whole world of treasures belonging to a little monkey. We sat in a car that took us slowly along a set route past his collection. The rooms were beautifully decorated, with surprises tucked into every corner. It felt like being inside a mysterious fairy tale. I’m told that, like the Grizzly Mountain mine cars, this ride is unique to Hong Kong Disneyland!
 
-![15_baby.JPG](/images/2024/2024-10-27-hong_kong_diary_d42/15_baby.JPG)
+![One of the girls](/images/2024/2024-10-27-hong_kong_diary_d42/15_baby.JPG)
 
 ## 4. More exploring together
 
@@ -65,13 +65,13 @@ We finally caught up with Qiubao at the bear-themed roller coaster. He’s about
 
 ### An expedition to Tarzan’s Treehouse
 
-![05_elephant.JPG](/images/2024/2024-10-27-hong_kong_diary_d42/05_elephant.JPG)
+![Elephant](/images/2024/2024-10-27-hong_kong_diary_d42/05_elephant.JPG)
 
 We all headed down to the water to catch a boat to Tarzan’s Treehouse. Our excitement grew as we made our slow way across to the island. Once ashore, we climbed the stairs into the treehouse. A lifelike Tarzan, a fearsome leopard and all sorts of familiar figures made it feel as though we’d walked right into the movie. Underneath the treehouse there were even things we could play music on, which added to the fun. We explored to our hearts’ content, soaking up the atmosphere. By the time we caught the boat back to the other side it was past noon and everyone was getting hungry.
 
 ## 5. An expensive but delicious lunch
 
-![03_宝宝合影.jpg](/images/2024/2024-10-27-hong_kong_diary_d42/03_宝宝合影.jpg)
+![The girls together](/images/2024/2024-10-27-hong_kong_diary_d42/03_宝宝合影.jpg)
 
 We went to a nearby restaurant specified in the package we’d bought in advance. It came with some snacks, and we ordered Korean squid, grilled corn, chicken wings, hot dogs and drinks on top of that. The prices really are something. One slice of Korean grilled squid was HK$60, an ear of corn HK$45, a chicken wing HK$70 and a children’s meal HK$139. Adult sets ran from HK$198 to well over HK$300. The salmon set, for instance, cost more than HK$300. That’s more than a Michelin-starred meal! The plush toys weren’t cheap either. A small one was HK$128, and the bigger ones went for HK$200, HK$300 or more.
 
@@ -79,25 +79,25 @@ The portions were decent, though, and the food tasted very good. The three kids 
 
 ## 6. A spectacular Halloween parade
 
-![06_mickey.JPG](/images/2024/2024-10-27-hong_kong_diary_d42/06_mickey.JPG)
+![Mickey](/images/2024/2024-10-27-hong_kong_diary_d42/06_mickey.JPG)
 
 It was past one by the time we finished lunch. We strolled over to the central plaza, which was packed with people staking out places for Mickey’s special Halloween parade. While we waited, we took a few photos at the foot of the castle to remember the day by.
 
 The moment the parade started, the whole place came alive. Goofy led the way, looking every bit the cheerful ambassador of fun. Then came LinaBell and other adorable characters, dancing all the way. Mickey and Minnie were perched so high on a float you could see them from a long way off. As the float rolled along, they sang, danced, waved and posed for photos with the crowd lining the route. They put so much energy and care into every dance move. Alongside the Disney classics came one cartoon character after another. It felt like a grand reunion of fairy-tale friends, with more to see than we could take in. In their stroller, the girls watched wide-eyed, completely spellbound. They’d missed their midday nap but showed no sign of sleepiness, eyes fixed on the show the whole time.
 
-![07_xunyou.JPG](/images/2024/2024-10-27-hong_kong_diary_d42/07_xunyou.JPG)
+![Halloween parade](/images/2024/2024-10-27-hong_kong_diary_d42/07_xunyou.JPG)
 
 Yang Chao, Xu Li and Qiubao had a five o’clock flight to catch, so they got ready to leave a little after two. We were sorry to say goodbye and already looking forward to the next time we’d be together.
 
 ## 7. Target practice as S.H.I.E.L.D. agents
 
-![08_xuanxuan.JPG](/images/2024/2024-10-27-hong_kong_diary_d42/08_xuanxuan.JPG)
+![Jessica Hsuan](/images/2024/2024-10-27-hong_kong_diary_d42/08_xuanxuan.JPG)
 
 Mom and I took the girls to the S.H.I.E.L.D. attraction. The wait was only ten minutes. It’s a high-tech shooting game where you score points by aiming a laser gun at symbols on the walls. In the first round I scored 160,000 and Mom got 110,000. The girls did pretty well too, with around 4,000 and 6,000 points. They loved it so much that we went straight back for another go. This time I got 360,000, Mom got 310,000, and Coral and Sea Bunny scored 5,000 and 6,000 between them, one score each. They were delighted that each had won a round. Being so short limited their view and made it hard for them to get a clear shot at many of the targets, but that didn’t spoil their fun. In the queue you could read up on S.H.I.E.L.D. and even spot Hong Kong actress Jessica Hsuan in the attraction. A nice surprise!
 
 ## 8. An adventure with Iron Man at Stark Tower
 
-![09_glass.JPG](/images/2024/2024-10-27-hong_kong_diary_d42/09_glass.JPG)
+![3D glasses](/images/2024/2024-10-27-hong_kong_diary_d42/09_glass.JPG)
 
 From our stint as agents we moved on to S.H.I.E.L.D.’s headquarters, the Hong Kong outpost of Stark Tower in West Kowloon. In the story, we set out from the S.H.I.E.L.D. base at Disneyland in a flying craft for a tour of Stark Tower. Monsters showed up along the way! With Iron Man leading us, we bravely joined the fight, defeated the monsters and flew back to Disneyland. It’s quite an unusual experience. You’re sitting in a specially designed room where the seats move with the action, giving you surprisingly convincing sensations of weightlessness, hurtling forward, pitching backward and rolling over. It feels as though you’re taking part in the adventure yourself.
 
@@ -105,7 +105,7 @@ From our stint as agents we moved on to S.H.I.E.L.D.’s headquarters, the Hong 
 
 ### A brief stop at “it’s a small world”
 
-![10_sleep.JPG](/images/2024/2024-10-27-hong_kong_diary_d42/10_sleep.JPG)
+![Asleep on the ride](/images/2024/2024-10-27-hong_kong_diary_d42/10_sleep.JPG)
 
 We wanted the girls to get a little sleep, but they were still bursting with energy and refused to nap. So we pressed on toward the World of Frozen, stopping first at a place with a similarly fairy-tale feel, “it’s a small world.” The cheerful theme song played all along the way. Quite a line had built up, with a 20-minute wait. Less than five minutes into it, both girls were suddenly sleepy. We carried them on our shoulders for the rest of the wait. When we finally got on the ride, they fell asleep on our laps.
 
@@ -113,7 +113,7 @@ It really is a great ride for little kids. The idea is simple. You travel throug
 
 ### Thrills and a hitch on the Frozen ride
 
-![11_official_photo.JPG](/images/2024/2024-10-27-hong_kong_diary_d42/11_official_photo.JPG)
+![Official ride photo](/images/2024/2024-10-27-hong_kong_diary_d42/11_official_photo.JPG)
 
 Next we went on to the second themed area on this stretch, the World of Frozen, where there’s a little water coaster. It isn’t particularly wild, but there are a few scary moments, including sections in the dark and a plunge at about a 45-degree angle. Coral got quite a fright, while Sea Bunny thought it was great fun. We had Olaf and other cute little characters for company along the way.
 
@@ -131,13 +131,13 @@ After dinner we headed over to Mickey’s area. The first thing we saw was an en
 
 ### Flying high with Dumbo
 
-![12_molly.JPG](/images/2024/2024-10-27-hong_kong_diary_d42/12_molly.JPG)
+![Dumbo ride](/images/2024/2024-10-27-hong_kong_diary_d42/12_molly.JPG)
 
 After the carousel we took the girls to Dumbo the Flying Elephant. This is another ride that goes around in circles, only this time you sit in a beautiful little elephant, yellow or purple. A button in front lets you fly up and down. After about twenty minutes in line, it was our turn. Mom and I took one girl each, one pair in a yellow elephant and the other in a purple one. At the top of Dumbo’s flight you feel as though you’re soaring through the sky. Such fun! Coral in particular has a soft spot for this ride. Elephants are her favorite animals.
 
 ## 12. Getting ready to leave, with one regret
 
-![13_evening.JPG](/images/2024/2024-10-27-hong_kong_diary_d42/13_evening.JPG)
+![The park in the evening](/images/2024/2024-10-27-hong_kong_diary_d42/13_evening.JPG)
 
 When we got off Dumbo, we spotted Winnie the Pooh and a few other rides nearby that would have been just right for the girls. By then it was getting late and they had school the next morning, so we had to head back. I’d really been looking forward to the nine o’clock fireworks at Hong Kong Disneyland, but we couldn’t stay for them this time. We left with a little pang of regret.
 
@@ -155,7 +155,7 @@ Back upstairs with the snacks, we hurried the girls through their baths and sett
 
 ## 16. Looking back on the day
 
-![14_evening.JPG](/images/2024/2024-10-27-hong_kong_diary_d42/14_evening.JPG)
+![Evening at Disneyland](/images/2024/2024-10-27-hong_kong_diary_d42/14_evening.JPG)
 
 This was a trip to Hong Kong Disneyland I won’t forget.
 

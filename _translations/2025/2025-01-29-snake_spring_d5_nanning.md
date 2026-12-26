@@ -156,12 +156,12 @@ Then we went to Shuiyang Market to see the molten iron fireworks. We paid 20 yua
 ## 🔥 Silver blossoms fall from iron trees, a river of stars drifts into my dreams — a thousand years of romance at Shuiyang Market
 
 ```
-当1600℃的铁水腾空炸裂的刹那
-漫天金雨化作星辰坠入人间
-水波摇曳着鎏光碎影
-人群的惊叹声与铁花的嘶鸣交响
-这一刻
-被古老技艺的炙热与诗意彻底击中！
+The instant molten iron at 1,600°C bursts into the air,
+a shower of gold becomes stars falling to earth.
+The water stirs, scattering fragments of light.
+Gasps from the crowd mingle with the hiss of iron blossoms.
+In that instant,
+the heat and poetry of an ancient craft hit me full force!
 ```
 ![52_fire.JPG](/images/2025/2025-01-29-snake_spring_d5_nanning/52_fire.JPG)
 

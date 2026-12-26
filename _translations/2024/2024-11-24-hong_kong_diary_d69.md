@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 69 \u2014 We're in Trouble! Still Doing First-Year Kindergarten Homework After Nine at Night\u2026"
+title: "Hong Kong Diary, Day 69: We're in Trouble! Still Doing First-Year Kindergarten Homework After Nine at Night\u2026"
 date: 2024-11-24T12:00:00+08:00
 author: lmm333
 comments: true

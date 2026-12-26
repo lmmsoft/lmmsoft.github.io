@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 90 \u2014 Picture Books, a Dive Show and Waso Caf\u00e9"
+title: "Hong Kong Diary, Day 90: Picture Books, a Dive Show and Waso Caf\u00e9"
 date: 2024-12-15T12:00:00+08:00
 author: lmm333
 comments: true

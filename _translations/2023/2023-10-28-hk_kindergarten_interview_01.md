@@ -19,13 +19,13 @@ translation_of: '_posts/2023/2023-10-28-hk_kindergarten_interview_01.md'
 
 <!--more-->
 
-1. [Applying]()
-2. [Oct 28 — Munsang College Kindergarten]()
-3. [Nov 3 — Sacred Heart Canossian Kindergarten]()
-4. [Nov 4 — Tsung Tsin Primary School and Kindergarten]()
-5. [Nov 4 — Victoria Kindergarten, Causeway Bay]()
-6. [Nov 11 — St. Stephen's Church Primary School and Kindergarten]()
-7. [Nov 14 — Small World Kindergarten]()
+1. Applying
+2. Oct 28 — Munsang College Kindergarten
+3. Nov 3 — Sacred Heart Canossian Kindergarten
+4. Nov 4 — Tsung Tsin Primary School and Kindergarten
+5. Nov 4 — Victoria Kindergarten, Causeway Bay
+6. Nov 11 — St. Stephen's Church Primary School and Kindergarten
+7. Nov 14 — Small World Kindergarten
 
 The campus is quite small.
 

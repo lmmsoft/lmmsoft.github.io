@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 72 \u2014 How I Used AI to Make a Video for the Girls' School Anniversary"
+title: "Hong Kong Diary, Day 72: How I Used AI to Make a Video for the Girls' School Anniversary"
 date: 2024-11-27T12:00:00+08:00
 author: lmm333
 comments: true

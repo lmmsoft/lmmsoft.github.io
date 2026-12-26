@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 6 \u2014 The Girls Ride the Star Ferry and Dad Looks into Health Insurance"
+title: "Hong Kong Diary, Day 6: The Girls Ride the Star Ferry and Dad Looks into Health Insurance"
 date: 2024-09-21T12:00:00+08:00
 author: lmm333
 comments: true

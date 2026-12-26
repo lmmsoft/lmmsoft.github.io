@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 59 \u2014 A Mother's Day Gift! A Little AI Coloring Trick to Put the Girls' Love on Paper"
+title: "Hong Kong Diary, Day 59: A Mother's Day Gift! A Little AI Coloring Trick to Put the Girls' Love on Paper"
 date: 2025-05-11T12:00:00+08:00
 author: lmm333
 comments: true
