@@ -13,18 +13,23 @@ on:
       - master
       - jekyll
 
+  # PR 只构建和验证，不部署，便于在合并前发现兼容性回归。
+  pull_request:
+    branches:
+      - master
+      - jekyll
+
   # 仍然允许手动触发
   workflow_dispatch:
 
 # Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
   contents: read
-  pages: write
-  id-token: write
+  pages: read
 
-# Allow one concurrent deployment
+# Keep PR validation separate from production deployment cancellation.
 concurrency:
-  group: "pages"
+  group: "pages-${{ github.event_name == 'pull_request' && github.event.pull_request.number || 'deployment' }}"
   cancel-in-progress: true
 
 jobs:
@@ -37,7 +42,7 @@ jobs:
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: '3.3' # Not needed with a .ruby-version file
+          ruby-version: '3.3.6'
           bundler: '2.4.19'
           bundler-cache: true # runs 'bundle install' and caches installed gems automatically
           cache-version: 0 # Increment this number if you need to re-download cached gems
@@ -51,6 +56,7 @@ jobs:
           restore-keys: |
             jekyll-cache-${{ runner.os }}-
       - name: Setup Pages
+        if: github.event_name != 'pull_request'
         id: pages
         uses: actions/configure-pages@v5
       - name: Build with Jekyll
@@ -58,12 +64,24 @@ jobs:
         run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
         env:
           JEKYLL_ENV: production
+      - name: Check Jekyll configuration
+        run: bundle exec jekyll doctor
+      - name: Test compatibility checks
+        run: python3 -m unittest discover -s tests -p 'test_verify_site.py' -v
+      - name: Verify compatibility contract
+        run: python3 scripts/verify_site.py _site
       - name: Upload artifact
+        if: github.event_name != 'pull_request'
         # Automatically uploads an artifact from the './_site' directory by default
         uses: actions/upload-pages-artifact@v4
 
   # Deployment job
   deploy:
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    if: github.event_name != 'pull_request'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
