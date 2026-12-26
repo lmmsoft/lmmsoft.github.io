@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 118 — Hiking Hong Kong Island’s “Dinosaur Trail” for HK100 Training"
+title: "Hong Kong Diary, Day 118: Hiking Hong Kong Island’s “Dinosaur Trail” for HK100 Training"
 date: 2025-01-12T12:00:00+08:00
 author: lmm333
 comments: true
@@ -95,4 +95,4 @@ I’ve bought nearly everything I need. Just one or two little items left. I’l
 ![Kennedy Town](/images/2025/2025-01-12-hong_kong_diary_d118/18_kenndy_town.JPG)
 
 ### How Much Water to Carry
-I drank about 2.5 liters over today’s 25 km, roughly a liter every ten kilometers. I might not even need that much. With an aid station every ten kilometers in the race, water shouldn’t be a problem. I could carry a bit less and lighten the load. 
+I drank about 2.5 liters over today’s 25 km, roughly a liter every ten kilometers. I might not even need that much. With an aid station every ten kilometers in the race, water shouldn’t be a problem. I could carry a bit less and lighten the load.

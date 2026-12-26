@@ -1,5 +1,5 @@
 ---
-title: "Year of the Snake Road Trip, Day 3 — Hailing Island to Qinzhou, a Gorgeous Cliffside Restaurant and Seaview Rental Prices"
+title: "Year of the Snake Road Trip, Day 3: Hailing Island to Qinzhou, a Gorgeous Cliffside Restaurant and Seaview Rental Prices"
 date: 2025-01-27T12:00:00+08:00
 author: lmm333
 comments: true
@@ -47,13 +47,13 @@ It was nearly noon when I finally finished editing. I went down to check out, le
 
 ![04_reading.JPG](/images/2025/2025-01-27-snake_spring_d3_hailing_island_to_qinzhou/04_reading.JPG)
 
-I picked myself up and pushed the bike down to the water. The view instantly made me forget my little mishap. Sunshine on the beach, a gentle sea breeze, beauty everywhere I looked. The water was a bit too chilly for a good swim but the view was intoxicating enough. There were water sports centers along the shore too. A little boat carried the words “Life is only thirty thousand days. Make sure you enjoy every one.” That really touched me. We do need to slow down and enjoy each moment instead of forever rushing from one thing to the next. 
+I picked myself up and pushed the bike down to the water. The view instantly made me forget my little mishap. Sunshine on the beach, a gentle sea breeze, beauty everywhere I looked. The water was a bit too chilly for a good swim but the view was intoxicating enough. There were water sports centers along the shore too. A little boat carried the words “Life is only thirty thousand days. Make sure you enjoy every one.” That really touched me. We do need to slow down and enjoy each moment instead of forever rushing from one thing to the next.
 
 ## Looking into seaview apartments — Sales and rentals
 
 ![08_beach_view.JPG](/images/2025/2025-01-27-snake_spring_d3_hailing_island_to_qinzhou/08_beach_view.JPG)
 
-Leaving the beach, I cycled over to look around the neighboring seaview apartment buildings. One had a sales office downstairs. I went in to ask the security guard about prices. He told me straight out that the developer was in a debt dispute with the bank and buyers currently couldn't get title deeds. He advised against buying. Some agents' cards by the door were available to take if I wanted to ask. With the New Year approaching there didn't seem to be any salespeople in the office. Maybe apartments are so hard to sell these days that even the holiday influx of tourists hadn't tempted the agents to make a push for sales. 
+Leaving the beach, I cycled over to look around the neighboring seaview apartment buildings. One had a sales office downstairs. I went in to ask the security guard about prices. He told me straight out that the developer was in a debt dispute with the bank and buyers currently couldn't get title deeds. He advised against buying. Some agents' cards by the door were available to take if I wanted to ask. With the New Year approaching there didn't seem to be any salespeople in the office. Maybe apartments are so hard to sell these days that even the holiday influx of tourists hadn't tempted the agents to make a push for sales.
 
 The guard and I got talking about prices. New homes here were going for 7,000–8,000 yuan a square meter while resale listings next door advertised just 4,000 or so. Seaside holiday property really has been in the doldrums these last two years. Even Hailing Island, with its superb sea views and a drive of only two or three hours from economic hubs like Guangzhou and Shenzhen, has taken quite a hit.
 
@@ -61,13 +61,13 @@ The guard and I got talking about prices. New homes here were going for 7,000–
 
 Next I asked at the serviced apartments next door. In the usual low season a 50-square-meter seaview apartment with internet and cooking facilities costs around 120 yuan a night. At Lunar New Year that shoots up to 500–600 a night and drops back after the holiday. For a longer stay after the holiday it's just 1,200 yuan a month. Two nights at peak rates buy you a whole month! May through October is high season on Hailing Island. The serviced apartments rent by the day only, no long stays, at a premium over the low-season rate. July and August are the busiest.
 
-It's similar to what I'd seen on long-stay travel blogs about seaview apartments on Hainan's Ocean Flower Island and elsewhere. A week over Lunar New Year costs almost as much as a month covering the holiday, or even the rent for the whole year afterward. The market is clearly very seasonal. Summer is high season. Winter only really works around Lunar New Year. 
+It's similar to what I'd seen on long-stay travel blogs about seaview apartments on Hainan's Ocean Flower Island and elsewhere. A week over Lunar New Year costs almost as much as a month covering the holiday, or even the rent for the whole year afterward. The market is clearly very seasonal. Summer is high season. Winter only really works around Lunar New Year.
 
 ## Lunch at Xingchen Yuhai — Good food and a sweeping sea view
 
 ![09_full_view.JPG](/images/2025/2025-01-27-snake_spring_d3_hailing_island_to_qinzhou/09_full_view.JPG)
 
-For lunch we went to the cliffside restaurant Xingchen Yuhai. What a spot to take in the view. Sharing a meal as we looked out over that vast expanse of sea was such a warm, leisurely pleasure. A page we'll treasure in our memories. 
+For lunch we went to the cliffside restaurant Xingchen Yuhai. What a spot to take in the view. Sharing a meal as we looked out over that vast expanse of sea was such a warm, leisurely pleasure. A page we'll treasure in our memories.
 
 ![10_mum_baby.JPG](/images/2025/2025-01-27-snake_spring_d3_hailing_island_to_qinzhou/10_mum_baby.JPG)
 

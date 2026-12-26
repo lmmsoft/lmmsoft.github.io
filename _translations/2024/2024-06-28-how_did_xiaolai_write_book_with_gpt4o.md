@@ -47,7 +47,7 @@ Use the following Markdown example as your output format (follow the Overall Rul
 Pay particular attention to getting the span and audio HTML tags right. Leave one space between the outside of curly quotation marks and adjacent Chinese characters.
 
 """
-## 1. 9-to-5 
+## 1. 9-to-5
 
 **Meaning**
 

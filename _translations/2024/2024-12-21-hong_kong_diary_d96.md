@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 96 — Through the Woods and High Above the City on Lugard Road, Victoria Peak"
+title: "Hong Kong Diary, Day 96: Through the Woods and High Above the City on Lugard Road, Victoria Peak"
 date: 2024-12-21T12:00:00+08:00
 author: lmm333
 comments: true
@@ -37,7 +37,7 @@ We also came across a remarkable old Indian rubber tree on Lugard Road. It stood
 We passed all sorts of information panels on the walk, about plants, wildlife conservation, the weather on Hong Kong Island, even the rules for walking dogs. They satisfied our curiosity and taught us interesting things as we enjoyed the scenery. I love this way of sharing information. What I liked
 ![07_view.JPG](/images/2024/2024-12-21-hong_kong_diary_d96/07_view.JPG)
 
-best of all were the maps. Signs at every junction, detailed maps at the bigger forks. Along with pictures of landmarks, they had elevation profiles showing the climbs and descents and even 1:2,500 contour maps. Unthinkable on the mainland. There, maps at scales of 1:500,000, 1:250,000, and 1:10,000 are classified as state secrets at the “secret” level, while topographic maps at 1:25,000, 1:50,000, and 1:100,000 are classified at the higher “confidential” level.
+best of all were the maps. Signs at every junction, detailed maps at the bigger forks. Along with pictures of landmarks, they had elevation profiles showing the climbs and descents and even 1:2,500 contour maps. Unthinkable on the mainland. There, maps at scales of 1:500,000, 1:250,000, and 1:10,000 are classified as state secrets at the “confidential” level, while topographic maps at 1:25,000, 1:50,000, and 1:100,000 are classified at the higher “secret” level.
 ![09_map.JPG](/images/2024/2024-12-21-hong_kong_diary_d96/09_map.JPG)
 
 Following Lugard Road we eventually reached the Peak Galleria. It was a world away from the quiet I’d found here last Saturday night. The place was buzzing. Visitors from all over strolled around at leisure, along with plenty of mainland tour groups, everyone caught up in the cheerful atmosphere. A long queue had formed for the Peak Tram and the plaza was packed with people and a dazzling array of shops. We bought a milk tea at Ten Ren’s Tea inside the Galleria and sat down to sip it slowly, taking in the bustle.
@@ -46,5 +46,5 @@ Following Lugard Road we eventually reached the Peak Galleria. It was a world aw
 After a short break we headed back via Harlech Road. Lugard Road and Harlech Road together circle the slopes of the Peak, one tracing two sides of a triangle and the other its base. On Harlech Road it suddenly struck me, to my delight, that we hadn’t encountered a single step since we’d entered the hills today. Just gentle slopes the whole way. No wonder we’d seen parents pushing strollers and little ones pedaling bicycles. It’s ideal for anyone bringing kids or looking after their knees. As we walked we suddenly heard the clear splash of running water. It was a little waterfall called Lugard Falls. Small as it was, finding a waterfall on Victoria Peak was quite a surprise. Against the green trees the clear water tumbling down from above looked especially lively.
 ![10_dog.JPG](/images/2024/2024-12-21-hong_kong_diary_d96/10_dog.JPG)
 
-This walk on the Peak gave me a deeper appreciation of Hong Kong’s beauty, both natural and human. Spectacular city views, peaceful wooded hillsides, excellent hiking facilities, and thoughtfully presented information. The clear trail maps, wealth of information about plants and animals, well-spaced drinking fountains and toilets, even the precise instructions for walking dogs all show what care the city takes over the smallest details of a visitor’s experience. I hope we’ll get another chance to come back and explore more of this lovely place. 
+This walk on the Peak gave me a deeper appreciation of Hong Kong’s beauty, both natural and human. Spectacular city views, peaceful wooded hillsides, excellent hiking facilities, and thoughtfully presented information. The clear trail maps, wealth of information about plants and animals, well-spaced drinking fountains and toilets, even the precise instructions for walking dogs all show what care the city takes over the smallest details of a visitor’s experience. I hope we’ll get another chance to come back and explore more of this lovely place.
 ![11_sunset.JPG](/images/2024/2024-12-21-hong_kong_diary_d96/11_sunset.JPG)

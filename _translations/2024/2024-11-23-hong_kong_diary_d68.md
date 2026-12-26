@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 68 — A Family Carnival and a Lesson in Spotting Scams"
+title: "Hong Kong Diary, Day 68: A Family Carnival and a Lesson in Spotting Scams"
 date: 2024-11-23T12:00:00+08:00
 author: lmm333
 comments: true
@@ -25,7 +25,7 @@ This Saturday we did what we did last week and went looking for another family-f
 ![01_hk_avenue_of_comic_stars.JPG](/images/2024/2024-11-23-hong_kong_diary_d68/01_hk_avenue_of_comic_stars.JPG)
 
 ## Arriving at Kowloon Park
-We set out with the girls around 9:55 a.m. We'd planned to visit Kennedy Town first to see the amphibious assault ship Hainan. We got going a little late and time was tight, so we took the MTR straight to Kowloon Park in Tsim Sha Tsui, arriving around 10:30. At the entrance is the Hong Kong Avenue of Comic Stars, the comics and animation version of the Avenue of Stars. There's a whole line of statues of local cartoon characters, with the artists' signatures and handprints below. Quite fun. It complements the waterfront Avenue of Stars celebrating film celebrities. Together they show how vibrant Hong Kong culture is. Most of these cartoon characters were unfamiliar to me though. Perhaps their influence falls a little short of Japanese anime. 
+We set out with the girls around 9:55 a.m. We'd planned to visit Kennedy Town first to see the amphibious assault ship Hainan. We got going a little late and time was tight, so we took the MTR straight to Kowloon Park in Tsim Sha Tsui, arriving around 10:30. At the entrance is the Hong Kong Avenue of Comic Stars, the comics and animation version of the Avenue of Stars. There's a whole line of statues of local cartoon characters, with the artists' signatures and handprints below. Quite fun. It complements the waterfront Avenue of Stars celebrating film celebrities. Together they show how vibrant Hong Kong culture is. Most of these cartoon characters were unfamiliar to me though. Perhaps their influence falls a little short of Japanese anime.
 ![02_comic.JPG](/images/2024/2024-11-23-hong_kong_diary_d68/02_comic.JPG)
 ![03_comic.JPG](/images/2024/2024-11-23-hong_kong_diary_d68/03_comic.JPG)
 
@@ -47,7 +47,7 @@ Once we'd finished the coasters we lined up for two more games. One was a quiz a
 After the quizzes came the prize draw. Choose between the capsule machine and the claw machine. The girls got little telecom mascot toys from the capsule machine. I failed to catch a toy with the claw and got a canvas bag, just right for Lisa to carry the toys home.
 ![08_gift.JPG](/images/2024/2024-11-23-hong_kong_diary_d68/08_gift.JPG)
 
-We wrapped up around noon. The games were just challenging enough and the timing worked well. The girls had fun and, together with their recent favorite cartoon Sheriff Labrador, it reinforced a lot of what they've learned about scams. 
+We wrapped up around noon. The games were just challenging enough and the timing worked well. The girls had fun and, together with their recent favorite cartoon Sheriff Labrador, it reinforced a lot of what they've learned about scams.
 ![12_photo.JPG](/images/2024/2024-11-23-hong_kong_diary_d68/12_photo.JPG)
 
 ## Sorting out lunch

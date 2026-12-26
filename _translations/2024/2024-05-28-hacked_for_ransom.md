@@ -41,7 +41,7 @@ It had one table called README. I opened it and found a single row (I've hidden 
 ![db.png](/images/2024/2024-05-28-hacked_for_ransom/db.png)
 
 ```
-I have backed up all your databases. To recover them you must pay 0.007 BTC (Bitcoin) to this address: xxx . Backup List: XXX. After your payment email me at xxx@airmail.cc with your server IP (20.x.x.x) and transaction ID and you will get a download link to your backup. Emails without transaction ID and server IP will be ignored. 
+I have backed up all your databases. To recover them you must pay 0.007 BTC (Bitcoin) to this address: xxx . Backup List: XXX. After your payment email me at xxx@airmail.cc with your server IP (20.x.x.x) and transaction ID and you will get a download link to your backup. Emails without transaction ID and server IP will be ignored.
 ```
 
 The attacker claimed to have backed up my data. Pay 0.007 bitcoin and email the relevant details, and I'd get a link to download the backup.

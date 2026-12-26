@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 21 — Citygate Outlets in Tung Chung, the Lantau 2 Peaks Race, and Homework"
+title: "Hong Kong Diary, Day 21: Citygate Outlets in Tung Chung, the Lantau 2 Peaks Race, and Homework"
 date: 2024-10-06T12:00:00+08:00
 author: lmm333
 comments: true

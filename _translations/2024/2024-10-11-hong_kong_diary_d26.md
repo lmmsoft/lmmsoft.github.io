@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 26 — Five Homework Assignments in K1 and a Phone for Our Helper"
+title: "Hong Kong Diary, Day 26: Five Homework Assignments in K1 and a Phone for Our Helper"
 date: 2024-10-11T12:00:00+08:00
 author: lmm333
 comments: true

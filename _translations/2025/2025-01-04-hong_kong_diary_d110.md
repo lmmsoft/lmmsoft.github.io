@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 110 — An Ordinary Saturday of Lunch, Library Books, a Playground, Sports Selection, a Public Study Room and Learning to Lose"
+title: "Hong Kong Diary, Day 110: An Ordinary Saturday of Lunch, Library Books, a Playground, Sports Selection, a Public Study Room and Learning to Lose"
 date: 2025-01-04T12:00:00+08:00
 author: lmm333
 comments: true

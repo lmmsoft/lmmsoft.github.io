@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 114 — Two Apps for Newcomers to Hong Kong"
+title: "Hong Kong Diary, Day 114: Two Apps for Newcomers to Hong Kong"
 date: 2025-01-08T12:00:00+08:00
 author: lmm333
 comments: true
@@ -30,7 +30,7 @@ My Cantonese is limited, so I often use it to translate spoken Cantonese into te
 
 ## Local events in one place — Klook
 ![klook](/images/2025/2025-01-08-hong_kong_diary_d114/klook.png)
-My other pick is Klook, a travel app headquartered in Hong Kong, similar to Ctrip. It does a particularly good job of organizing event listings. Whether you're looking for concerts or local carnivals, all the details are together in one place. Even better, it lets you follow external links straight to an event's home page, which makes signing up easy. As the weekend approaches I always find myself browsing the app for something new to do with the girls. It's made our weekends much more varied. 
+My other pick is Klook, a travel app headquartered in Hong Kong, similar to Ctrip. It does a particularly good job of organizing event listings. Whether you're looking for concerts or local carnivals, all the details are together in one place. Even better, it lets you follow external links straight to an event's home page, which makes signing up easy. As the weekend approaches I always find myself browsing the app for something new to do with the girls. It's made our weekends much more varied.
 
 ## A little more ease and fun in everyday life
 Life in Hong Kong is busy and full. Handy little tools like these are among its small pleasures, making our days easier and a lot more fun. I hope both apps will help you get more out of living, studying and playing in Hong Kong too, find your place in this lovely city and discover more of the delights tucked away in its streets and alleys.

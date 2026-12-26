@@ -40,7 +40,7 @@ cursor-agent --version
 npm install -g @anthropic-ai/claude-code
 npm install -g @openai/codex
 npm install -g @google/gemini-cli
-npm install -g @tencent-ai/codebuddy-code 
+npm install -g @tencent-ai/codebuddy-code
 npm install -g @qwen-code/qwen-code@latest
 curl https://cursor.com/install -fsS | bash
 
@@ -78,7 +78,7 @@ With the default launch options, a lot of operations need manual confirmation, i
 
 ```shell
 claude -dangerously-skip-permissions
-codex --dangerously-bypass-approvals-and-sandbox 
+codex --dangerously-bypass-approvals-and-sandbox
 gemini --yolo
 qwen --yolo
 codebuddy --dangerously-skip-permissions
@@ -171,7 +171,7 @@ The commands for resuming a conversation vary a little from one CLI to the next.
 
 ```sh
 # Claude saves conversations automatically. After an unexpected exit, use the command below and select the context to resume.
-claude --resume 
+claude --resume
 
 codex tbd
 

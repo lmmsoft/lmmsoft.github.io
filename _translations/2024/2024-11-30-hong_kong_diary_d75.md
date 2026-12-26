@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 75 — Our First School Outing in Hong Kong, an Autumn Trip to Happy Farm in Yuen Long"
+title: "Hong Kong Diary, Day 75: Our First School Outing in Hong Kong, an Autumn Trip to Happy Farm in Yuen Long"
 date: 2024-11-30T12:00:00+08:00
 author: lmm333
 comments: true
@@ -35,7 +35,7 @@ Then it was time for group activities. The teacher gathered our class for a few 
 ![04_happy.jpg](/images/2024/2024-11-30-hong_kong_diary_d75/04_happy.jpg)
 
 # 5. Lunch and the Afternoon
-The school had arranged for lunch orders, but we’d brought our own, lovingly prepared by our Filipina helper. Tender chicken cutlets and a nutritious stir-fry of broccoli and mushrooms. The girls happily fed themselves from their portable lunch boxes. It was a beautiful sunny afternoon, and once lunch was over they couldn’t wait to get to the slides, sandpit, and other play areas. 
+The school had arranged for lunch orders, but we’d brought our own, lovingly prepared by our Filipina helper. Tender chicken cutlets and a nutritious stir-fry of broccoli and mushrooms. The girls happily fed themselves from their portable lunch boxes. It was a beautiful sunny afternoon, and once lunch was over they couldn’t wait to get to the slides, sandpit, and other play areas.
 ![06_eat.jpg](/images/2024/2024-11-30-hong_kong_diary_d75/06_eat.jpg)
 
 # 6. Making the Most of the Playground
@@ -49,6 +49,6 @@ After all that play they were a little tired. Mom thoughtfully spread out a mat,
 # 8. Wrapping Up
 Around three the girls slowly woke up. The farm was beginning to empty. Before long a member of staff came over to tell us Sacred Heart Kindergarten’s time was nearly up and ask us to line up at the entrance for the return trip. We quickly packed up and went to wait for the coach.
 
-While we waited, the girls started clamoring for snacks. Mom took the opportunity to show them the fun of sharing, and both girls passed snacks to the children ahead of us and behind us in line. Then it was back to Central by coach and home safe and sound by MTR. A lovely end to a happy school outing. 
+While we waited, the girls started clamoring for snacks. Mom took the opportunity to show them the fun of sharing, and both girls passed snacks to the children ahead of us and behind us in line. Then it was back to Central by coach and home safe and sound by MTR. A lovely end to a happy school outing.
 
 ![05_flag.jpg](/images/2024/2024-11-30-hong_kong_diary_d75/05_flag.jpg)

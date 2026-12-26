@@ -37,7 +37,7 @@ Grandma sent us a video and Grandpa, their other grandma and I were all astonish
 
 It reminded me what an incredible capacity children have for learning 👏. We should give them more chances to try new things and grow through exploring.
 
-Video of adorable little Sea Bunny riding a bike 📷 
+Video of adorable little Sea Bunny riding a bike 📷
 
 <video id="video" controls="" preload="none" width="600">
       <source id="mp4" src="/images/2024/2024-02-24-babies_3_years_old_birthday/11_bike.MP4" type="video/mp4">

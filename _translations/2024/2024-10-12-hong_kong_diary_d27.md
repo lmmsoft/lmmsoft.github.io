@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 27 — Hong Kong Park, Picture Books, Taobao vs. Pinduoduo Parcel Pickup, and Four Stages of Bedtime Stories"
+title: "Hong Kong Diary, Day 27: Hong Kong Park, Picture Books, Taobao vs. Pinduoduo Parcel Pickup, and Four Stages of Bedtime Stories"
 date: 2024-10-12T12:00:00+08:00
 author: lmm333
 comments: true
@@ -31,7 +31,7 @@ We went first to the birdwatching area. There are rare birds like hornbills in e
 #### Fun at the Playground
 Next came the children’s playground. It’s huge, spread over several levels for different ages. The girls climbed to the very top and worked their way down, trying every single slide. They particularly loved a fully enclosed slide that goes from the second level right down to the bottom, with steps alongside to climb back up. Sea Bunny went down five times and Coral three.
 
-![01_park.JPG](/images/2024/2024-10-12-hong_kong_diary_d27/01_park.JPG) 
+![01_park.JPG](/images/2024/2024-10-12-hong_kong_diary_d27/01_park.JPG)
 
 #### Turtles and Fish at the Artificial Lake
 We left the playground, climbed a little slope, and came to the artificial lake. Lots of turtles were resting on the rocks. The girls stood watching for ages. The way turtles rest with their heads raised is quite unlike other animals. A fish kept chasing a turtle around, and one turtle kept carrying its baby in its mouth. Fascinating.
@@ -44,7 +44,7 @@ Leaving the conservatory, we followed the path below the artificial lake to Admi
 
 ## Evening Reading and Homework — What We Learned Together
 This evening Dad helped the girls finish the reading assignment left over from yesterday.
-![02_read.jpg](/images/2024/2024-10-12-hong_kong_diary_d27/02_read.jpg) 
+![02_read.jpg](/images/2024/2024-10-12-hong_kong_diary_d27/02_read.jpg)
 
 #### Talking Through the Books
 The teacher had sent home two books. Coral got I’m Not a Picky Eater, about a child who eats only meat, no vegetables or fruit, and is late to school because he can’t poop. His mom explains that fruit and vegetables contain dietary fiber (called xianweizhi in Hong Kong), so he starts eating them and pooping gets much more comfortable. The girls were excited by the story. They love meat too, and they always leave some of their fruit after their afternoon nap. After the story they promised they’d finish it all next time.
@@ -65,7 +65,7 @@ Dad went out to collect parcels tonight and got to try both services in one go.
 
 First I went to the Cainiao station for a Taobao order. Taobao offers free shipping to Hong Kong over HK$99, but the nearest Cainiao station is over 300 meters away and involves walking downhill and back up. Today I collected a load of mineral water, a box, and a pile of plastic bags. Heavy stuff. Carrying it all uphill was exhausting. The station feels a bit too far from home to be convenient, and small items on Taobao are such poor value compared with Pinduoduo that it hardly pays to bulk up an order to meet the threshold. I’ll skip it next time.
 
-![04_ok_shunfeng.JPG](/images/2024/2024-10-12-hong_kong_diary_d27/04_ok_shunfeng.JPG) 
+![04_ok_shunfeng.JPG](/images/2024/2024-10-12-hong_kong_diary_d27/04_ok_shunfeng.JPG)
 
 Next I went to the Circle K about 100 meters from home for a Pinduoduo parcel sent via SF Express consolidation. Both nearby Circle Ks are within easy walking distance, one 100 meters away by the MTR station, the other 170 meters away near the school bus stop. I couldn’t find the pickup lockers when I got there. Turns out you give the clerk your number. They confirm it on the computer and open a cabinet behind them to hand over the parcel. It’s a staffed pickup point where you quote a code to the clerk. Pinduoduo gives you free shipping even on an order from a single shop, and the pickup points are closer to home. Much easier. I’ll favor Pinduoduo with SF Express consolidation from now on.
 

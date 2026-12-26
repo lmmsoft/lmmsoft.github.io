@@ -53,4 +53,3 @@ Hope this solves your problem ^^ If it worked, please leave a comment or a like 
 
 If you meet login issue after 2022-12, you can try to downgrade to previous version. Please refer my post for solution and download link: https://lmmsoft.github.io/fix_synology_web_clipper_login_issue/
 If you started having trouble signing in after the end of 2022, the new version is probably to blame. Here's my fix: https://lmmsoft.github.io/fix_synology_web_clipper_login_issue/
-

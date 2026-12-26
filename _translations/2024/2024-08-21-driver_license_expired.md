@@ -38,7 +38,7 @@ The place was full of people getting licenses. Apparently the main business is s
 Each person took ten or fifteen minutes, with two counters taking turns. Three or four people were waiting when I got there. My turn came quickly and the process was easy.
 
 ## The actual procedure
-The staff took my picture on a phone there and then. If you don't like it, you can supply your own ID photo. Wear black. 
+The staff took my picture on a phone there and then. If you don't like it, you can supply your own ID photo. Wear black.
 
 Each eye needs to reach 4.9 on the vision chart, with glasses if necessary. They also test for color vision deficiency and have you do a squat.
 

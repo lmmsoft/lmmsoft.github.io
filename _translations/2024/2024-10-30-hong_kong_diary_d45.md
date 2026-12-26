@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 45 — A Follow-Up Visit and, Good Grief, an Ultrasound Appointment in 2027…"
+title: "Hong Kong Diary, Day 45: A Follow-Up Visit and, Good Grief, an Ultrasound Appointment in 2027…"
 date: 2024-10-30T12:00:00+08:00
 author: lmm333
 comments: true

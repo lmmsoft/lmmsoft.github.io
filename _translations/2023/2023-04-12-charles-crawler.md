@@ -19,9 +19,9 @@ translation_of: '_posts/2023/2023-04-12-charles-crawler.md'
 - I used Charles on macOS to capture requests and ChatGPT to help me write a crawler. The code took less than an hour and I got exhibition tickets that very day!
 
 # 1. Background
-Here's what happened. 
+Here's what happened.
 
-The China Academy of Art by West Lake in Hangzhou put on an exhibition called “The Enduring Splendor of the Song,” a top-notch collection of treasures of Chinese painting by Song dynasty masters. 
+The China Academy of Art by West Lake in Hangzhou put on an exhibition called “The Enduring Splendor of the Song,” a top-notch collection of treasures of Chinese painting by Song dynasty masters.
 
 The show was wildly popular and tickets nearly impossible to get! This Sunday was the last day.
 
@@ -46,7 +46,7 @@ Great! If other people's returns go straight back on sale, I'll write a bot to w
 - Official download: https://www.charlesproxy.com/download/
 - Free 30-day trial. After that I'd recommend paying for a license. Support legitimate software!
 - *Translation note: License circumvention instructions are omitted.*
- 
+
 
 # 4. Configuring Charles
 
@@ -105,7 +105,7 @@ Open Terminal, paste the curl request you just copied and hit Return. If you get
 ![img_4.png](/images/2023/2023-04-12-charles_crawler/curl.png)
 
 ## Asking ChatGPT to turn curl into Python requests code
-- Ask ChatGPT to convert the curl command to Python. Here's a sample prompt. 
+- Ask ChatGPT to convert the curl command to Python. Here's a sample prompt.
 
 ```text
 Please convert the following curl request to Python code.
@@ -199,11 +199,11 @@ while True:
 # 7. Notifications
 - Once the machine spots tickets it needs to notify us so we can buy in time.
 - You could use any instant messenger, email or even a phone call. Don't be shy. Try putting the request to ChatGPT.
-- I asked ChatGPT 
-> “Write some Python code to call me with a reminder. My mobile number is 138-1234-5678.” 
+- I asked ChatGPT
+> “Write some Python code to call me with a reminder. My mobile number is 138-1234-5678.”
 - ChatGPT came up with code to make a call through Twilio.
-- Then I followed up. 
-> “Twilio can't call mobile numbers in mainland China. Please switch to a provider that works in China.” 
+- Then I followed up.
+> “Twilio can't call mobile numbers in mainland China. Please switch to a provider that works in China.”
 - ChatGPT said “In mainland China you can use the phone service provided by Yunzhixun” and supplied sample code.
 - I checked Yunzhixun's official site and ChatGPT was right. They offer texts and calls. But registration and verification were a pain (business license, minimum 500-yuan top-up and so on) so I left it there.
 - To combat phone fraud, domestic voice call services are now tightly regulated. Registration requires a business license. Individuals can't use them.

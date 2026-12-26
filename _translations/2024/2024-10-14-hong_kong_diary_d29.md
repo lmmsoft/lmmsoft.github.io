@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 29 — The Little Chores and Comforts of Everyday Life"
+title: "Hong Kong Diary, Day 29: The Little Chores and Comforts of Everyday Life"
 date: 2024-10-14T12:00:00+08:00
 author: lmm333
 comments: true

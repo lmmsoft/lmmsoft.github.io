@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 50 — Twenty Calls to Get My Daughter a Doctor's Appointment. Why Did Mom Think the Visit Was “Pointless”?"
+title: "Hong Kong Diary, Day 50: Twenty Calls to Get My Daughter a Doctor's Appointment. Why Did Mom Think the Visit Was “Pointless”?"
 date: 2024-11-05T12:00:00+08:00
 author: lmm333
 comments: true
@@ -65,7 +65,6 @@ The benefit works on the mainland, in Hong Kong and in Macao. A very pleasant su
 Looking back, three things stand out.
 - First, public appointments are incredibly scarce. It took everything I had yesterday to secure tonight's appointment, and all my attempts during the day today to get a better time failed. Seeing a doctor in Hong Kong is hard enough. Getting an appointment close to home is already lucky. No need to spend any more energy booking.
 - Second, there are visibly fewer patients at night. For a late slot it might be worth arriving half an hour to an hour early. That could save a long wait and interfere less with the girls' sleep. On previous daytime visits we've often waited forty minutes for our number and another twenty or so for medicine. So many patients. Each consultation might take ten minutes and you're waiting for four or five numbers. At the pharmacy there might be ten or twenty numbers ahead, each taking a few minutes.
-- Third, my to-do after this experience is to look into which private hospitals near home accept our insurance. Get exact locations and phone numbers so we can contact them quickly when needed. Better to be prepared. 
+- Third, my to-do after this experience is to look into which private hospitals near home accept our insurance. Get exact locations and phone numbers so we can contact them quickly when needed. Better to be prepared.
 
 Mom had a different take. As an attending physician on the mainland she thought the visit had little point, mainly because there were no tests. Blood tests are a cumbersome business in Hong Kong. Last time I waited three weeks for a blood draw. On the mainland they can take blood on the spot and have results in half an hour. Here the doctor had to rely on what we told him without a blood test to check further. He's a general practitioner and judged the condition mild enough not to warrant a specialist referral. In the end he just prescribed a little fever medicine. We always have Motrin ibuprofen and antibiotics in the house, and Mom felt she could have made the same assessment and treatment plan at home. In her view a hospital should offer professional testing to support the diagnosis. That's what would make the trip worthwhile!
-

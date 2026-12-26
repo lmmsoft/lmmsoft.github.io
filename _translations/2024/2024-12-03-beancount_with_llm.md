@@ -35,7 +35,7 @@ I experimented with the Chinese model Doubao. After several rounds of prompt twe
 You're an expert in Beancount scripts. Generate ledger entries for the situations I describe. Return only the entries, no further explanation. Here are the predefined accounts.
 
 ; Liabilities:
-2023-01-01 open Liabilities:CreditCard:Master:1234  HKD 
+2023-01-01 open Liabilities:CreditCard:Master:1234  HKD
 1970-01-01 open Liabilities:CreditCard:BOC:5678
 
 ; Assets:
@@ -88,7 +88,7 @@ Voice input also means I no longer have to sit down at the computer when I get h
 
 Doing everything by voice with a little fine-tuning makes bookkeeping much faster and more pleasant. It takes away the fatigue and repetitive work of the old method!
 
-Take November's bills. With the model's help I finished the lot in under an hour. The old way often took three hours or more. 
+Take November's bills. With the model's help I finished the lot in under an hour. The old way often took three hours or more.
 
 # Cash receipts in Hong Kong
 This works especially well for everyday grocery receipts. It's a great fit for life in Hong Kong, where we often pay cash and get paper receipts.
@@ -96,4 +96,4 @@ This works especially well for everyday grocery receipts. It's a great fit for l
 It works just as well for other spending, like weekend entertainment. If you have lots of expense types, you can make a few prompts for different situations and swap in the relevant details to keep the context length down. Or use a model with a longer context window. This amount of text should be no problem.
 
 # Electronic payments on the mainland
-On the mainland most purchases go through Alipay or WeChat Pay. It should work to export the ledger as a CSV at a set time each week or month, let the model convert it and check the result by hand. With careful prompt tuning you could automate the process or even build a pipeline to run it on its own. I'll share more when I've had more experience with it. 
+On the mainland most purchases go through Alipay or WeChat Pay. It should work to export the ledger as a CSV at a set time each week or month, let the model convert it and check the result by hand. With careful prompt tuning you could automate the process or even build a pipeline to run it on its own. I'll share more when I've had more experience with it.

@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 3 — The Mid-Autumn Holiday, Champions League Football, and Water Quality in an Old Building"
+title: "Hong Kong Diary, Day 3: The Mid-Autumn Holiday, Champions League Football, and Water Quality in an Old Building"
 date: 2024-09-18T12:00:00+08:00
 author: lmm333
 comments: true

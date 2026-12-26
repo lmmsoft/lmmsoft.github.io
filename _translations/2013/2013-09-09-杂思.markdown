@@ -6,7 +6,7 @@ categories:
 - 我的思考
 tags:
 - 公众号
-links: 
+links:
 - https://www.jianshu.com/p/1xfRAs
 layout: post
 lang: en

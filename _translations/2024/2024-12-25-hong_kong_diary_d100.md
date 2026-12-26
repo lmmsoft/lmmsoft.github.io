@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 100 — A Hundred Days in Hong Kong. Merry Christmas! 🎄"
+title: "Hong Kong Diary, Day 100: A Hundred Days in Hong Kong. Merry Christmas! 🎄"
 date: 2024-12-25T12:00:00+08:00
 author: lmm333
 comments: true
@@ -24,7 +24,7 @@ Today happens to be Day 100 of my Hong Kong diary. Looking back, we've grown and
 
 In the warmth of the holidays, may you shine as brightly as Hong Kong's lights and never dim. May peace be yours, like a boat returning to harbor.
 
-May Christmas songs ring through your home, and in the new year may you and your family go wherever your hearts take you, with peaceful days and lasting good fortune. 
+May Christmas songs ring through your home, and in the new year may you and your family go wherever your hearts take you, with peaceful days and lasting good fortune.
 
 Come share a little of our happiness.
 
@@ -54,5 +54,5 @@ Look at these pictures and share our affection.
 
 One catches the children's sweet faces, aglow with promise.
 
-The other holds the whole family's smiles, wrapped in joy. 
+The other holds the whole family's smiles, wrapped in joy.
 ![03_hk.JPG](/images/2024/2024-12-25-hong_kong_diary_d100/03_hk.JPG)

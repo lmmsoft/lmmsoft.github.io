@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 12 — Free Morning Paper, the Girls' Classes and Apple TV"
+title: "Hong Kong Diary, Day 12: Free Morning Paper, the Girls' Classes and Apple TV"
 date: 2024-09-27T12:00:00+08:00
 author: lmm333
 comments: true

@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 70 — The Mighty Hainan Comes to Hong Kong and the City Turns Out to See the Navy"
+title: "Hong Kong Diary, Day 70: The Mighty Hainan Comes to Hong Kong and the City Turns Out to See the Navy"
 date: 2024-11-25T12:00:00+08:00
 author: lmm333
 comments: true

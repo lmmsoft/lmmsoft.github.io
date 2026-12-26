@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 76 — Taking On the Arts Carnival. How Many Hats Did the Girls Wear?"
+title: "Hong Kong Diary, Day 76: Taking On the Arts Carnival. How Many Hats Did the Girls Wear?"
 date: 2024-12-01T12:00:00+08:00
 author: lmm333
 comments: true
@@ -62,4 +62,4 @@ Hats on and balloons in hand, the girls trotted happily off to Tin Hau MTR stati
 
 ## Our cozy evening routine
 ![07_80days.JPG](/images/2024/2024-12-01-hong_kong_diary_d76/07_80days.JPG)
-Home again after dark, we sat down as a family and carefully reviewed how the girls had done this week, solemnly marking their homework books. Then came the bedtime routine. Bath, blow-dry, milk, brush teeth. Full of the day's happiness and satisfaction, the girls fell fast asleep, a perfect end to a full day. So many surprises and laughs. Every moment with the girls is precious. Here's to many more days together like this. 
+Home again after dark, we sat down as a family and carefully reviewed how the girls had done this week, solemnly marking their homework books. Then came the bedtime routine. Bath, blow-dry, milk, brush teeth. Full of the day's happiness and satisfaction, the girls fell fast asleep, a perfect end to a full day. So many surprises and laughs. Every moment with the girls is precious. Here's to many more days together like this.

@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 28 — A Day in Shenzhen by Cross-Border Coach, MixC World, Tao Tao Ju and Gaga"
+title: "Hong Kong Diary, Day 28: A Day in Shenzhen by Cross-Border Coach, MixC World, Tao Tao Ju and Gaga"
 date: 2024-10-13T12:00:00+08:00
 author: lmm333
 comments: true

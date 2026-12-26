@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 10 — Tinkering with HomeKit, Home Assistant, Apple TV, and Xiaomi Home"
+title: "Hong Kong Diary, Day 10: Tinkering with HomeKit, Home Assistant, Apple TV, and Xiaomi Home"
 date: 2024-09-25T12:00:00+08:00
 author: lmm333
 comments: true

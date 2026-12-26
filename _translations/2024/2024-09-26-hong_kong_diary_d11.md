@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 11 — A Proxy Back to the Mainland, Smart Homes and Morning Routines"
+title: "Hong Kong Diary, Day 11: A Proxy Back to the Mainland, Smart Homes and Morning Routines"
 date: 2024-09-26T12:00:00+08:00
 author: lmm333
 comments: true

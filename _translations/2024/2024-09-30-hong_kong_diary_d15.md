@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 15 — A Kindergarten Visit, Night Views from the Peak, and Madame Tussauds"
+title: "Hong Kong Diary, Day 15: A Kindergarten Visit, Night Views from the Peak, and Madame Tussauds"
 date: 2024-09-30T12:00:00+08:00
 author: lmm333
 comments: true

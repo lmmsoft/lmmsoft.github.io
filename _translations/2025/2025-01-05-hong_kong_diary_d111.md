@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 111 — A Long Training Hike on the Hong Kong Trail for HK50"
+title: "Hong Kong Diary, Day 111: A Long Training Hike on the Hong Kong Trail for HK50"
 date: 2025-01-05T12:00:00+08:00
 author: lmm333
 comments: true

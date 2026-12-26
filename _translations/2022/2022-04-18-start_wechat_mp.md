@@ -15,26 +15,26 @@ lang: en
 locale: en
 translation_of: '_posts/2022/2022-04-18-start_wechat_mp.md'
 ---
-For the first post on my new account, I'll interview myself about why I'm starting it.  
+For the first post on my new account, I'll interview myself about why I'm starting it.<br>
 
 **Who am I?**
 
 Here's what my account bio says.
 
 > Programmer at a big tech company 👨🏻💻 Building tools to improve engineering productivity 🧩
-> 
+>
 > Sports enthusiast in my spare time 🏊🏻 Swimming 🚲 Cycling 🏃🏻 Running 🚴🏻 Triathlons 🚣♀️ Kayaking 🏄♂️ Paddleboarding. Mediocre at every one 🤣
-> 
+>
 > Dad to two lovely twin girls 👨👩👧👧
 <!--more-->
 When I add new friends on WeChat I send them this introduction.
 
 > Hi, I'm Mingming Ruyue. I spent five years at Microsoft and now work at Alibaba in Hangzhou, developing tools for engineering productivity.
-> 
+>
 > I love sports in my spare time. I've tried swimming, cycling, running, trail running, triathlon, kayaking and paddleboarding. I've finished the Hong Kong 100 km ultratrail and a 226 km full-distance triathlon in Taiwan.
-> 
+>
 > I have two lovely twin daughters.
-> 
+>
 > Great to meet you!
 
 Here are my main tags 🏷

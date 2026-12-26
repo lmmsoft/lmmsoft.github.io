@@ -23,9 +23,9 @@ I’d originally entered the Suqian eco quadrathlon (swimming, kayaking, mountai
 
 Why I entered:
 
-1. Shanghai is relatively close, so racing there costs less. 
+1. Shanghai is relatively close, so racing there costs less.
 2. Kayaking is tough and I had a feeling I’d miss the cutoff. (Sure enough, they cut the kayak leg to a third of its original distance for today’s race.)
-3. Most importantly, triathlon is my main goal this year and there aren’t many chances to race. The progression was just right. The Nanjing mini triathlon on July 26, half distance in Taizhou on August 23, then the full Olympic distance in Anting on September 5. Few alternatives in between. Harbin on August 9 was too far away. The double-distance race in Weihai on August 13 was an option, but the company was heading to Chengdu for our annual meeting and I wasn’t even sure I could finish it. 
+3. Most importantly, triathlon is my main goal this year and there aren’t many chances to race. The progression was just right. The Nanjing mini triathlon on July 26, half distance in Taizhou on August 23, then the full Olympic distance in Anting on September 5. Few alternatives in between. Harbin on August 9 was too far away. The double-distance race in Weihai on August 13 was an option, but the company was heading to Chengdu for our annual meeting and I wasn’t even sure I could finish it.
 <!--more-->
 
 ## Preparation
@@ -35,29 +35,29 @@ Finishing the Taizhou half taught me a lot. Training since then has been haphaza
 September 5, 2015, day three of the Victory Day holiday
 5:30 — Dad got up and called out to wake me while he was at it.
 
-5:45 — Finally got up, a bit later than I’d expected. Luckily I’d packed everything yesterday, so I could hit the road straight after breakfast. 
+5:45 — Finally got up, a bit later than I’d expected. Luckily I’d packed everything yesterday, so I could hit the road straight after breakfast.
 
-6:15 — Left home. Xinghu Street → Xiandai Avenue → Shanghai–Nanjing Expressway → Anting exit in Shanghai. Toll, 20 yuan. The odometer rolled past 66,666 km on the way. 
+6:15 — Left home. Xinghu Street → Xiandai Avenue → Shanghai–Nanjing Expressway → Anting exit in Shanghai. Toll, 20 yuan. The odometer rolled past 66,666 km on the way.
 
-7:15 — Arrived at the venue, picked up my race pack in the rain, and checked in. What a long line. 
+7:15 — Arrived at the venue, picked up my race pack in the rain, and checked in. What a long line.
 
-8:30 — Transition closed. I had everything ready. I made two mistakes in the rain. First, no sunscreen. Later I turned red all over. Second, I wrapped my gear in my Shanghai Marathon finisher’s blanket. I should have wrapped myself in it. The wind off the lake was freezing and a tri suit was nowhere near enough. 
+8:30 — Transition closed. I had everything ready. I made two mistakes in the rain. First, no sunscreen. Later I turned red all over. Second, I wrapped my gear in my Shanghai Marathon finisher’s blanket. I should have wrapped myself in it. The wind off the lake was freezing and a tri suit was nowhere near enough.
 
-9:00 — Scheduled start. I think they delayed it by about 15 minutes. 
+9:00 — Scheduled start. I think they delayed it by about 15 minutes.
 
-9:25 — The water quality was awful. Less than ten minutes in I hurt a toe on my left foot when I kicked someone doing breaststroke. I kept slowing down and getting passed. Hardly anyone was behind me when I got out. Sure enough, transition was practically empty. 
+9:25 — The water quality was awful. Less than ten minutes in I hurt a toe on my left foot when I kicked someone doing breaststroke. I kept slowing down and getting passed. Hardly anyone was behind me when I got out. Sure enough, transition was practically empty.
 
 10:00 — Out of the water. Ran to transition and got ready for the ride.
 
 10:05 — Started the bike leg. Four laps of 10 km each.
 
-The first stretch was a fairly busy road with one lane closed for us. It was narrow, the edges were full of potholes, and there were manhole covers everywhere. I kept having to make way for faster riders coming up behind me. 
+The first stretch was a fairly busy road with one lane closed for us. It was narrow, the edges were full of potholes, and there were manhole covers everywhere. I kept having to make way for faster riders coming up behind me.
 
-The second stretch had a climb over Wusong River Bridge, into a damn headwind to boot. Absolutely exhausting. On the last three laps I shifted onto the small chainring for the climb. Even in my lowest gear it was still a struggle. At the bottom of the descent came an immediate 90-degree turn on a road still open to traffic. They were waving yellow flags to slow us down the whole time. 
+The second stretch had a climb over Wusong River Bridge, into a damn headwind to boot. Absolutely exhausting. On the last three laps I shifted onto the small chainring for the climb. Even in my lowest gear it was still a struggle. At the bottom of the descent came an immediate 90-degree turn on a road still open to traffic. They were waving yellow flags to slow us down the whole time.
 
-The third stretch was an ordinary suburban road with a few potholes. I lost concentration on the third lap and took a nasty jolt. I was terrified I’d get a flat. Two little bridges over tributaries, neither very difficult. 
+The third stretch was an ordinary suburban road with a few potholes. I lost concentration on the third lap and took a nasty jolt. I was terrified I’d get a flat. Two little bridges over tributaries, neither very difficult.
 
-The fourth stretch was nearly empty of people and cars. Hardly any potholes but incredibly, incredibly uneven. My arms shook so badly I couldn’t pick up speed. (Probably even worse on a TT bike.) 
+The fourth stretch was nearly empty of people and cars. Hardly any potholes but incredibly, incredibly uneven. My arms shook so badly I couldn’t pick up speed. (Probably even worse on a TT bike.)
 
 11:35 — Started the transition to running. The fast guys had finished already and I still had 10,000 meters to run. My recent run training has paid off in a big way. Even with the discomfort of coming off the bike, I could hold better than 5:15/km at first. Then my pace gradually slipped past 6:00/km. The vertical oscillation data makes it plain how ragged my form got toward the end. My heart rate stayed around 160, though. I didn’t even hit 170 at the finish.
 

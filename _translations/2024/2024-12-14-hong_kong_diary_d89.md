@@ -33,7 +33,7 @@ The girls were thrilled by the Christmas decorations and immediately threw thems
 
 ## Fun on the way home
 ![02_climb.jpg](/images/2024/2024-12-14-hong_kong_diary_d89/02_climb.jpg)
-We retraced our steps home. Passing a children's park, the girls clamored for another play stop. They had their fill of the swings and slide. Then we passed a supermarket. They're old hands at supermarkets now. Every time we pass one they want to go in for a look, and once inside they have to buy something. Sea Bunny grabbed five yogurts and I took two before we could finally head home happy. The older they get, the harder they are to coax along. Only giving them what they want seems to work. 
+We retraced our steps home. Passing a children's park, the girls clamored for another play stop. They had their fill of the swings and slide. Then we passed a supermarket. They're old hands at supermarkets now. Every time we pass one they want to go in for a look, and once inside they have to buy something. Sea Bunny grabbed five yogurts and I took two before we could finally head home happy. The older they get, the harder they are to coax along. Only giving them what they want seems to work.
 
 ## Meeting up in Hong Kong and talking about intensive parenting
 In the evening Dad's university friend Liu Tiejun came over. At home we talked about all the hot topics, Hong Kong residency, our jobs, our lives, our children and much more.
@@ -65,4 +65,4 @@ First we went to the minibus stop by Hong Kong MTR station. A few minutes later 
 
 Our first look from the third-floor observation deck at the Galleria was underwhelming. We moved over to the nearby Lions Pavilion and enjoyed the view and took photos to our hearts' content. With more time, the 15–20 minute walk to the Lugard Road lookout would probably have been even better.
 
-When we'd had our fill of the view we saw the long queue for the Peak Tram and made straight for the minibus again. Fifteen minutes later we were back in Central and hopped on the MTR. I'm sold on taking the minibus both ways. It's fast, there's no long tram queue and it's cheap. Just HK$11.80 each way, excellent value next to HK$88 for a round trip on the tram. 
+When we'd had our fill of the view we saw the long queue for the Peak Tram and made straight for the minibus again. Fifteen minutes later we were back in Central and hopped on the MTR. I'm sold on taking the minibus both ways. It's fast, there's no long tram queue and it's cheap. Just HK$11.80 each way, excellent value next to HK$88 for a round trip on the tram.

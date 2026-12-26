@@ -91,7 +91,7 @@ console.log(JSON.stringify(articleList, null, 2));
 
 Here's where I went wrong. Following my usual data processing habits I asked for JSON and fed that to the model, only to find it introduced a lot of noise. JSON suits programmatic processing. For analysis by a language model, plain text works better.
 
-My revised prompt went something like ```Modify the JS to output just the titles, one per line, all in one go.``` 
+My revised prompt went something like ```Modify the JS to output just the titles, one per line, all in one go.```
 
 Sample code
 ```

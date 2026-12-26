@@ -47,10 +47,20 @@ originals.each do |source|
     raise "Leaked unpublished post at #{url}" if File.file?("_site/en#{url}index.html")
     next
   end
-  expected.add("/en#{url}")
+  raise "Duplicate permalink: #{url}" unless expected.add?("/en#{url}")
   check_page(url, 'zh-CN', "/en#{url}")
   check_page("/en#{url}", 'en', url)
 end
+travel = File.read('_site/travel/index.html')
+english_travel = File.read('_site/en/travel/index.html')
+def travel_links(html)
+  html.scan(/<ul class="travel-posts-list">(.*?)<\/ul>/m).flat_map do |list|
+    list.first.scan(/<a href="([^"]+)"/).flatten
+  end
+end
+expected_travel = travel_links(travel).map { |url| "/en#{url}" }.select { |url| expected.include?(url) }
+raise 'Incorrect related posts on the English travel page' unless travel_links(english_travel).sort == expected_travel.sort
+raise 'Unequal trip counts' unless travel.scan('class="travel-entry"').size == english_travel.scan('class="travel-entry"').size
 
 orphaned = translations.reject { |path| originals.include?(path.sub('_translations/', '_posts/')) }
 raise "Orphaned translations: #{orphaned.join(', ')}" unless orphaned.empty?
@@ -70,6 +80,15 @@ end
   raise "Incorrect or duplicate entries in English #{name}" unless urls.sort == expected.to_a.sort
 end
 puts "#{translations.size}/#{originals.size} sources paired, #{expected.size} published English posts."
+# A legacy article has no English edition. Check the fallback explicitly.
+chinese_only = '_posts/2025/2025-06-04-acw_sc__v2.md'
+if missing.delete(chinese_only)
+  data, = read_post(chinese_only)
+  html = File.read("_site#{data.fetch('permalink')}index.html")
+  switch = html[/<nav class="language-switch".*?<\/nav>/m]
+  raise 'Missing English home fallback' unless switch&.include?('href="/en/"') && switch.include?('English home')
+  puts "Chinese only: #{chinese_only}"
+end
 unless missing.empty?
   warn "Missing translations (#{missing.size}):\n#{missing.join("\n")}"
   exit 1 unless ARGV.include?('--allow-missing')

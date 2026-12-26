@@ -17,7 +17,7 @@ This is wiki about page, I will write down the edit log here.
 
 ## Upgrade Media from v1.20 to v1.26 (Fix no content error)
 
-- BUG: No content in page, but has content in edit page:[bug detail](https://www.mediawiki.org/wiki/Thread:Project:Support_desk/Content_Not_Showing_In_Wiki/reply)  
+- BUG: No content in page, but has content in edit page:[bug detail](https://www.mediawiki.org/wiki/Thread:Project:Support_desk/Content_Not_Showing_In_Wiki/reply)<br>
 - From this [Page](https://www.mediawiki.org/wiki/Manual:Errors_and_symptoms#All_pages_have_no_content.2C_but_when_editing_a_page_the_wiki_text_is_there) , I found it's unable to downgrade PCRE on Azure, the only way is to upgrade mediawiki
 - Upgrate steps:
 1. Add to Git by azure web page in case rollback needed
@@ -25,7 +25,7 @@ This is wiki about page, I will write down the edit log here.
 3. Run update.php for datebase upgrade from azure debug console page: https://lmm333wiki.scm.azurewebsites.net/DebugConsole
 4. cd to site\wwwroot, run "php maintenance/update.php "
 5. Update LocalSetting.php file from the [Official Upgrate Guide](https://www.mediawiki.org/wiki/Manual_talk:Upgrading)
-6. Open site [version page](http://wiki.lmm333.com/index.php?title=Special:Version) to check if all extension works well: 
+6. Open site [version page](http://wiki.lmm333.com/index.php?title=Special:Version) to check if all extension works well:
 
 ## Add Google Analytic
 

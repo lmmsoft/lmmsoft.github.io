@@ -70,9 +70,9 @@ It was a day full of love and the girls were so happy. I think their fourth birt
 ## Mom's birthday wishes
 ![03_baby.JPG](/images/2025/2025-02-26-baby_birthday_4/03_baby.JPG)
 
-May you grow strong and healthy like sturdy young trees, unafraid of wind and rain. May you always look on the bright side, like warm spring sunshine lighting up every corner of life. May the road ahead be smooth and each step steady and sure. May every day of kindergarten be a happy one, full of games with friends and all the joys of a carefree childhood. 
+May you grow strong and healthy like sturdy young trees, unafraid of wind and rain. May you always look on the bright side, like warm spring sunshine lighting up every corner of life. May the road ahead be smooth and each step steady and sure. May every day of kindergarten be a happy one, full of games with friends and all the joys of a carefree childhood.
 
 ## Dad's birthday wishes
 ![06_parents.jpg](/images/2025/2025-02-26-baby_birthday_4/06_parents.jpg)
 
-My darlings, I hope you enjoy every minute and second of life right now. At this sweet, innocent age, play to your hearts' content, explore freely and be bold about doing all the things kids your age should do. Mom and Dad will give it everything we've got to keep a wide stretch of blue sky over your heads. Every little bit harder we work now means a little more ease and freedom for you down the road, so you can go after the wonderful things waiting for you without a care in the world. 
+My darlings, I hope you enjoy every minute and second of life right now. At this sweet, innocent age, play to your hearts' content, explore freely and be bold about doing all the things kids your age should do. Mom and Dad will give it everything we've got to keep a wide stretch of blue sky over your heads. Every little bit harder we work now means a little more ease and freedom for you down the road, so you can go after the wonderful things waiting for you without a care in the world.

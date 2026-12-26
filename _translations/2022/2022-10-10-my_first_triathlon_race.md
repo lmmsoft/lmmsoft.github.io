@@ -49,7 +49,7 @@ I hadn’t slept well. I doubt I dropped off before one or two in the morning. P
 
 8:30 — The chief referee started speaking. Introductions to the officials, an explanation of the rules, group warm-up exercises, a big group photo, and so on.
 
-![img_2.png](/images/2022-10-10-my_first_triathlon_race/img_2.png)  
+![img_2.png](/images/2022-10-10-my_first_triathlon_race/img_2.png)
 Warming up before the race
 
 ## **Swim**

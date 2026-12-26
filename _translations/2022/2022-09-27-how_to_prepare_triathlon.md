@@ -29,11 +29,11 @@ Today I’m posting the slides on my official account with a few extra notes for
 Before the talk proper we had a little audience discussion. I brought up a hot topic from the past few days. A-Shuang, a national first-class athlete, had competed in a triathlon and drawn criticism online for wearing something too revealing. I asked everyone what they thought:
 
 -   Athlete: “This is my race suit.” Referee: “Fine.” Internet: “Absolutely not.”
-    
+
 -   Professional tri suits come in two cuts, briefs and shorts. Her suit complies with the rules. A-Shuang is in green on the left. The athletes in red on the right are on China’s national team. The runner-up is wearing a brief-cut tri suit.
-    
+
 -   The whole thing has brought triathlon some attention. People are talking and clicking. Maybe that’s good for getting the word out about the sport?
-    
+
 ![img_1.png](/images/2022-09-27-how_to_prepare_triathlon/img_1.png)
 
 ![img_2.png](/images/2022-09-27-how_to_prepare_triathlon/img_2.png)

@@ -1,5 +1,5 @@
 ---
-title: "Year of the Snake Road Trip, Day 1 — Exploring Shenzhen with the Kids"
+title: "Year of the Snake Road Trip, Day 1: Exploring Shenzhen with the Kids"
 date: 2025-01-25T12:00:00+08:00
 author: lmm333
 comments: true
@@ -57,7 +57,7 @@ So we crossed the outdoor shopping street again and made our way to Bijiashan Pa
 
 ![06_play.jpg](/images/2025/2025-01-25-shenzhen_lianhuashan/06_play.jpg)
 
-The girls got so caught up in playing that they forgot all about going to the bathroom and ended up wetting their pants. I had to buy them new ones to change into. Still, it didn’t dampen anyone’s spirits. Once they’d changed, we headed home happy and full of lovely memories. What a wonderful day to remember! 
+The girls got so caught up in playing that they forgot all about going to the bathroom and ended up wetting their pants. I had to buy them new ones to change into. Still, it didn’t dampen anyone’s spirits. Once they’d changed, we headed home happy and full of lovely memories. What a wonderful day to remember!
 
 ## Time for Red Packet Covers
 I’ve got 500 free cartoon snake red packet covers for you. Come get yours~

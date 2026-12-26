@@ -34,7 +34,7 @@ Just as the story ended, Mom came home with boxed lunches for us. We gathered ro
 ## 4. Dive show highlights
 This afternoon we visited the DRT Show at the Hong Kong Convention and Exhibition Centre.
 
-DRT stands for Diving, Resort and Travel. Its full name is the Diving & Resort Travel Expo. It tours major cities across Asia each year and is the biggest dive show in Asia-Pacific. 
+DRT stands for Diving, Resort and Travel. Its full name is the Diving & Resort Travel Expo. It tours major cities across Asia each year and is the biggest dive show in Asia-Pacific.
 
 This was our third DRT Show. The first two were in Shanghai. For more about the show, see [My Visit to the 2024 DRT Show Hong Kong](/2024_drt_hong_kong_show).
 
@@ -48,4 +48,4 @@ Dinner didn't go well. The girls showed no inclination to eat on their own. Part
 ![23_road.JPG](/images/2024/2024-12-15-hong_kong_diary_d90/23_road.JPG)
 
 ## 7. The snack dilemma
-We've got loads of snacks at home. It's nearly the end of the year and we've stocked up on nuts for the New Year. The girls always want snacks at the supermarket too and kick up a fuss if we don't buy them. Mom and I are at a loss. I may have to put the girls' snacks away myself and only hand them out at mealtimes or afterwards, in hopes of getting them to eat better. 
+We've got loads of snacks at home. It's nearly the end of the year and we've stocked up on nuts for the New Year. The girls always want snacks at the supermarket too and kick up a fuss if we don't buy them. Mom and I are at a loss. I may have to put the girls' snacks away myself and only hand them out at mealtimes or afterwards, in hopes of getting them to eat better.

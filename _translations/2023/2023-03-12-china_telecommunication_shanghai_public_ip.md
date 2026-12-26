@@ -31,7 +31,7 @@ That left QuickConnect as my only way to reach the NAS from outside. QuickConnec
 - The technician calls before coming over. I told him he could skip the visit and just do two things remotely.
   - First, help me get the superadmin password for my optical network terminal (ONT).
   - Second, enable a public IP.
-- He was very helpful. He sent me the ONT superadmin password right away and the public IP took effect immediately. I didn't even have to restart the router. 
+- He was very helpful. He sent me the ONT superadmin password right away and the public IP took effect immediately. I didn't even have to restart the router.
 - He then tactfully asked me to contact him by WeChat or phone in future instead of calling the fault line. Fault reports cost him money…
 
 ## Using the public IP
@@ -43,7 +43,7 @@ That left QuickConnect as my only way to reach the NAS from outside. QuickConnec
 - I used a similar ONT at home in Hangzhou. The password format changed over time.
 - Usually you can get the superadmin password by asking the technician or calling customer service.
   - *Translation note: Password details and links to password-cracking guides have been omitted.*
-   
+
 - Signing in as superadmin gives you a much wider range of ONT settings.
 - The most useful one for me is DMZ. Like port forwarding, it can expose a port on the local network through a public port so I can reach my NAS.
   - A regular administrator can configure port forwarding, but you have to configure each port separately. That's tedious even for Synology's defaults, 5000 and 5001. Every new service needs its own setting too.

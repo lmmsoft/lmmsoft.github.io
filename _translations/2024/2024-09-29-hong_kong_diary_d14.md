@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 14 — A Day of Surprises and Sweet Moments on Cheung Chau"
+title: "Hong Kong Diary, Day 14: A Day of Surprises and Sweet Moments on Cheung Chau"
 date: 2024-09-29T12:00:00+08:00
 author: lmm333
 comments: true

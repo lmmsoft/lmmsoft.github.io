@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 101 — Christmas in Stanley with the Kids, Historic Sites and Sea Views"
+title: "Hong Kong Diary, Day 101: Christmas in Stanley with the Kids, Historic Sites and Sea Views"
 date: 2024-12-26T12:00:00+08:00
 author: lmm333
 comments: true

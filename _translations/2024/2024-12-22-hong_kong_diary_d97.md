@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 97 — A Happy Sunday Exploring Historic HKU and Shopping and Sightseeing in Tsim Sha Tsui"
+title: "Hong Kong Diary, Day 97: A Happy Sunday Exploring Historic HKU and Shopping and Sightseeing in Tsim Sha Tsui"
 date: 2024-12-22T12:00:00+08:00
 author: lmm333
 comments: true

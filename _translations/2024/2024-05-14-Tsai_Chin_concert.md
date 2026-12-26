@@ -65,7 +65,7 @@ Every seat had a light stick printed with the concert's motto, “Being there is
 ## Leaving the concert — Music across time
 When it ended I slowly walked out, full of feeling and memories. The night rain was cool and Shanghai's streets seemed especially quiet. The music still echoed in my ears. I felt as if those melodies had taken up permanent residence in my heart.
 
-Tsai Chin's voice was like a messenger from another time, crossing decades to touch a chord. It broke through the barriers of time and awakened the truest feelings deep inside me. 
+Tsai Chin's voice was like a messenger from another time, crossing decades to touch a chord. It broke through the barriers of time and awakened the truest feelings deep inside me.
 
 Those favorite singers of mine! From the surging passion of their youth to the quiet depth of today, each change in their music reflects a deeper understanding of life. Their voices have borne witness to the years, to my own passage from awkward youth to maturity and to my boundless love of life.
 

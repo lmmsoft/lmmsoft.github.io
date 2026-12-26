@@ -19,7 +19,7 @@ translation_of: '_posts/2015/2015-08-31-my_first_half_olympic_distance_triathlon
 
 ## Sunday, August 23, 2015
 
-**Midnight** Packed my race bag. I laid out all the gear for a group shot and sorted everything into three bags according to when I'd need it tomorrow (before the race, transition one, transition two, potentially after the finish). My cousin, who was coming to cheer me on, was staying elsewhere and wouldn't join me until morning. I had to be ready in case something kept her away. So I split my luggage into two big bags, one for the things above that I'd need around race time, the other for everything I wouldn't need, like books, an extra swim buoy, dirty clothes and so on. 
+**Midnight** Packed my race bag. I laid out all the gear for a group shot and sorted everything into three bags according to when I'd need it tomorrow (before the race, transition one, transition two, potentially after the finish). My cousin, who was coming to cheer me on, was staying elsewhere and wouldn't join me until morning. I had to be ready in case something kept her away. So I split my luggage into two big bags, one for the things above that I'd need around race time, the other for everything I wouldn't need, like books, an extra swim buoy, dirty clothes and so on.
 
 **1–6 a.m.** Went to bed at one but was too excited to sleep. Played on my phone a bit longer. Even when I finally drifted off I slept badly. Alone in the room, scared I'd oversleep and be late, I woke up about every hour. Still dark. Still too early to get up. So frustrating.
 
@@ -61,4 +61,4 @@ Total times: me 1:35, the schoolkid 1:33 and another kid born in 2000, 1:19. Uh,
 
 1. My year-end bonus came through late last September. In October I went to Mount Siguniang, Chengdu and Chongqing and burned through it in one go. This year's bonus is nearly here. If I stick with triathlon next year I might splurge on a road or tri bike. So many beautiful bikes at this race. Quite a stimulus. Some people's helmets cost more than all my cycling gear put together…
 2. Read The Triathlete's Training Bible closely. Train scientifically and improve my times.
-3. Put more effort into road running. At least one more triathlon, two marathons and several 10Ks and similar races left this year. Once I've got road running sorted this year I'll start tackling trail running next year. Marathons are too hard on the body. I'll try to stick to 10Ks and half marathons in future~ 
+3. Put more effort into road running. At least one more triathlon, two marathons and several 10Ks and similar races left this year. Once I've got road running sorted this year I'll start tackling trail running next year. Marathons are too hard on the body. I'll try to stick to 10Ks and half marathons in future~

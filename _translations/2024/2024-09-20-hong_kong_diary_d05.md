@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 5 — A Look Back at the Girls’ Week at School"
+title: "Hong Kong Diary, Day 5: A Look Back at the Girls’ Week at School"
 date: 2024-09-20T12:00:00+08:00
 author: lmm333
 comments: true

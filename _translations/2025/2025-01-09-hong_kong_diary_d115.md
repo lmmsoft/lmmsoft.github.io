@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 115 — Getting Ready for Lunar New Year with AI and Calligraphy"
+title: "Hong Kong Diary, Day 115: Getting Ready for Lunar New Year with AI and Calligraphy"
 date: 2025-01-09T12:00:00+08:00
 author: lmm333
 comments: true

@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 22 — Childcare Registration, Sports at Sun Yat Sen Memorial Park and People-Watching at King George V Memorial Park"
+title: "Hong Kong Diary, Day 22: Childcare Registration, Sports at Sun Yat Sen Memorial Park and People-Watching at King George V Memorial Park"
 date: 2024-10-07T12:00:00+08:00
 author: lmm333
 comments: true
@@ -26,7 +26,7 @@ Last night I was on bedtime duty. Coral slept well, almost straight through till
 I'm usually a night owl and a poor sleeper. My Garmin's daily Sleep Score and Body Battery readings are usually failing grades. Yesterday I went to bed early with the girls and was out soon after nine. I woke several times when they cried but just soothed them gently and went straight back to sleep without touching my phone. Getting up was still a bit of a struggle, but the numbers on my watch were a lovely surprise. Body Battery was up to 77 out of 100, usually below 60 lately. Sleep Score was 79 with eight hours fifty minutes of sleep. I used to struggle to get eight hours. Three brief awakenings, all when the girls cried. Over an hour of deep sleep too. The overall quality was miles better than when I stay up late. Going to bed early with the girls clearly has its benefits. I'm determined to keep adjusting my schedule, early to bed and early to rise. Dad's on bedtime duty all week.
 
 ## Afternoon sports class
-After their nap we took the girls to Sun Yat Sen Memorial Park for sports. Lots of kids there and a lively atmosphere. On the plus side the class is entirely in English with local and international children together. There are downsides too. It's expensive at HK$200 an hour. Most children are younger than ours and the girls don't participate much. Every time they arrive they spend a good ten minutes standing around in a daze, terribly shy, before gradually joining in. Only two classes left and we're not planning to renew at the moment. We'll look for other activities to help the girls socialize before trying sports better suited to them. I've spent the day making arrangements for the girls and thinking it all through. I hope we'll find better ways to help them grow. 
+After their nap we took the girls to Sun Yat Sen Memorial Park for sports. Lots of kids there and a lively atmosphere. On the plus side the class is entirely in English with local and international children together. There are downsides too. It's expensive at HK$200 an hour. Most children are younger than ours and the girls don't participate much. Every time they arrive they spend a good ten minutes standing around in a daze, terribly shy, before gradually joining in. Only two classes left and we're not planning to renew at the moment. We'll look for other activities to help the girls socialize before trying sports better suited to them. I've spent the day making arrangements for the girls and thinking it all through. I hope we'll find better ways to help them grow.
 
 ![1_sun.JPG](/images/2024/2024-10-07-hong_kong_diary_d22/1_sun.JPG)
 

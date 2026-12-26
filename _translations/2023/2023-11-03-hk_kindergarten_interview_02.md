@@ -101,7 +101,7 @@ Two main considerations tipped the balance for us:
 - [Hong Kong Education Bureau — Kindergarten Education Scheme](https://www.edb.gov.hk/tc/edu-system/preprimary-kindergarten/free-quality-kg-edu/index.html)
 
 - https://www.kidemy.hk/blog/%E5%98%89%E8%AB%BE%E6%92%92%E8%81%96%E5%BF%83%E5%B9%BC%E7%A8%9A%E5%9C%92/
-- 
+-
 - Kindergartens in Central and Western District, from Centaline Property https://hk.centanet.com/school/zh-cn/%E4%B8%AD%E8%A5%BF%E5%8C%BA%E5%B9%BC%E7%A8%9A%E5%9B%AD_d1-k
 - Central and Western District overview, including fees, places, and half-day or full-day options https://www.schooland.hk/kg/central-west
 

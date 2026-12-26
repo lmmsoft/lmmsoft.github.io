@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 58 — Our Little Gymnasts Win Rave Reviews in Central"
+title: "Hong Kong Diary, Day 58: Our Little Gymnasts Win Rave Reviews in Central"
 date: 2025-05-07T12:00:00+08:00
 author: lmm333
 comments: true

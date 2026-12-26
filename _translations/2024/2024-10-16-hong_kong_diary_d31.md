@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 31 — Accidents at School, Scooters from Grandpa and English Picture Books with Dad"
+title: "Hong Kong Diary, Day 31: Accidents at School, Scooters from Grandpa and English Picture Books with Dad"
 date: 2024-10-16T12:00:00+08:00
 author: lmm333
 comments: true

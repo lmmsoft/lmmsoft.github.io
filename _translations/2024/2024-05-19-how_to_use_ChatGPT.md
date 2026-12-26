@@ -52,7 +52,7 @@ In short, ChatGPT is a powerful language model that can provide help and support
 ![P1.png](/images/2024/2024-05-19-how_to_use_ChatGPT/P1.png)
 
 ### Introducing Kimi, by kimi.ai
-- 
+-
 - An AI assistant developed by Moonshot AI
 - Particularly good at conversations in Chinese and English
 - Complies with the laws of the People’s Republic of China and company rules
@@ -102,7 +102,7 @@ I can do all sorts of things! I can answer questions on education, technology, e
   - Tap “Open in another app.”
   - Choose “Save to Files.”
   - Open the Kimi AI Assistant mobile app.
-  - In a new conversation tap the plus sign “+” at bottom right. 
+  - In a new conversation tap the plus sign “+” at bottom right.
   - Tap “Files.”
   - Select the file you just saved.
   - Enter the prompt “Which asset types were mentioned and what investment advice was given for each? Summarize in a table.”
@@ -114,7 +114,7 @@ I can do all sorts of things! I can answer questions on education, technology, e
 
 ## 5. Summarizing Content
 - With Kimi, for example, you can submit a URL and ask it to summarize the page.
-- Example: What major events did Lan Qichang experience last year, and how did they turn out? 
+- Example: What major events did Lan Qichang experience last year, and how did they turn out?
 - Find Mr. Lan’s 2023 year-end review on his WeChat account, send the link https://mp.weixin.qq.com/s/gLk3mC_tMacMEupJDPsbNg to Kimi, and enter “What major events did Lan Qichang experience last year, and how did they turn out?”
 
 ### Q5. How did Lan Qichang’s investments do last year? Show returns and investment advice for each asset class in a table.

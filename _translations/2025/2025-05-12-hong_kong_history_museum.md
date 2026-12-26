@@ -53,7 +53,7 @@ The terracotta warriors, Han figurines and animal sculptures all have their own 
 ![05_terracotta_kneeling_archer.JPG](/images/2025/2025-05-12-hong_kong_history_museum/05_terracotta_kneeling_archer.JPG)
 ![08_bronze_chariot_no_1.JPG](/images/2025/2025-05-12-hong_kong_history_museum/08_bronze_chariot_no_1.JPG)
 
-Our girls especially loved the little animal sculptures. They were overjoyed at the sheep and goats. Bronze Chariot and Horses No. 1 is a reproduction but most other pieces are original. A chance to feel the appeal of Qin and Han culture up close. 
+Our girls especially loved the little animal sculptures. They were overjoyed at the sheep and goats. Bronze Chariot and Horses No. 1 is a reproduction but most other pieces are original. A chance to feel the appeal of Qin and Han culture up close.
 ![06_painted_cavalry_figurines.JPG](/images/2025/2025-05-12-hong_kong_history_museum/06_painted_cavalry_figurines.JPG)
 ![07_pottery_animal_figurines.JPG](/images/2025/2025-05-12-hong_kong_history_museum/07_pottery_animal_figurines.JPG)
 
@@ -70,7 +70,7 @@ The cultural exchange section had a screening area showing a documentary on Qin 
 
 After the exhibition we headed to the interactive area outside. There were fun display boards with props you could pick up for photos. There was also an educational booklet you could stamp with three designs, “Great Fortune to Panyu,” a five-zhu coin and a roof tile end. The girls had a ball.
 
-The national security exhibition's interactive area on the first level was popular too. Queue for a quiz and you could fish out a surprise egg for a small gift. Coral got lucky with a little panda charm and Sea Bunny got a timer and other trinkets. Everyone was delighted. 
+The national security exhibition's interactive area on the first level was popular too. Queue for a quiz and you could fish out a surprise egg for a small gift. Coral got lucky with a little panda charm and Sea Bunny got a timer and other trinkets. Everyone was delighted.
 
 ## Exploring upstairs — Different sides of the country and our city
 ![15_rockets.JPG](/images/2025/2025-05-12-hong_kong_history_museum/15_rockets.JPG)
@@ -85,7 +85,7 @@ After the national security exhibition we moved to the permanent Hong Kong histo
 ## A good meal to finish a full day
 ![17_ferry.JPG](/images/2025/2025-05-12-hong_kong_history_museum/17_ferry.JPG)
 
-It was after one when we finished. We left the museum for lunch at nearby Yuen Long Bing Sutt. The restaurant is known for pork dishes and we tried the pork chop rice among other things. Very good. After enjoying our meal we set off for home, bringing a full and satisfying museum outing to a close. 
+It was after one when we finished. We left the museum for lunch at nearby Yuen Long Bing Sutt. The restaurant is known for pork dishes and we tried the pork chop rice among other things. Very good. After enjoying our meal we set off for home, bringing a full and satisfying museum outing to a close.
 
 ## Links
 https://hk.history.museum/ Hong Kong Museum of History official website

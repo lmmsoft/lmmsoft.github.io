@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 93 — Just Over Three Months Here and the Girls’ Spoken English Has Come So Far"
+title: "Hong Kong Diary, Day 93: Just Over Three Months Here and the Girls’ Spoken English Has Come So Far"
 date: 2024-12-18T12:00:00+08:00
 author: lmm333
 comments: true
@@ -22,14 +22,14 @@ Grandpa and Grandma arrived in Hong Kong tonight. They’d forgotten their tooth
 
 <!--more-->
 
-I was thrilled. Here was proof that the girls could already manage basic conversations in English, even playing interpreter in everyday life, turning Grandpa’s request in Chinese into English that our helper understood exactly. What a lovely demonstration of how far their spoken English has come! 
+I was thrilled. Here was proof that the girls could already manage basic conversations in English, even playing interpreter in everyday life, turning Grandpa’s request in Chinese into English that our helper understood exactly. What a lovely demonstration of how far their spoken English has come!
 
 ## A Big Breakthrough in Speaking
 I still remember the English assessment at the language center downstairs before we enrolled them, just after we arrived. Both girls understood a few instructions in English but struggled to speak. They could manage a few simple words. Neither could put together a complete sentence.
 
 Now they can tell our helper in English when they want a snack, need the bathroom, or want to go out and play. They can even manage longer sentences and express more complicated feelings, complaining and wheedling in English. That’s a huge leap.
 
-Their listening has come along in leaps and bounds too. They understand most of what’s said in everyday conversation. We’re so pleased, and it really brings home how important the language environment is. 
+Their listening has come along in leaps and bounds too. They understand most of what’s said in everyday conversation. We’re so pleased, and it really brings home how important the language environment is.
 
 ![02_hailey_gate.JPG](/images/2024/2024-12-18-hong_kong_diary_d93/02_hailey_gate.JPG)
 

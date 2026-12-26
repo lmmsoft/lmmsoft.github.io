@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 8 — After-School Care, Tutoring and Scouts at Western District Community Centre"
+title: "Hong Kong Diary, Day 8: After-School Care, Tutoring and Scouts at Western District Community Centre"
 date: 2024-09-23T12:00:00+08:00
 author: lmm333
 comments: true

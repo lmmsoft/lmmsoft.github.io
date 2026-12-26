@@ -87,7 +87,7 @@ Problems
 
 ```
 On Linux you currently sign in using Tencent's packaged version of WeChat Web. How painful is this web version to use? Let me tell you.
-1. You can't sign in normally. First you have to register your public IP address, organization name or WeChat ID with Tencent. 
+1. You can't sign in normally. First you have to register your public IP address, organization name or WeChat ID with Tencent.
 2. This version doesn't support voice calls, video calls or saving chat history.
 
 Essentially Tencent added an operating system version check to the WeChat client listed by UnionTech. If it detects an activated copy of UOS you can sign in without joining Tencent's allowlist.

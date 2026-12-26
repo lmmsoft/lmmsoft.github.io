@@ -1,5 +1,5 @@
 ---
-title: "Hong Kong Diary, Day 4 — Thinking About the Girls’ Routines and Social Lives"
+title: "Hong Kong Diary, Day 4: Thinking About the Girls’ Routines and Social Lives"
 date: 2024-09-19T12:00:00+08:00
 author: lmm333
 comments: true

@@ -32,7 +32,7 @@ Time — 2h56m
 
 ### Saturday, May 7
 
-1. Woke sometime after six, afraid I'd oversleep. 
+1. Woke sometime after six, afraid I'd oversleep.
 2. Got up at 7:30. Most things packed the night before. One big bag plus the bike.
 3. Got a cab at 8:20, a Ford SUV. Took both wheels off and folded the rear seats down to fit the bike in.
 4. Set off for Taizhou at nine. Bieke driving, Zhang Xiao riding shotgun and me resting in the back.
@@ -65,7 +65,7 @@ Time — 2h56m
 
 ![img_5.png](/images/2016-05-09-taizhou_olympic_distance_triathlon_race/img_5.png)
 
-### Bike 1:12:16, PB, 11th of 17 
+### Bike 1:12:16, PB, 11th of 17
 - My biggest improvement. From 1:30 in Anting to 1:18 in Fuyang to 1:12 in Taizhou. So happy! Some of that is course difficulty and distance, of course, but you can clearly see the payoff from all that shopping and better technique.
 - At first I just couldn't get my feet into the shoes. Wasted quite a while and finally had to slow to a crawl and use my hands. I see the point of tri shoes with heels you can open up.
 - Then I was out on my own cutting through the wind, around 30 km/h into it and over 35 with it behind me. My U-turn technique is poor. I didn't dare lean into corners and unclipped and clipped back in every time. Lost quite a bit of time.
