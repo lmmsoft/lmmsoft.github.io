@@ -87,7 +87,7 @@ We could adapt his approach and code to write books of our own too.
 Technology really is changing the way we create things. Li Xiaolai's experiment gives us a glimpse of AI's enormous potential for language learning and writing books. At the same time, it raises questions worth discussing about creating work this way.
 What do you think? Let's talk in the comments!
 
-TBD：
+TBD
 - Post it myself
 - Share on Shengcai
 - Post in various groups

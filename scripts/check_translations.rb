@@ -2,7 +2,6 @@
 require 'yaml'
 require 'date'
 require 'rexml/document'
-require 'cgi'
 require 'uri'
 require 'set'
 
@@ -18,9 +17,10 @@ def check_page(url, lang, other)
   raise "Wrong language on #{url}" unless html.include?(%(<html lang="#{lang}">))
   switch = html[/<nav class="language-switch".*?<\/nav>/m]
   raise "Wrong language switch on #{url}" unless switch&.include?(%(href="#{other}"))
-  alternates = html.scan(/<link rel="alternate" hreflang="[^"]+" href="([^"]+)"/).flatten
-  paths = alternates.map { |href| URI.parse(href).path }
-  raise "Wrong alternate URLs on #{url}" unless paths.sort == [url, other].sort
+  alternates = html.scan(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/)
+  other_lang = lang == 'en' ? 'zh-CN' : 'en'
+  paths = alternates.map { |language, href| [language, URI.parse(href).path] }
+  raise "Wrong alternate URLs on #{url}" unless paths.sort == [[lang, url], [other_lang, other]].sort
   html
 end
 
@@ -64,16 +64,23 @@ raise 'Unequal trip counts' unless travel.scan('class="travel-entry"').size == e
 
 orphaned = translations.reject { |path| originals.include?(path.sub('_translations/', '_posts/')) }
 raise "Orphaned translations: #{orphaned.join(', ')}" unless orphaned.empty?
-%w[/ /archives/ /category/ /tags/ /guestbook/ /about/ /list/ /travel/].each do |url|
+%w[/ /home/ /archives/ /category/ /tags/ /guestbook/ /about/ /list/ /travel/].each do |url|
   check_page(url, 'zh-CN', "/en#{url}")
   check_page("/en#{url}", 'en', url)
 end
 archive = File.read('_site/en/archives/index.html').scan(/&raquo; <a href="([^"]+)"/).flatten
+zh_archive = File.read('_site/archives/index.html').scan(/&raquo; <a href="([^"]+)"/).flatten
+zh_expected = originals.filter_map do |source|
+  data, = read_post(source)
+  data.fetch('permalink') unless data['published'] == false
+end
+raise 'Incorrect or duplicate entries in Chinese archive' unless zh_archive.sort == zh_expected.sort
 feed = REXML::Document.new(File.read('_site/en/feed.xml'))
 links = feed.get_elements('rss/channel/item/link').map { |link| URI.parse(link.text).path }
 home = ['_site/en/index.html', *Dir['_site/en/page/*/index.html']].flat_map do |file|
   url = file.delete_prefix('_site').delete_suffix('index.html')
   html = check_page(url, 'en', url.delete_prefix('/en'))
+  check_page(url.delete_prefix('/en'), 'zh-CN', url)
   html.scan(/class="post-link" href="([^"]+)"/).flatten
 end
 { 'archive' => archive, 'feed' => links, 'paginator' => home }.each do |name, urls|
@@ -91,5 +98,5 @@ if missing.delete(chinese_only)
 end
 unless missing.empty?
   warn "Missing translations (#{missing.size}):\n#{missing.join("\n")}"
-  exit 1 unless ARGV.include?('--allow-missing')
+  exit 1
 end
