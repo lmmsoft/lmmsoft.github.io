@@ -6,7 +6,7 @@ JEKYLL = $(DOCKER_RUN) $(RUBY_IMAGE) bash -lc 'gem install bundler -v $(BUNDLER_
 .PHONY: build serve verify
 
 build:
-	$(JEKYLL) JEKYLL_ENV=production bundle _$(BUNDLER_VERSION)_ exec jekyll build'
+	$(JEKYLL) JEKYLL_ENV=production bundle _$(BUNDLER_VERSION)_ exec jekyll build && bundle _$(BUNDLER_VERSION)_ exec jekyll doctor'
 	python3 scripts/verify_site.py _site
 
 serve:

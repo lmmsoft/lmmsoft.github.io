@@ -11,10 +11,10 @@
 
 1. Docker 使用 `BUNDLE_FROZEN=true` 防止构建时修改锁文件；构建由与 `Gemfile.lock` 冲突的 Jekyll 3.8.5，改为 Ruby 3.3.6 + Bundler 2.4.19，并由锁文件安装 Jekyll（当前锁定 4.4.1）。
 2. PR 触发相同的生产构建与兼容性验证，但明确不部署；每个 PR 使用独立并发组，不会取消正式部署。
-3. 标准库验证器检查旧入口、两个 feed、图片入口、旅行页相关文章链接及对应目标文件、Disqus 嵌入。错误 XML 会作为门禁失败报告。
+3. 标准库验证器检查旧入口、两个 feed、图片入口、旅行页相关文章链接及对应目标文件、留言簿和样本文章的评论组件。错误 XML 会作为门禁失败报告。
 4. 修复 `/feed.xml` 中指向不存在 `/zfeed.xml` 的 self link，并避免 `site.url` 尾斜杠导致双斜杠 URL。
 
-回滚：整体可通过 `git revert <A04 commit>` 原子回滚；若只需撤销构建收敛，可恢复 `makefile` 与工作流；若只需撤销 RSS 行为，可单独恢复 `feed.xml`。本变更不改 permalink、内容数据或生产状态，无数据迁移/回填。
+回滚：整体可通过 `git revert <A04 commit>` 原子回滚；若只需撤销构建收敛，可恢复 `makefile` 与工作流；若要撤销 URL 变更，请一并恢复站点 URL、页面头、RSS 模板及 Atom ID 插件，并核对历史订阅标识。本变更不改 permalink、内容数据或生产状态，无数据迁移/回填。
 
 ## 2. 来源与对账边界
 
@@ -34,7 +34,7 @@
 | 内容读者 | 打开收藏的旧文章、分类/标签、旅行页和图片 | 原 URL 与核心浏览路径继续工作 |
 | RSS 阅读器用户 | 继续订阅 RSS 2.0 或 Atom | feed 是有效 XML，自描述 URL 正确，文章 URL 无异常双斜杠 |
 | 评论用户 | 从文章页加载历史 Disqus 线程 | `disqus_shortname` 和文章 URL 语义不变 |
-| 审阅者 | 在 PR 中判断升级是否破坏站点 | PR 自动构建并运行兼容性契约，不触发部署 |
+| 审阅者 | 在 PR 中判断升级是否破坏站点 | PR 自动构建并运行兼容性检查，不触发部署 |
 
 ### 3.2 输入、输出与状态约定
 
@@ -78,7 +78,7 @@
 
 1. 维护者 checkout 分支，运行 `make build`；Docker 内安装锁定 Bundler 和锁文件依赖，生成 `_site/`，宿主 Python 验证契约。
 2. 本地预览运行 `make serve` 后访问 `http://localhost:4000/`，检查桌面与 375px 手机视口：首页、文章、分类、标签、旅行页；停止容器即结束，不产生云服务。
-3. 提交 PR 后，GitHub Actions 在 `ubuntu-22.04` 构建、验证、上传预览构建 artifact；PR 事件跳过 deploy。
+3. 提交 PR 后，GitHub Actions 在 `ubuntu-22.04` 构建、运行 jekyll doctor 和回归测试、验证生成物；PR 事件跳过 deploy。
 4. 合并仍由维护者决定；A04 不执行合并或正式部署。
 
 维护责任：仓库维护者维护 Gemfile/锁文件与内容；修改固定 URL、feed、评论或旅行模板的人同步更新验证器；GitHub 托管 runner 与 Pages 的可用性由 GitHub 提供，故障时不绕过门禁发布。
@@ -111,7 +111,7 @@
 ### 3.10 可复现验收标准
 
 1. `make build` 在 Docker 可用且能访问 RubyGems 的环境退出 0，且实际使用锁文件；日志显示 Jekyll 4.4.1、Bundler 2.4.19。
-2. `python3 scripts/verify_site.py _site` 退出 0；固定入口、RSS/Atom XML、RSS self link、旅行文章链接、Disqus 嵌入均通过。
+2. `python3 scripts/verify_site.py _site` 退出 0；固定入口、RSS/Atom XML、RSS self link、旅行文章链接、留言簿和样本文章的评论组件均通过。
 3. PR 工作流 build 通过且 deploy 显示 skipped；push 到允许分支时原部署拓扑不变。
 4. `make serve` 后桌面与 375×812 视口无横向溢出；导航中“我的清单”在“旅行”之前；旅行关联可点击。
 5. 抽样旧文章 URL、分类、标签、图片均返回 200；RSS 阅读器可重新拉取且无需改订阅 URL。
@@ -122,6 +122,8 @@
 2. **是否接受 Jekyll 4.4.1 为基线，还是将 Gemfile 收紧为 `~> 4.4.1`？** 本 PR 保持现有约束与 lock，避免额外依赖变更。
 3. **P1 的移动端验收设备**：优先指定 Chrome 375×812 + 一台真实 iOS/Android；若只做浏览器仿真，需要明确接受第三方评论的设备差异风险。
 
-### CI follow-up
+### 订阅与评论兼容
 
-The first real PR build succeeded but the verification gate caught a double slash in the feed self URL. The configured site origin is now normalized without a trailing slash, matching the absolute URL contract. The updated PR CI run is the acceptance source.
+文章的可点击链接只保留一个路径分隔符。旧 RSS GUID、Atom feed ID 和 entry ID 沿用已发布的双斜杠格式，避免阅读器将旧文识别为新文。升级 jekyll-feed 时需重新验证生成的 XML，尤其是依赖插件模板的 `_plugins/legacy_atom_ids.rb`。
+
+留言簿与旅行页首篇关联文章必须加载同一种评论组件，支持现有 Disqus 和后续 Giscus。检查不会提交评论，也不会访问外部服务。

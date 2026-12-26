@@ -7,10 +7,10 @@
 | 默认分支 | GitHub 公共页面显示 `master` | 无 | 不改 | 2026-10-04 页面确认；Settings 未读取 |
 | 生产构建 | Ruby 3.3 + Bundler 2.4.19 + lock 中 Jekyll 4.4.1 | CI `bundle exec jekyll build` | Make 从 Jekyll 3.8.5 对齐此链路 | 云端缺 Docker/RubyGems 403，待 CI 实证 |
 | 首页与旧 URL | permalink 不变 | `/index.html` 和固定入口存在 | 不改 permalink | URL 全量 baseline 为 P1/P2 |
-| RSS 2.0 | `/feed.xml` | XML 可解析，self URL 精确匹配 | `/zfeed.xml` 修为 `/feed.xml`；使用 `absolute_url` | 源码已测；需真实构建 |
-| Atom | `/feed.atom` | XML 可解析 | 不改 | 真实阅读器待测 |
+| RSS 2.0 | `/feed.xml` | XML 可解析，self URL 精确匹配，文章 GUID 保持兼容 | `/zfeed.xml` 修为 `/feed.xml`；使用 `absolute_url` | 源码已测；需真实构建 |
+| Atom | `/feed.atom` | XML 可解析，首页订阅链接、feed ID 和文章 ID 格式正确 | 保留历史 ID | 真实阅读器待测 |
 | 图片 | 原 `/images/**` 路径 | `/images/favicon.ico` 存在 | 不搬迁/压缩 | 全量引用/浏览器加载待测 |
-| 评论 | Disqus shortname `lmm333` | 至少一页含 embed | 不改 identifier/shortname | 历史线程与第三方加载待线上人工测 |
+| 评论 | Disqus shortname `lmm333` | 留言簿和样本文章只含同一种组件，支持 Disqus 或 Giscus | 不改 identifier/shortname | 历史线程与第三方加载待线上人工测 |
 | 分类 | `/category/` | 固定入口存在 | 不改 | 内容抽样待测 |
 | 标签 | `/tags/` | 固定入口存在 | 不改 | 内容抽样待测 |
 | 旅行页 | `/travel/`；YAML + Liquid + `travel_id` | 相关文章列表非空且站内链接目标存在 | 不改 112/60 数据 | 桌面/手机和历史准确性待人工复核 |

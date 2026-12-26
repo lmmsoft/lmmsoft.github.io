@@ -11,7 +11,10 @@ import xml.etree.ElementTree as ET
 from urllib.parse import unquote, urlsplit
 
 
+ORIGIN = "https://lmmsoft.github.io"
+ATOM = "{http://www.w3.org/2005/Atom}"
 REQUIRED_PATHS = (
+    "guestbook/index.html",
     "index.html",
     "404.html",
     "archives/index.html",
@@ -27,9 +30,7 @@ REQUIRED_PATHS = (
 class PageSignals(HTMLParser):
     def __init__(self) -> None:
         super().__init__()
-        self.links: list[str] = []
-        self.images: list[str] = []
-        self.scripts: list[str] = []
+        self.atom_links: list[str] = []
         self.article_links: list[str] = []
         self.article_list_depth = 0
 
@@ -39,13 +40,8 @@ class PageSignals(HTMLParser):
             self.article_list_depth += 1
         if tag == "a" and values.get("href") and self.article_list_depth:
             self.article_links.append(values["href"] or "")
-        if tag == "a" and values.get("href"):
-            self.links.append(values["href"] or "")
-        elif tag == "img" and values.get("src"):
-            self.images.append(values["src"] or "")
-        elif tag == "script" and values.get("src"):
-            self.scripts.append(values["src"] or "")
-
+        if tag == "link" and values.get("rel") == "alternate" and values.get("type") == "application/atom+xml":
+            self.atom_links.append(values.get("href") or "")
 
     def handle_endtag(self, tag: str) -> None:
         if tag == "ul" and self.article_list_depth:
@@ -85,10 +81,35 @@ def main() -> int:
             for node in root.findall("./channel/{http://www.w3.org/2005/Atom}link")
             if node.attrib.get("rel") == "self"
         ]
-        expected = "https://lmmsoft.github.io/feed.xml"
+        expected = ORIGIN + "/feed.xml"
         if self_links != [expected]:
             errors.append(f"RSS self link 应为 {expected}，实际为 {self_links}")
 
+        items = root.findall("./channel/item")
+        if not items:
+            errors.append("RSS 无文章")
+        for item in items:
+            link = item.findtext("link", "")
+            path = link.removeprefix(ORIGIN)
+            if not link.startswith(ORIGIN + "/") or "//" in path:
+                errors.append(f"RSS 文章链接错误: {link}")
+            # Existing readers key articles by the original double-slash ID.
+            if item.findtext("guid") != ORIGIN + "/" + path:
+                errors.append(f"RSS GUID 已改变: {link}")
+
+    if "feed.atom" in feeds:
+        atom = feeds["feed.atom"]
+        if atom.findtext(ATOM + "id") != ORIGIN + "//feed.atom":
+            errors.append("Atom feed ID 已改变")
+        entries = atom.findall(ATOM + "entry")
+        if not entries or any(not (e.findtext(ATOM + "id") or "").startswith(ORIGIN + "//") for e in entries):
+            errors.append("Atom 文章 ID 缺失或格式改变")
+
+    home = site / "index.html"
+    if home.is_file() and parse_page(home).atom_links != [ORIGIN + "/feed.atom"]:
+        errors.append("首页 Atom 订阅地址错误")
+
+    pages = [site / "guestbook/index.html"]
     travel = site / "travel/index.html"
     if travel.is_file():
         signals = parse_page(travel)
@@ -105,15 +126,22 @@ def main() -> int:
                 continue
             if not target.is_file() and not (target / "index.html").is_file():
                 errors.append(f"旅行页相关文章目标不存在: {link}")
+            elif len(pages) == 1:
+                pages.append(target if target.is_file() else target / "index.html")
 
-    post_pages = sorted(site.glob("**/*.html"))
-    has_disqus = False
-    for path in post_pages:
-        if "disqus.com/embed.js" in path.read_text(encoding="utf-8", errors="ignore"):
-            has_disqus = True
-            break
-    if not has_disqus:
-        errors.append("生成页面中未发现 Disqus 评论嵌入")
+    # Check actual comment entry points, not incidental snippets in article text.
+    embeds = set()
+    for page in pages:
+        if not page.is_file():
+            continue
+        html = page.read_text(encoding="utf-8")
+        disqus = 'id="disqus_thread"' in html and "disqus.com/embed.js" in html
+        giscus = 'src="https://giscus.app/client.js"' in html
+        if disqus == giscus:
+            errors.append(f"{page.relative_to(site)} 必须且只能加载一种评论组件")
+        embeds.add((disqus, giscus))
+    if len(embeds) > 1:
+        errors.append("留言簿和文章使用了不同的评论组件")
 
     if errors:
         print("兼容性验证失败:", file=sys.stderr)
