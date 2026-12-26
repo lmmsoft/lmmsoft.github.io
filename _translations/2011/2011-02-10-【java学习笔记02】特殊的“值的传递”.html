@@ -1,0 +1,29 @@
+---
+title: "Java Study Notes 02 — A Special Case of “Pass by Value”"
+date: 2011-02-10 15:09:35 +0800
+published: true
+comments: true
+category: 挨踢生涯
+moveForm: blog.163.com
+layout: post
+lang: en
+locale: en
+translation_of: '_posts/2011/2011-02-10-【java学习笔记02】特殊的“值的传递”.html'
+---
+<P>(1).String</P>
+<P>// Primitive types -&gt; pass by value (pass the value)<BR>// Reference types -&gt; pass by reference (pass the address)<BR>// String is a special case of passing by reference. Because the string has a fixed length, the result is like passing by value.</P>
+<P>public class TestString {<BR>&nbsp;&nbsp;&nbsp; static void change(String a, StringBuffer b) {<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; a = "changed fixed-length";<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; // b.append("changed variable-length");<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; b.replace(0, b.length(), "changed variable-length");<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; System.out.println(a);<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; System.out.println(b);<BR>&nbsp;&nbsp;&nbsp; }</P>
+<P>&nbsp;&nbsp;&nbsp; public static void main(String[] args) {<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; String a = new String("fixed-length");<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; StringBuffer b = new StringBuffer("variable-length");<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; System.out.println(a);<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; System.out.println(b);</P>
+<P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; change(a, b);<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; System.out.println(a);<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; System.out.println(b);</P>
+<P>/*<BR>Output<BR>fixed-length<BR>variable-length</P>
+<P>changed fixed-length<BR>changed variable-length</P>
+<P>fixed-length<BR>changed variable-length<BR>&nbsp;*/<BR>&nbsp;&nbsp;&nbsp; }<BR>}</P>
+<P><BR>&nbsp;</P>
+<P>(2) Swapping objects<BR>public class valuePKreference {</P>
+<P>&nbsp;&nbsp;&nbsp; int a, b;</P>
+<P>&nbsp;&nbsp;&nbsp; static void change(valuePKreference v1, valuePKreference v2) {<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; v1.a++;<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; v2.a++;<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; valuePKreference v3;<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; v3 = v1;<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; v1 = v2;<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; v2 = v3;</P>
+<P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; System.out.println("inside chang");<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; System.out.println("v1.a=" + v1.a);<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; System.out.println("v1.b=" + v1.b);<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; System.out.println("v2.a=" + v2.a);<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; System.out.println("v2.b=" + v2.b);<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; System.out.println("v3.a=" + v3.a);<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; System.out.println("v3.b=" + v3.b);<BR>&nbsp;&nbsp;&nbsp; }</P>
+<P>&nbsp;&nbsp;&nbsp; public static void main(String[] args) {<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; valuePKreference v1 = new valuePKreference();<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; v1.a = 1;<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; v1.b = 1;<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; valuePKreference v2 = new valuePKreference();<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; v2.a = 10;<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; v2.b = 10;<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; System.out.println("before chang");<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; System.out.println("v1.a=" + v1.a);<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; System.out.println("v1.b=" + v1.b);<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; System.out.println("v2.a=" + v2.a);<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; System.out.println("v2.b=" + v2.b);<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; change(v1, v2);<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; System.out.println("after chang");<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; System.out.println("v1.a=" + v1.a);<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; System.out.println("v1.b=" + v1.b);<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; System.out.println("v2.a=" + v2.a);<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; System.out.println("v2.b=" + v2.b);<BR>&nbsp;&nbsp;&nbsp; }<BR>}<BR>/*<BR>&nbsp;before chang<BR>v1.a=1<BR>v1.b=1<BR>v2.a=10<BR>v2.b=10<BR>inside chang<BR>v1.a=11<BR>v1.b=10<BR>v2.a=2<BR>v2.b=1<BR>v3.a=2<BR>v3.b=1<BR>after chang<BR>v1.a=2<BR>v1.b=1<BR>v2.a=11<BR>v2.b=10<BR>&nbsp;*/</P>
+<P>Explanation:</P>
+<P>1. Because the argument is passed by reference, a increases after change.</P>
+<P>2. The swap operates on the newly created v1, v2, and v3, so you can see the values change while the original data stays the same. In other words, all we’ve done is<STRONG>swap the targets of the new objects’ pointers. The data they point to hasn’t moved.</STRONG></P>

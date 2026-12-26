@@ -1,0 +1,13 @@
+---
+title: "POJ 3543"
+date: 2011-02-12 19:39:00 +0800
+published: true
+comments: true
+category: acm比赛
+moveForm: baidu_qing
+layout: post
+lang: en
+locale: en
+translation_of: '_posts/2011/2011-02-12-poj3543.html'
+---
+<div> <p><a rel="nofollow" href="http://poj.org/problem?id=3543"  >http://poj.org/problem?id=3543</a></p><p>Given a supply of black and white tiles, what’s the longest side you can make for a square of alternating colors like a chessboard?</p><p>Reading the solution first takes all the fun out of this one. Try it yourself. It’s easy:</p><p>&nbsp;</p><p>&nbsp;</p><p>Spoilers ahead. Proceed with caution!</p><p>The statement makes it sound like a total gimme, but with Total Submissions: 2130 Accepted: 919, maybe it’s only a little bit of a gimme.</p><p>The special cases: </p><p>1) If both tile counts are 0, print impossible.</p><p>2) If either count is 1, or both are 1, print 1.</p><p>Otherwise take the smaller of a and b, double it, add one, take the square root, and round down. Except when a==b, you skip the plus one. That’s where I got WA.</p><p>&nbsp;</p><p>Also, the limit is 1000 ms and there are plenty of 0 ms runs on the status page, but the fastest Java time is 6422 ms. I limped over the line in 8000+ ms, contributing three WAs (carelessness), one RE (no idea why), and two CEs (thanks to g++ being the default).</p><p>Haha, I’ve been off my game lately. Just writing this to let off steam!</p> </div>

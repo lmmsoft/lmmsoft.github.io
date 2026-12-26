@@ -1,0 +1,127 @@
+---
+title: "Studying HTTP"
+categories:
+- 学习笔记
+tags:
+- markdown
+published: true
+comments: true
+layout: post
+lang: en
+locale: en
+translation_of: '_posts/2012/2012-10-07-http协议学习.html'
+---
+<p><p>My first attempt at blogging in Markdown, hehe.<br />
+When editing, switch to HTML source mode and check “This post is formatted with Markdown.”</p></p>
+
+<p><h1>HTTP</h1></p>
+
+<p><h2>1. Features</h2></p>
+
+<p><ol>
+<li>Uses the client/server model</li>
+<li>Simple and fast</li>
+<li>Flexible. Can transfer any type of data, identified by Content-Type</li>
+<li>Connectionless</li>
+<li>Stateless
+<!--more--></li>
+</ol></p>
+
+<p><h2>2. Requests</h2></p>
+
+<p><h3>A request has three parts</h3></p>
+
+<p><ol>
+<li>Request line</li>
+<li>Message headers</li>
+<li>Request body</li>
+</ol></p>
+
+<p><h3>Request line</h3></p>
+
+<p><strong>Format</strong> Method URL HTTP-version &#92;r&#92;n</p>
+
+<p><strong>eg</strong> GET /a.html HTTP/1.1 &#92;r&#92;n</p>
+
+<p><h2>3. Responses</h2></p>
+
+<p><h3>A response has three parts</h3></p>
+
+<p><ol>
+<li>Status line</li>
+<li>Message headers</li>
+<li>Response body</li>
+</ol></p>
+
+<p><h3>Status line</h3></p>
+
+<p><strong>Format</strong>version status-code phrase &#92;r&#92;n</p>
+
+<p><strong>eg</strong> HTTP/1.1 200 OK</p>
+
+<p><h3>Status codes</h3></p>
+
+<p><strong>1XX</strong>Informational. Request received, processing continues</p>
+
+<p><strong>2XX</strong>Success</p>
+
+<p><pre><code>200 OK
+</code></pre></p>
+
+<p><strong>3XX</strong>Redirection</p>
+
+<p><strong>4XX</strong>Client error</p>
+
+<p><pre><code>400 Bad Request — invalid request
+401 unauthorized
+403 Forbidden — service denied
+404 not found
+</code></pre></p>
+
+<p><strong>5XX</strong>Server error</p>
+
+<p><pre><code>500 Internal Server Error — the server encountered an unexpected error
+503 Service Unavailable — the server can't handle the request right now. Try again later.
+</code></pre></p>
+
+<p><h2>Message headers</h2></p>
+
+<p>These include general, request, response and entity headers.</p>
+
+<p><h3>General headers</h3></p>
+
+<p><ol>
+<li>cache-control</li>
+<li>date</li>
+<li>connection</li>
+</ol></p>
+
+<p><h3>Request headers</h3></p>
+
+<p><pre><code>accept // Media type information
+accept=charset //gb2312
+accept-encoding //gzip.deflate
+accept-language //zh-cn
+authorization
+host // Host and port of the requested resource
+user-agent // Optional browser information
+</code></pre></p>
+
+<p><h3>Response headers</h3></p>
+
+<p><pre><code>location // Redirect destination
+server // Server version
+www-authenticate
+</code></pre></p>
+
+<p><h3>Entity headers</h3></p>
+
+<p><pre><code>content-encoding
+content-language
+content-length // Body length
+content-type //eg:text/html
+last-modified
+expires // Expiration time for caching
+GMT
+</code></pre>
+</p>

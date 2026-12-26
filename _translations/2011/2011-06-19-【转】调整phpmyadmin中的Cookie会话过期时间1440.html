@@ -1,0 +1,13 @@
+---
+title: "[Repost] Changing phpMyAdmin's 1440-Second Cookie Timeout"
+date: 2011-06-19 13:38:00 +0800
+published: true
+comments: true
+category: 挨踢生涯
+moveForm: baidu_qing
+layout: post
+lang: en
+locale: en
+translation_of: '_posts/2011/2011-06-19-【转】调整phpmyadmin中的Cookie会话过期时间1440.html'
+---
+<div> After logging in, I kept getting logged out automatically after 1,440 seconds of inactivity. So annoying to have to sign in several times a day. I figured the session was timing out, searched online and found a fix, haha! Jotting it down here.<br /><br />I keep getting “Login timed out (1,440 seconds of inactivity). Please log in again” in phpMyAdmin. It's a pain.<br /><br />Here's the suggested fix.<br /><br />Edit php.ini and find<br /><br />session.gc_maxlifetime = 1440<br /><br />Increase the value and apply the change.<br /><br />I tried it. No luck.<br /><p>&nbsp;</p><p>&nbsp;</p>What finally worked<br /><br />Open phpMyAdmin / libraries / config.default.php and edit<br /><br />$cfg['LoginCookieValidity'] = 1440;<br /><br />Change 1440 to a larger value.<br /><br /><br /><p>Note that $cfg['LoginCookieValidity'] must be no greater than session.gc_maxlifetime in php.ini. Otherwise phpMyAdmin reports “Your PHP configuration parameter session.gc_maxlifetime (external link, English) is shorter than the cookie lifetime you set in phpMyAdmin, so your login session will expire sooner than you specified in phpMyAdmin.”</p><p><br /></p><p>P.S. I got this working on both 3.4.2 and 3.3.3. In 3.4.2 you can change it directly under Settings > Features, but my php.ini caps it at 1440, so any higher setting only lasts for the current session.</p><p></p> </div>

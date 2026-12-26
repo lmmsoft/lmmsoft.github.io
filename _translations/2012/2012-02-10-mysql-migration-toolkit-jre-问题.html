@@ -1,0 +1,34 @@
+---
+title: "MySQL Migration Toolkit and the JRE"
+categories:
+- 挨踢生涯
+tags: []
+published: true
+comments: true
+layout: post
+lang: en
+locale: en
+translation_of: '_posts/2012/2012-02-10-mysql-migration-toolkit-jre-问题.html'
+---
+<p>I just ran into “Migration Toolkit failed with JRE 1.5” and looked it up online.</p>
+
+<p>Something was wrong with my local JRE. Even upgrading to 1.7 didn’t help.</p>
+
+<p>The official site says support for newer JREs is poor and suggests reverting to an older version. It also says these features are coming to Workbench 5.2 and recommends switching to Workbench. What a headache.</p>
+
+<p>Some people online also suggested the 64-bit JRE might be unsupported and switching to 32-bit would do the trick.</p>
+
+<p>After a lot of fiddling I finally got it working by specifying the JVM directory as a command-line argument.</p>
+
+<p>I pointed it to the JDK bundled with NetBeans. That way I didn’t even have to uninstall JDK 1.7.</p>
+
+<p>Here’s how:</p>
+
+<p>Create MySQLMigrationTool.cmd in the same directory as MySQLMigrationTool.exe.<br />
+Put the following in it:
+<pre class="brush:bash">cd
+MySQLMigrationTool.exe -jvm "C:\NetBeans7\jdk6\jre\bin\client\jvm.dll"</pre>
+&nbsp;</p>
+
+<p>The string in double quotes is the path to jvm.dll.<br />
+Double-click to run it and you’re done.</p>

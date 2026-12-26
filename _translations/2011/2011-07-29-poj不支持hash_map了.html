@@ -1,0 +1,13 @@
+---
+title: "POJ No Longer Supports hash_map"
+date: 2011-07-29 14:09:00 +0800
+published: true
+comments: true
+category: acm比赛
+moveForm: baidu_qing
+layout: post
+lang: en
+locale: en
+translation_of: '_posts/2011/2011-07-29-poj不支持hash_map了.html'
+---
+<div> <p>I read up on hash_map tonight and tried submitting a solution to POJ. Compile error.</p><p>&nbsp;</p><p>I found this thread.</p><p><a rel="nofollow" href="http://poj.org/showmessage?message_id=132010"  >http://poj.org/showmessage?message_id=132010</a></p><p>It says you could still get an accepted submission using hash_map in October 2009.</p><p>&nbsp;</p><p>So I pasted in the accepted code.</p><p><a rel="nofollow" href="http://poj.org/showcompileinfo?solution_id=9033090"  >http://poj.org/showcompileinfo?solution_id=9033090</a></p><p>Compile error. It said there was no ext/hash_map directory.</p><p>&nbsp;</p><p>Damn it, I can't take this anymore…</p><p>&nbsp;</p><p>ps:</p><p>With hash_map, G++ is about twice as fast as C++.</p><p>But…</p><p>I just tested map performance.</p><p>POJ 2503 is a straight dictionary lookup problem.</p><p>The code</p><p></p><p></p><p>int main() {</p><p>&nbsp; &nbsp; int len;</p><p>&nbsp; &nbsp; char str1[12], str2[12], fstr[30];</p><p>&nbsp; &nbsp; string temp;</p><p>&nbsp; &nbsp; map&lt;string, string&gt; dic;</p><p>&nbsp; &nbsp; while (gets(fstr)) {// Build the dictionary</p><p>&nbsp; &nbsp; &nbsp; &nbsp; if (strlen(fstr) == 0)</p><p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; break;</p><p>&nbsp; &nbsp; &nbsp; &nbsp; sscanf(fstr, &quot;%s %s&quot;, str1, str2);</p><p>&nbsp; &nbsp; &nbsp; &nbsp; dic[string(str2)] = string(str1);</p><p>&nbsp; &nbsp; }</p><p>&nbsp; &nbsp; while (scanf(&quot;%s&quot;, str2) != EOF) {// Look up a word</p><p>&nbsp; &nbsp; &nbsp; &nbsp; temp = dic[string(str2)];</p><p>&nbsp; &nbsp; &nbsp; &nbsp; if (temp.length() == 0)</p><p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; printf(&quot;eh\n&quot;);</p><p>&nbsp; &nbsp; &nbsp; &nbsp; else</p><p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; printf(&quot;%s\n&quot;, temp.c_str());</p><p>&nbsp; &nbsp; }</p><p>&nbsp; &nbsp; return 0;</p><p>}</p><p>I tried it lots of times.</p><p>c++&nbsp;800+ms</p><p>g++ 2000+ms</p><p>I don't normally see such a big gap. Is there something unusual about this problem?</p><p>100,000 words, unknown number of lookups.</p><p>Can anyone explain?</p> </div>
