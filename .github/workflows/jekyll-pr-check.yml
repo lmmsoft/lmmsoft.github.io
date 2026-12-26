@@ -37,3 +37,5 @@ jobs:
             abort "Disqus embed found in guestbook" if page.include?("disqus_thread") || page.match?(%r{disqus\.com/embed\.js|taboola\.com})
             abort "Unexpected Giscus embed state" unless page.include?("https://giscus.app/client.js") == !!enabled
           '
+      - name: Verify canonical URLs, redirects and feed IDs
+        run: python3 .github/scripts/check_blog_urls.py

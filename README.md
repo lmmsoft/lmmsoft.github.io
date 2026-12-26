@@ -31,10 +31,10 @@ Mingming's blog powered by Jekyll on Github, base on theme [Freshman21](http://g
 
 ### 历史评论备份与迁移
 
-- 合并前，在 [Disqus 管理后台的导出页](https://lmm333.disqus.com/admin/discussions/export/) 申请 XML 备份，等待并下载官方发送的导出链接。参考 [Disqus Comments Export](https://help.disqus.com/en/articles/1717164-comments-export)。
-- 导出文件可能包含邮箱、IP 等非公开字段，必须私下保存并限制访问，切勿提交到公开仓库。
-- Giscus 不会自动导入历史评论。建议先核对导出的 thread URL、当前 permalink、旧域名和重复线程，保留原始作者显示名、时间以及回复关系。若后续导入 GitHub Discussions，应明确标注为历史导入，不能冒充原评论者；strict matching 还需要按 [Giscus 进阶文档](https://github.com/giscus/giscus/blob/main/ADVANCED-USAGE.md) 写入匹配的哈希。
-- 本次迁移不删除 Disqus 账号、站点或其远程数据。历史评论暂不在新组件中显示；在取得并审阅备份后，另行实施历史评论归档或迁移。
+- 已按 [Disqus 导出指南](https://help.disqus.com/en/articles/1717164-comments-export) 备份历史评论。原始导出包含非公开字段，仅限本地保存，切勿提交到公开仓库。
+- 已核实的历史评论已导入 [GitHub Discussions](https://github.com/lmmsoft/lmmsoft.github.io/discussions)。同一篇文章的旧线程合并到当前 permalink 对应的讨论，保留原回复关系。历史评论中的署名和时间来自原始记录，GitHub 显示的提交账号和时间对应实际导入操作。
+- Giscus 按浏览器路径严格匹配。请保持 `url` 不带末尾斜杠，文章 permalink 以单个 `/` 开头。更名时应同步检查旧地址跳转和 [严格匹配标记](https://github.com/giscus/giscus/blob/main/ADVANCED-USAGE.md)，以免同一篇文章产生多个讨论。
+- 订阅链接使用规范地址，RSS GUID 和 Atom ID 保留历史值，避免订阅器重复收录。构建后运行 `python3 .github/scripts/check_blog_urls.py` 检查文章、跳转和订阅源。
 
 ## Local Debug in Docker
 总是 jekyll build 失败，记录下过程和相关资料，未来再说
