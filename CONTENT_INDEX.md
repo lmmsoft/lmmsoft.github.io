@@ -1,0 +1,590 @@
+# 内容目录
+- Generated at: 2025-12-07T20:44:11
+- 功能：快速浏览文章/草稿状态（按年分组，日期降序）
+- 生成：python scripts/generate_content_index.py
+
+## 2025（发布: 39, 待发布: 0, 草稿: 12）
+| 日期 | 标题 | 是否发布 | 类型 | 有图片 | 格式 | 相对路径 | 备注 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2025-11-30 | [正式把我的笔记系统迁移到 Obsidian，为了和 AI 配合](https://lmmsoft.github.io/migration_to_obsidian_for_ai/) | ✅ | post | ➖ | md | [_posts/2025/2025-11-30-migration_to_obsidian_for_ai.md](_posts/2025/2025-11-30-migration_to_obsidian_for_ai.md) |  |
+| 2025-11-29 | [幼儿园亲子活动日，香港大棠有机生态园游玩全纪实](https://lmmsoft.github.io/datang_parent_child_day/) | ✅ | post | ➖ | md | [_posts/2025/2025-11-29-datang-parent-child-day.md](_posts/2025/2025-11-29-datang-parent-child-day.md) |  |
+| 2025-11-25 | [如何降级 cursor-agent /cursor-cli](https://lmmsoft.github.io/cursor_agent_downgrade/) | ✅ | post | ➖ | md | [_posts/2025/2025-11-25-how-to-downgrade-cursor-agent-cli.md](_posts/2025/2025-11-25-how-to-downgrade-cursor-agent-cli.md) |  |
+| 2025-11-01 | [Gemini CLI 登录踩坑记录：GOOGLE_CLOUD_PROJECT_ID 的坑与解法](https://lmmsoft.github.io/gemini-cli-login-issue/) | ✅ | post | 🖼️ | md | [_posts/2025/2025-11-02-gemini-cli-login-issue.md](_posts/2025/2025-11-02-gemini-cli-login-issue.md) |  |
+| 2025-10-30 | [打印的不只是文件，还有生活的小幸福](https://lmmsoft.github.io/printing_not_just_files/) | ✅ | post | ➖ | md | [_posts/2025/2025-10-31-printing-not-just-files.md](_posts/2025/2025-10-31-printing-not-just-files.md) |  |
+| 2025-10-26 | [在 MacOS 上，成功恢复存储卡上被误删的照片](https://lmmsoft.github.io/mac_file_recovery/) | ✅ | post | ➖ | md | [_posts/2025/2025-10-27-mac_file_recovery.md](_posts/2025/2025-10-27-mac_file_recovery.md) |  |
+| 2025-10-20 | [AI CLI 工具：Claude Code, Codex, Gemini CLI, Qwen code, CodeBuddy cli, cursor-agent 我的常用命令](https://lmmsoft.github.io/ai_cli_tools/) | ✅ | post | ➖ | md | [_posts/2025/2025-10-20-ai_cli_tools.md](_posts/2025/2025-10-20-ai_cli_tools.md) |  |
+| 2025-09-27 | [双胞胎女儿一年借书122本，这份9月私藏书单请收好！ \| 2025-09 童书清单](https://lmmsoft.github.io/2025-09-children-book-recommendations/) | ✅ | post | 🖼️ | md | [_posts/2025/2025-09-27-2025_09_children_book_recommendations.md](_posts/2025/2025-09-27-2025_09_children_book_recommendations.md) |  |
+| 2025-06-15 | [港漂日记62：父亲节独自带娃，室内游戏、香港公园探展、观鸟、品味米其林餐厅](https://lmmsoft.github.io/hong_kong_diary_62_fathers_day/) | ✅ | post | ➖ | md | [_posts/2025/2025-06-15-hong_kong_diary_62_fathers_day.md](_posts/2025/2025-06-15-hong_kong_diary_62_fathers_day.md) |  |
+| 2025-06-04 | [南航随心飞机票爬虫解密 acw_sc__v2](https://lmmsoft.github.io/acw_sc__v2/) | ✅ | post | ➖ | md | [_posts/2025/2025-06-04-acw_sc__v2.md](_posts/2025/2025-06-04-acw_sc__v2.md) |  |
+| 2025-05-16 | [港漂日记61：香港私立诊所首诊：商业医保如何改变我的就医体验？](https://lmmsoft.github.io/hong_kong_diary_61_private_clinic/) | ✅ | post | 🖼️ | md | [_posts/2025/2025-05-16-hong_kong_diary_61_private_clinic.md](_posts/2025/2025-05-16-hong_kong_diary_61_private_clinic.md) |  |
+| 2025-05-12 | [香港历史博物馆：看秦始皇兵马俑，还能和孔子比身高？](https://lmmsoft.github.io/hong_kong_history_museum/) | ✅ | post | 🖼️ | md | [_posts/2025/2025-05-12-hong_kong_history_museum.md](_posts/2025/2025-05-12-hong_kong_history_museum.md) |  |
+| 2025-05-11 | [港漂日记59：母亲节礼物！AI 涂色小技巧，让孩子的爱跃然纸上](https://lmmsoft.github.io/hong_kong_diary_59_mothers_day/) | ✅ | post | 🖼️ | md | [_posts/2025/2025-05-11-hong_kong_diary_59_mothers_day.md](_posts/2025/2025-05-11-hong_kong_diary_59_mothers_day.md) |  |
+| 2025-05-10 | [港漂日记60：西营盘网红旧书店 Book & Go 淘书记](https://lmmsoft.github.io/hong_kong_diary_60_book_and_go/) | ✅ | post | 🖼️ | md | [_posts/2025/2025-05-10-hong_kong_diary_60_book_and_go.md](_posts/2025/2025-05-10-hong_kong_diary_60_book_and_go.md) |  |
+| 2025-05-07 | [港漂日记58：萌娃中环学体操，课后老师狂点赞](https://lmmsoft.github.io/hong_kong_diary_58_gymnastics/) | ✅ | post | 🖼️ | md | [_posts/2025/2025-05-07-hong_kong_diary_58_gymnastics.md](_posts/2025/2025-05-07-hong_kong_diary_58_gymnastics.md) |  |
+| 2025-05-05 | [五一游记D4：深圳笔架山儿童乐园，邂逅无人机送外卖](https://lmmsoft.github.io/may_day_d4_drone/) | ✅ | post | ➖ | md | [_posts/2025/2025-05-05-may_day_d4_drone.md](_posts/2025/2025-05-05-may_day_d4_drone.md) |  |
+| 2025-05-03 | 五一粤东自驾D1: 香港-深圳-揭阳普宁 | ❌ | draft | ➖ | md | [_drafts/2025-05-03-may_day_yuexi_d1.md](_drafts/2025-05-03-may_day_yuexi_d1.md) |  |
+| 2025-03-14 | 品味深圳：带宝宝探寻「吴 现代潮菜」的美食之旅 | ❌ | draft | ➖ | md | [_drafts/2025-03-15-wu_modern_chao_cuisine.md](_drafts/2025-03-15-wu_modern_chao_cuisine.md) |  |
+| 2025-03-13 | [我的400篇博客都写了些什么](https://lmmsoft.github.io/what_did_i_blog_about/) | ✅ | post | ➖ | md | [_posts/2025/2025-03-13-what_did_i_blog_about.md](_posts/2025/2025-03-13-what_did_i_blog_about.md) |  |
+| 2025-02-28 | 2025-02 AI使用总结 | ❌ | draft | 🖼️ | md | [_drafts/2025-02-28-2025_monthly_ai_02.md](_drafts/2025-02-28-2025_monthly_ai_02.md) |  |
+| 2025-02-27 | 2025_spring_summary | ❌ | draft | ➖ | md | [_drafts/2025-02-27-2025_spring_summary.md](_drafts/2025-02-27-2025_spring_summary.md) |  |
+| 2025-02-26 | [珊瑚海兔四岁啦](https://lmmsoft.github.io/baby_birthday_4/) | ✅ | post | 🖼️ | md | [_posts/2025/2025-02-26-baby_birthday_4.md](_posts/2025/2025-02-26-baby_birthday_4.md) |  |
+| 2025-02-22 | [港漂日记D159：亲子同乐日：一场精彩的幼儿园嘉年华](https://lmmsoft.github.io/hong_kong_diary_d159/) | ✅ | post | 🖼️ | md | [_posts/2025/2025-02-22-hong_kong_diary_d159.md](_posts/2025/2025-02-22-hong_kong_diary_d159.md) |  |
+| 2025-02-21 | Welcome to Jekyll! | ❌ | draft | ➖ | md | [_drafts/2025-02-21-consensus_day2.md](_drafts/2025-02-21-consensus_day2.md) |  |
+| 2025-02-20 | Welcome to Jekyll! | ❌ | draft | ➖ | md | [_drafts/2025-02-20-consensus_day1.md](_drafts/2025-02-20-consensus_day1.md) |  |
+| 2025-02-14 | Welcome to Jekyll! | ❌ | draft | ➖ | md | [_drafts/2025-02-14-worker_family_affairs.md](_drafts/2025-02-14-worker_family_affairs.md) |  |
+| 2025-02-14 | Welcome to Jekyll! | ❌ | draft | ➖ | md | [_drafts/2025-02-14-blood.md](_drafts/2025-02-14-blood.md) |  |
+| 2025-02-12 | 超强旅行博主的经验分享 | ❌ | draft | ➖ | md | [_drafts/2025-02-12-spark_travel_weekend.md](_drafts/2025-02-12-spark_travel_weekend.md) |  |
+| 2025-02-10 | Welcome to Jekyll! | ❌ | draft | ➖ | md | [_drafts/2025-02-10-flights_nba.md](_drafts/2025-02-10-flights_nba.md) |  |
+| 2025-02-09 | Welcome to Jekyll! | ❌ | draft | ➖ | md | [_drafts/2025-02-09-shenzhen_xibei.md](_drafts/2025-02-09-shenzhen_xibei.md) |  |
+| 2025-02-03 | [蛇年春节自驾D10：东莞-深圳-香港 DeepSeek教我如何收拾行李箱 福田取逗留签 回港新方式](https://lmmsoft.github.io/snake_spring_d10_dongguan_to_hongkong/) | ✅ | post | 🖼️ | md | [_posts/2025/2025-02-03-snake_spring_d10_dongguan_to_hongkong.md](_posts/2025/2025-02-03-snake_spring_d10_dongguan_to_hongkong.md) |  |
+| 2025-02-02 | [蛇年春节自驾D9：江门-顺德-东莞 中国侨都华侨华人博物馆 东莞迎宾馆](https://lmmsoft.github.io/snake_spring_d9_jiangmen_to_dongguan/) | ✅ | post | 🖼️ | md | [_posts/2025/2025-02-02-snake_spring_d9_jiangmen_to_dongguan.md](_posts/2025/2025-02-02-snake_spring_d9_jiangmen_to_dongguan.md) |  |
+| 2025-02-01 | [蛇年春节自驾D8：茂名-开平-江门 挥春作业 粤西堵车 开平碉楼 迎财神](https://lmmsoft.github.io/snake_spring_d8_maoming_to_jiangmen/) | ✅ | post | 🖼️ | md | [_posts/2025/2025-02-01-snake_spring_d8_maoming_to_jiangmen.md](_posts/2025/2025-02-01-snake_spring_d8_maoming_to_jiangmen.md) |  |
+| 2025-01-31 | [蛇年春节自驾D7：茂名 中国第一摊 茂名博物馆 亚朵酒店](https://lmmsoft.github.io/snake_spring_d7_maoming/) | ✅ | post | 🖼️ | md | [_posts/2025/2025-01-31-snake_spring_d7_maoming.md](_posts/2025/2025-01-31-snake_spring_d7_maoming.md) |  |
+| 2025-01-31 | [茂名博物馆参观记](https://lmmsoft.github.io/maoming_museum/) | ✅ | post | 🖼️ | md | [_posts/2025/2025-01-31-maoming_museum.md](_posts/2025/2025-01-31-maoming_museum.md) |  |
+| 2025-01-31 | 2025-01 AI使用总结 | ❌ | draft | ➖ | md | [_drafts/2025-01-31-2025_monthly_ai_01.md](_drafts/2025-01-31-2025_monthly_ai_01.md) |  |
+| 2025-01-30 | [蛇年春节自驾D6：南宁-茂名 发财树 青秀山 路途亲子游戏](https://lmmsoft.github.io/snake_spring_d6_nanning_to_maoming/) | ✅ | post | 🖼️ | md | [_posts/2025/2025-01-30-snake_spring_d6_nanning_to_maoming.md](_posts/2025/2025-01-30-snake_spring_d6_nanning_to_maoming.md) |  |
+| 2025-01-29 | [蛇年春节自驾D5：南宁过大年 醒狮贺岁 三街两巷 特色美食 骑行穿城 琅西夜市 打铁花](https://lmmsoft.github.io/snake_spring_d5_nanning/) | ✅ | post | 🖼️ | md | [_posts/2025/2025-01-29-snake_spring_d5_nanning.md](_posts/2025/2025-01-29-snake_spring_d5_nanning.md) |  |
+| 2025-01-28 | [蛇年春节自驾D4：钦州-南宁 钦州老街，万丽年夜饭](https://lmmsoft.github.io/snake_spring_d4_qinzhou_to_nanning/) | ✅ | post | 🖼️ | md | [_posts/2025/2025-01-28-snake_spring_d4_qinzhou_to_nanning.md](_posts/2025/2025-01-28-snake_spring_d4_qinzhou_to_nanning.md) |  |
+| 2025-01-28 | [新春好！我用DeepSeek写祝福，顺便送你三款红包封面](https://lmmsoft.github.io/2025_chuxi/) | ✅ | post | 🖼️ | md | [_posts/2025/2025-01-28-2025_chuxi.md](_posts/2025/2025-01-28-2025_chuxi.md) |  |
+| 2025-01-27 | [蛇年春节自驾D3：海陵岛-钦州 绝美悬崖餐厅，海景房租赁行情](https://lmmsoft.github.io/snake_spring_d3_hailing_island_to_qinzhou/) | ✅ | post | 🖼️ | md | [_posts/2025/2025-01-27-snake_spring_d3_hailing_island_to_qinzhou.md](_posts/2025/2025-01-27-snake_spring_d3_hailing_island_to_qinzhou.md) |  |
+| 2025-01-26 | [蛇年春节自驾D2：深圳-阳江-海陵岛](https://lmmsoft.github.io/snake_spring_d2_shenzhen_to_hailing_island/) | ✅ | post | 🖼️ | md | [_posts/2025/2025-01-26-snake_spring_d2_shenzhen_to_hailing_island.md](_posts/2025/2025-01-26-snake_spring_d2_shenzhen_to_hailing_island.md) |  |
+| 2025-01-26 | [明明如月成长笔记2024年公众号创作回顾(含免费红包封面🧧)](https://lmmsoft.github.io/2024_mp_mm/) | ✅ | post | 🖼️ | md | [_posts/2025/2025-01-26-2024_mp_mm.md](_posts/2025/2025-01-26-2024_mp_mm.md) |  |
+| 2025-01-25 | [蛇年春节自驾D1：深圳亲子游](https://lmmsoft.github.io/snake_spring_d1_shenzhen_lianhuashan/) | ✅ | post | 🖼️ | md | [_posts/2025/2025-01-25-snake_spring_d1_shenzhen_lianhuashan.md](_posts/2025/2025-01-25-snake_spring_d1_shenzhen_lianhuashan.md) |  |
+| 2025-01-25 | [明明和虹虹2024年公众号创作回顾(含免费红包封面🧧)](https://lmmsoft.github.io/2024_mp_mm_hh/) | ✅ | post | 🖼️ | md | [_posts/2025/2025-01-25-2024_mp_mm_hh.md](_posts/2025/2025-01-25-2024_mp_mm_hh.md) |  |
+| 2025-01-12 | [港漂日记D118：备战HK100，徒步港岛'恐龙径'](https://lmmsoft.github.io/hong_kong_diary_d118/) | ✅ | post | 🖼️ | md | [_posts/2025/2025-01-12-hong_kong_diary_d118.md](_posts/2025/2025-01-12-hong_kong_diary_d118.md) |  |
+| 2025-01-09 | [港漂日记D115：春节大筹备：AI 助力，书法添彩](https://lmmsoft.github.io/hong_kong_diary_d115/) | ✅ | post | 🖼️ | md | [_posts/2025/2025-01-09-hong_kong_diary_d115.md](_posts/2025/2025-01-09-hong_kong_diary_d115.md) |  |
+| 2025-01-08 | [港漂日记D114：推荐两款适合新港漂使用的app](https://lmmsoft.github.io/hong_kong_diary_d114/) | ✅ | post | 🖼️ | md | [_posts/2025/2025-01-08-hong_kong_diary_d114.md](_posts/2025/2025-01-08-hong_kong_diary_d114.md) |  |
+| 2025-01-06 | [2025新年计划之：全面拥抱AI](https://lmmsoft.github.io/2025_plan_ai/) | ✅ | post | 🖼️ | md | [_posts/2025/2025-01-06-2025_plan_ai.md](_posts/2025/2025-01-06-2025_plan_ai.md) |  |
+| 2025-01-05 | [港漂日记D111：备战HK50 港岛径拉练](https://lmmsoft.github.io/hong_kong_diary_d111/) | ✅ | post | 🖼️ | md | [_posts/2025/2025-01-05-hong_kong_diary_d111.md](_posts/2025/2025-01-05-hong_kong_diary_d111.md) |  |
+| 2025-01-04 | [港漂日记D110：一个普通的周六见闻，聚餐、借书、儿童乐园，体育选拔机制，公共自习室，挫折教育](https://lmmsoft.github.io/hong_kong_diary_d110/) | ✅ | post | 🖼️ | md | [_posts/2025/2025-01-04-hong_kong_diary_d110.md](_posts/2025/2025-01-04-hong_kong_diary_d110.md) |  |
+
+## 2024（发布: 85, 待发布: 0, 草稿: 3）
+| 日期 | 标题 | 是否发布 | 类型 | 有图片 | 格式 | 相对路径 | 备注 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2024-12-31 | [我的2024：辗转四城，忙碌充实](https://lmmsoft.github.io/2024_list/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-12-31-2024_list.md](_posts/2024/2024-12-31-2024_list.md) |  |
+| 2024-12-29 | [港漂日记D104：港大幸福家庭博览会，亲子工坊与未来趋势](https://lmmsoft.github.io/hong_kong_diary_d104/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-12-29-hong_kong_diary_d104.md](_posts/2024/2024-12-29-hong_kong_diary_d104.md) |  |
+| 2024-12-26 | [港漂日记D101：赤柱圣诞狂欢，古迹海景遛娃](https://lmmsoft.github.io/hong_kong_diary_d101/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-12-26-hong_kong_diary_d101.md](_posts/2024/2024-12-26-hong_kong_diary_d101.md) |  |
+| 2024-12-25 | [港漂日记D100：港漂百日，圣诞快乐🎄](https://lmmsoft.github.io/hong_kong_diary_d100/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-12-25-hong_kong_diary_d100.md](_posts/2024/2024-12-25-hong_kong_diary_d100.md) |  |
+| 2024-12-22 | [港漂日记D97：欢乐星期天：港大访古探幽，尖沙咀购物赏景](https://lmmsoft.github.io/hong_kong_diary_d97/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-12-22-hong_kong_diary_d97.md](_posts/2024/2024-12-22-hong_kong_diary_d97.md) |  |
+| 2024-12-21 | [港漂日记D96：太平山卢吉道：一次穿越山林、俯瞰繁华的震撼之行](https://lmmsoft.github.io/hong_kong_diary_d96/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-12-21-hong_kong_diary_d96.md](_posts/2024/2024-12-21-hong_kong_diary_d96.md) |  |
+| 2024-12-20 | [皇马巴萨元老赛：传奇重逢，闪耀球场](https://lmmsoft.github.io/real_madrid_vs_barclona/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-12-20-real_madrid_vs_barclona.md](_posts/2024/2024-12-20-real_madrid_vs_barclona.md) |  |
+| 2024-12-18 | 香港生活点滴 | ❌ | draft | ➖ | md | [_drafts/2024-12-19-hong_kong_life.md](_drafts/2024-12-19-hong_kong_life.md) |  |
+| 2024-12-18 | [港漂日记D93：宝宝居港三月余，英语表达大进步](https://lmmsoft.github.io/hong_kong_diary_d93/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-12-18-hong_kong_diary_d93.md](_posts/2024/2024-12-18-hong_kong_diary_d93.md) |  |
+| 2024-12-15 | [港漂日记D90：绘本阅读，潜水展，华嫂冰室](https://lmmsoft.github.io/hong_kong_diary_d90/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-12-15-hong_kong_diary_d90.md](_posts/2024/2024-12-15-hong_kong_diary_d90.md) |  |
+| 2024-12-14 | [2024香港潜水展参观记](https://lmmsoft.github.io/2024_drt_hong_kong_show/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-12-15-drt_hong_kong_show.md](_posts/2024/2024-12-15-drt_hong_kong_show.md) |  |
+| 2024-12-14 | [港漂日记D89：宝妈带娃闯大馆，老友相聚话鸡娃](https://lmmsoft.github.io/hong_kong_diary_d89/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-12-14-hong_kong_diary_d89.md](_posts/2024/2024-12-14-hong_kong_diary_d89.md) |  |
+| 2024-12-09 | [港漂日记D84：消防队亲子嘉年华：风车 DIY、叠杯子，奖品拿到手软！](https://lmmsoft.github.io/hong_kong_diary_d84/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-12-09-hong_kong_diary_d84.md](_posts/2024/2024-12-09-hong_kong_diary_d84.md) |  |
+| 2024-12-08 | [港漂日记D83：港澳通行证：深圳换证碰壁，香港解锁秘籍](https://lmmsoft.github.io/hong_kong_diary_d83/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-12-08-hong_kong_diary_d83.md](_posts/2024/2024-12-08-hong_kong_diary_d83.md) |  |
+| 2024-12-07 | [港漂日记D82：笑不活了！在 “知悭识水”嘉年华，我被自家娃的“鬼画符”征服](https://lmmsoft.github.io/hong_kong_diary_d82/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-12-07-hong_kong_diary_d82.md](_posts/2024/2024-12-07-hong_kong_diary_d82.md) |  |
+| 2024-12-03 | [别再傻傻手工记账！AI 加持 beancount，效率狂飙 N 倍，真香警告](https://lmmsoft.github.io/beancount_with_llm/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-12-03-beancount_with_llm.md](_posts/2024/2024-12-03-beancount_with_llm.md) |  |
+| 2024-12-01 | [港漂日记D76：勇闯艺趣嘉年华，数数宝宝戴了几顶帽子](https://lmmsoft.github.io/hong_kong_diary_d76/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-12-01-hong_kong_diary_d76.md](_posts/2024/2024-12-01-hong_kong_diary_d76.md) |  |
+| 2024-11-30 | [港漂日记D75：抵港首次学校秋游 奔赴元朗开心农场](https://lmmsoft.github.io/hong_kong_diary_d75/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-11-30-hong_kong_diary_d75.md](_posts/2024/2024-11-30-hong_kong_diary_d75.md) |  |
+| 2024-11-28 | [港漂日记D73：深圳盐田周末放松游 \| 高铁'灵活行'思考 \| 灯塔图书馆 \| 壹海城 \| 盐田印象 \| 港深对比](https://lmmsoft.github.io/hong_kong_diary_d73/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-11-28-hong_kong_diary_d73.md](_posts/2024/2024-11-28-hong_kong_diary_d73.md) |  |
+| 2024-11-27 | [港漂日记D72：深度揭秘：我是怎么借助AI创作宝宝校庆视频的](https://lmmsoft.github.io/hong_kong_diary_d72/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-11-27-hong_kong_diary_d72.md](_posts/2024/2024-11-27-hong_kong_diary_d72.md) |  |
+| 2024-11-26 | [港漂日记D71：盐田中英街漫记：海岸盛景，历史长歌](https://lmmsoft.github.io/hong_kong_diary_d71/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-11-26-hong_kong_diary_d71.md](_posts/2024/2024-11-26-hong_kong_diary_d71.md) |  |
+| 2024-11-25 | [港漂日记D70：海南巨舰下香港，全民共赴海军约](https://lmmsoft.github.io/hong_kong_diary_d70/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-11-25-hong_kong_diary_d70.md](_posts/2024/2024-11-25-hong_kong_diary_d70.md) |  |
+| 2024-11-24 | [港漂日记D69：完了！在香港，幼儿园小班作业居然做到晚上九点多。。。](https://lmmsoft.github.io/hong_kong_diary_d69/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-11-24-hong_kong_diary_d69.md](_posts/2024/2024-11-24-hong_kong_diary_d69.md) |  |
+| 2024-11-23 | [港漂日记D68：亲子共赴嘉年华，反诈工坊入童心](https://lmmsoft.github.io/hong_kong_diary_d68/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-11-23-hong_kong_diary_d68.md](_posts/2024/2024-11-23-hong_kong_diary_d68.md) |  |
+| 2024-11-16 | [港漂日记D61：哇塞！西九龙超燃嘉年华，亲子嗨玩，禁毒护航！](https://lmmsoft.github.io/hong_kong_diary_d61/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-11-16-hong_kong_diary_d61.md](_posts/2024/2024-11-16-hong_kong_diary_d61.md) |  |
+| 2024-11-10 | [港漂日记D55：台风过境，顶楼泳池看海景，铜锣湾逛吃不停歇](https://lmmsoft.github.io/hong_kong_diary_d55/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-11-10-hong_kong_diary_d55.md](_posts/2024/2024-11-10-hong_kong_diary_d55.md) |  |
+| 2024-11-05 | [港漂日记D50：探秘香港看病：为宝宝抢号二十次，诊疗却遭宝妈质疑 “没意义”？](https://lmmsoft.github.io/hong_kong_diary_d50/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-11-05-hong_kong_diary_d50.md](_posts/2024/2024-11-05-hong_kong_diary_d50.md) |  |
+| 2024-10-30 | [港漂日记D45：复诊体验，天哪！在香港做B超居然排到了2027年。。。](https://lmmsoft.github.io/hong_kong_diary_d45/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-10-30-hong_kong_diary_d45.md](_posts/2024/2024-10-30-hong_kong_diary_d45.md) |  |
+| 2024-10-27 | [港漂日记D42：香港迪士尼 x 万圣节：游客 Cosplay 百态，共赴奇趣冒险](https://lmmsoft.github.io/hong_kong_diary_d42/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-10-27-hong_kong_diary_d42.md](_posts/2024/2024-10-27-hong_kong_diary_d42.md) |  |
+| 2024-10-17 | [港漂日记D32：在香港读杂志《明报周刊》《国家地理》](https://lmmsoft.github.io/hong_kong_diary_d32/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-10-17-hong_kong_diary_d32.md](_posts/2024/2024-10-17-hong_kong_diary_d32.md) |  |
+| 2024-10-16 | [港漂日记D31：在校尿裤子怎么办？爷爷寄来滑板车 爸爸讲英文绘本](https://lmmsoft.github.io/hong_kong_diary_d31/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-10-16-hong_kong_diary_d31.md](_posts/2024/2024-10-16-hong_kong_diary_d31.md) |  |
+| 2024-10-15 | [港漂日记D30：楼顶滑步车 画画闹情绪 拼多多发掘低价秘诀](https://lmmsoft.github.io/hong_kong_diary_d30/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-10-15-hong_kong_diary_d30.md](_posts/2024/2024-10-15-hong_kong_diary_d30.md) |  |
+| 2024-10-14 | [港漂日记D29：生活的琐碎与温暖](https://lmmsoft.github.io/hong_kong_diary_d29/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-10-14-hong_kong_diary_d29.md](_posts/2024/2024-10-14-hong_kong_diary_d29.md) |  |
+| 2024-10-13 | [港漂日记D28：深圳一日游 跨境巴士体验 万象天地 陶陶居 gaga](https://lmmsoft.github.io/hong_kong_diary_d28/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-10-13-hong_kong_diary_d28.md](_posts/2024/2024-10-13-hong_kong_diary_d28.md) |  |
+| 2024-10-12 | [港漂日记D27：香港公园 读绘本 淘拼集运自提体验pk 睡前故事的四个阶段](https://lmmsoft.github.io/hong_kong_diary_d27/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-10-12-hong_kong_diary_d27.md](_posts/2024/2024-10-12-hong_kong_diary_d27.md) |  |
+| 2024-10-11 | [港漂日记D26：幼儿园小班竟有五项作业 给工人姐姐一部手机](https://lmmsoft.github.io/hong_kong_diary_d26/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-10-11-hong_kong_diary_d26.md](_posts/2024/2024-10-11-hong_kong_diary_d26.md) |  |
+| 2024-10-10 | [港漂日记D25：社区托班体验 菜鸟驿站取件](https://lmmsoft.github.io/hong_kong_diary_d25/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-10-10-hong_kong_diary_d25.md](_posts/2024/2024-10-10-hong_kong_diary_d25.md) |  |
+| 2024-10-07 | [港漂日记D22：社区托班报名 中山纪念公园体育课 乔治五世纪念公园观察](https://lmmsoft.github.io/hong_kong_diary_d22/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-10-07-hong_kong_diary_d22.md](_posts/2024/2024-10-07-hong_kong_diary_d22.md) |  |
+| 2024-10-06 | [港漂日记D21：东涌东荟城 大屿山双峰越野赛 辅导作业](https://lmmsoft.github.io/hong_kong_diary_d21/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-10-06-hong_kong_diary_d21.md](_posts/2024/2024-10-06-hong_kong_diary_d21.md) |  |
+| 2024-10-05 | [港漂日记D20：和平号环球游轮分享会 数码港 儿童加油站](https://lmmsoft.github.io/hong_kong_diary_d20/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-10-05-hong_kong_diary_d20.md](_posts/2024/2024-10-05-hong_kong_diary_d20.md) |  |
+| 2024-10-04 | [港漂日记D19：香港故宫文化博物馆 神秘酒吧](https://lmmsoft.github.io/hong_kong_diary_d19/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-10-04-hong_kong_diary_d19.md](_posts/2024/2024-10-04-hong_kong_diary_d19.md) |  |
+| 2024-09-30 | [港漂日记D15：参观幼儿园，登太平山看夜景，杜莎夫人蜡像馆](https://lmmsoft.github.io/hong_kong_diary_d15/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-09-30-hong_kong_diary_d15.md](_posts/2024/2024-09-30-hong_kong_diary_d15.md) |  |
+| 2024-09-29 | [港漂日记D14：长洲岛的缤纷一日：奇趣与温情交织](https://lmmsoft.github.io/hong_kong_diary_d14/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-09-29-hong_kong_diary_d14.md](_posts/2024/2024-09-29-hong_kong_diary_d14.md) |  |
+| 2024-09-28 | [港漂日记D13：香港中央图书馆观察 麦当劳价格 佐治五世纪念公园 社区配套](https://lmmsoft.github.io/hong_kong_diary_d13/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-09-28-hong_kong_diary_d13.md](_posts/2024/2024-09-28-hong_kong_diary_d13.md) |  |
+| 2024-09-27 | [港漂日记D12: 免费早报 宝宝报课情况 AppleTV](https://lmmsoft.github.io/hong_kong_diary_d12/) | ✅ | post | ➖ | md | [_posts/2024/2024-09-27-hong_kong_diary_d12.md](_posts/2024/2024-09-27-hong_kong_diary_d12.md) |  |
+| 2024-09-26 | [港漂日记D11: 回国代理，智能家居，晨间习惯](https://lmmsoft.github.io/hong_kong_diary_d11/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-09-26-hong_kong_diary_d11.md](_posts/2024/2024-09-26-hong_kong_diary_d11.md) |  |
+| 2024-09-25 | [港漂日记D10: 折腾智能家具设备，HomeKit，HomeAssistant，AppleTV，米家](https://lmmsoft.github.io/hong_kong_diary_d10/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-09-25-hong_kong_diary_d10.md](_posts/2024/2024-09-25-hong_kong_diary_d10.md) |  |
+| 2024-09-23 | [港漂日记D8：西区社区中心探访 困难班 辅导班 童军](https://lmmsoft.github.io/hong_kong_diary_d08/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-09-23-hong_kong_diary_d08.md](_posts/2024/2024-09-23-hong_kong_diary_d08.md) |  |
+| 2024-09-22 | [港漂日记D7：北上消费，中式独居生活vs美式家庭生活，车和家，重典治乱](https://lmmsoft.github.io/hong_kong_diary_d07/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-09-22-hong_kong_diary_d07.md](_posts/2024/2024-09-22-hong_kong_diary_d07.md) |  |
+| 2024-09-21 | [港漂日记D6：宝宝天星小轮，宝爸研究医保](https://lmmsoft.github.io/hong_kong_diary_d06/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-09-21-hong_kong_diary_d06.md](_posts/2024/2024-09-21-hong_kong_diary_d06.md) |  |
+| 2024-09-20 | [港漂日记D5：回顾宝宝一周学习表现](https://lmmsoft.github.io/hong_kong_diary_d05/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-09-20-hong_kong_diary_d05.md](_posts/2024/2024-09-20-hong_kong_diary_d05.md) |  |
+| 2024-09-19 | [港漂日记D4：宝宝生活习惯与社交的思考](https://lmmsoft.github.io/hong_kong_diary_d04/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-09-19-hong_kong_diary_d04.md](_posts/2024/2024-09-19-hong_kong_diary_d04.md) |  |
+| 2024-09-18 | [港漂日记D3：香港中秋怎么放假，看亚冠，老房子水质问题](https://lmmsoft.github.io/hong_kong_diary_d03/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-09-18-hong_kong_diary_d03.md](_posts/2024/2024-09-18-hong_kong_diary_d03.md) |  |
+| 2024-09-17 | [港漂日记D2：中秋铜锣湾赏灯，学校手工作品](https://lmmsoft.github.io/hong_kong_diary_d02/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-09-17-hong_kong_diary_d02.md](_posts/2024/2024-09-17-hong_kong_diary_d02.md) |  |
+| 2024-09-16 | [港漂日记D1：宝宝上学，校车接送，街市买菜，安装马桶，物业规矩，垃圾处理，读报感悟](https://lmmsoft.github.io/hong_kong_diary_d01/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-09-16-hong_kong_diary_d01.md](_posts/2024/2024-09-16-hong_kong_diary_d01.md) |  |
+| 2024-09-15 | [港漂日记D0：南京飞香港，禄口V7，国泰航空，光大银行送机，上海银行境外接机](https://lmmsoft.github.io/hong_kong_diary_d00/) | ✅ | post | 🔀 | md | [_posts/2024/2024-09-15-hong_kong_diary_d00.md](_posts/2024/2024-09-15-hong_kong_diary_d00.md) | 含外链图片 |
+| 2024-08-23 | [在南京六朝博物馆，我看到了195件禁止出国文物中的2件](https://lmmsoft.github.io/liuchao_museum/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-08-23-liuchao_museum.md](_posts/2024/2024-08-23-liuchao_museum.md) |  |
+| 2024-08-21 | [驾照过期了怎么办？原来还可以在异地轻松补办](https://lmmsoft.github.io/driver_license_expired/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-08-21-driver_license_expired.md](_posts/2024/2024-08-21-driver_license_expired.md) |  |
+| 2024-08-18 | [镇江博物馆：精美的器物与缺失的展示](https://lmmsoft.github.io/zhenjiang_museum/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-08-18-zhenjiang_museum.md](_posts/2024/2024-08-18-zhenjiang_museum.md) |  |
+| 2024-08-17 | [镇江一日游：润扬大桥，金山寺，锅盖面，镇江博物馆](https://lmmsoft.github.io/zhenjiang_trip/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-08-17-zhenjiang_trip.md](_posts/2024/2024-08-17-zhenjiang_trip.md) |  |
+| 2024-08-13 | [扬州一日游：博物馆、历史、恐龙、雕版印刷、富春茶社](https://lmmsoft.github.io/yangzhou_trip/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-08-13-yangzhou_trip.md](_posts/2024/2024-08-13-yangzhou_trip.md) |  |
+| 2024-08-06 | [子女体育规划指南：揭秘奥运冠军对身体素质的要求](https://lmmsoft.github.io/The_Requirements_of_Olympic_Athletes_Physical_Fitness/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-08-06-The_Requirements_of_Olympic_Athletes_Physical_Fitness.md](_posts/2024/2024-08-06-The_Requirements_of_Olympic_Athletes_Physical_Fitness.md) |  |
+| 2024-07-27 | [杭州萧山机场 T4 航站楼国际出发 V25 贵宾厅体验](https://lmmsoft.github.io/xiaoshan_airport_t4_v25/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-07-27-xiaoshan_airport_t4_v25.md](_posts/2024/2024-07-27-xiaoshan_airport_t4_v25.md) |  |
+| 2024-07-16 | [2035年的上海是什么样子？上海城市规划展示馆绝美揭秘！](https://lmmsoft.github.io/shanghai_urban_planning_exhibition_center/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-07-17-shanghai_urban_planning_exhibition_center.md](_posts/2024/2024-07-17-shanghai_urban_planning_exhibition_center.md) |  |
+| 2024-06-30 | [《系统设计面试》读书笔记(连载中)](https://lmmsoft.github.io/-system_design_interview/) | ✅ | post | ➖ | md | [_posts/2024/2024-07-01-system_design_interview.md](_posts/2024/2024-07-01-system_design_interview.md) |  |
+| 2024-06-28 | [李笑来又出书了！这次只花了18美金和一天时间！深度拆解他是如何用GPT-4o快速写书的](https://lmmsoft.github.io/how_did_xiaolai_write_book_with_gpt4o/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-06-28-how_did_xiaolai_write_book_with_gpt4o.md](_posts/2024/2024-06-28-how_did_xiaolai_write_book_with_gpt4o.md) |  |
+| 2024-06-26 | [个人大数据系列文章-目录](https://lmmsoft.github.io/personal_big_data_series/) | ✅ | post | ➖ | md | [_posts/2024/2024-06-26-personal_big_data_series.md](_posts/2024/2024-06-26-personal_big_data_series.md) |  |
+| 2024-06-25 | [教育优惠到期，无法白嫖，我是如何迁移数据库的](https://lmmsoft.github.io/migrate_database/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-06-25-migrate_database.md](_posts/2024/2024-06-25-migrate_database.md) |  |
+| 2024-06-18 | [50天，瘦了10斤，近期代餐减肥的经验分享](https://lmmsoft.github.io/weight_loss_with_meal_replacements/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-06-18-weight_loss_with_meal_replacements.md](_posts/2024/2024-06-18-weight_loss_with_meal_replacements.md) |  |
+| 2024-06-16 | [夏日嘉年华，收获惊喜父亲节礼物](https://lmmsoft.github.io/english_summer_fete/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-06-16-english_summer_fete.md](_posts/2024/2024-06-16-english_summer_fete.md) |  |
+| 2024-05-29 | [当代顶流，邓紫棋上海演唱会的九点观察](https://lmmsoft.github.io/G_E_M_I_am_gloria_concert/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-05-29-G_E_M_I_am_gloria_concert.md](_posts/2024/2024-05-29-G_E_M_I_am_gloria_concert.md) |  |
+| 2024-05-28 | [我也被黑客勒索攻击了](https://lmmsoft.github.io/hacked_for_ransom/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-05-28-hacked_for_ransom.md](_posts/2024/2024-05-28-hacked_for_ransom.md) |  |
+| 2024-05-18 | [妙用大模型案例分享](https://lmmsoft.github.io/how_to_use_ChatGPT/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-05-19-how_to_use_ChatGPT.md](_posts/2024/2024-05-19-how_to_use_ChatGPT.md) |  |
+| 2024-05-12 | [跨越时代的情感连接——记蔡琴上海演唱会(附歌单)](https://lmmsoft.github.io/Tsai_Chin_concert/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-05-14-Tsai_Chin_concert.md](_posts/2024/2024-05-14-Tsai_Chin_concert.md) |  |
+| 2024-05-04 | [这个新开不久的博物馆，能看到浙江本省的恐龙化石，太适合遛娃了！](https://lmmsoft.github.io/Zhejiang_geological_museum_with_baby/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-05-04-Zhejiang_geological_museum_with_baby.md](_posts/2024/2024-05-04-Zhejiang_geological_museum_with_baby.md) |  |
+| 2024-05-03 | [被誉为'杭州小三亚'，带娃玩水铲沙，宝寿山景区值得去么？](https://lmmsoft.github.io/Baoshou_mountain_play_water_with_baby/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-05-03-Baoshou_mountain_play_water_with_baby.md](_posts/2024/2024-05-03-Baoshou_mountain_play_water_with_baby.md) |  |
+| 2024-05-02 | [闹中取静，杭师大仓前校区遛娃](https://lmmsoft.github.io/walking_in_Hangzhou_Normal_University_with_baby/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-05-02-walking_in_Hangzhou_Normal_University_with_baby.md](_posts/2024/2024-05-02-walking_in_Hangzhou_Normal_University_with_baby.md) |  |
+| 2024-05-01 | [朋友圈到处是广告，机器人编程，体验到底怎么样？](https://lmmsoft.github.io/play_robot_with_baby/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-05-01-play_robot_with_baby.md](_posts/2024/2024-05-01-play_robot_with_baby.md) |  |
+| 2024-04-28 | [一半是海水一半是火焰，上海德比，最幸福的是球迷](https://lmmsoft.github.io/shanghai_derby/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-04-28-shanghai_derby.md](_posts/2024/2024-04-28-shanghai_derby.md) |  |
+| 2024-04-25 | [上海德比买票那些事](https://lmmsoft.github.io/shanghai_derby_tickets/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-04-26-shanghai_derby_tickets.md](_posts/2024/2024-04-26-shanghai_derby_tickets.md) |  |
+| 2024-04-25 | [逛校园，看建筑，中国美院良渚校区遛娃记](https://lmmsoft.github.io/China_Academy_of_Art_Liangzhu_Campus/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-04-25-China_Academy_of_Art_Liangzhu_Campus.md](_posts/2024/2024-04-25-China_Academy_of_Art_Liangzhu_Campus.md) |  |
+| 2024-04-08 | Welcome to Jekyll! | ❌ | draft | ➖ | md | [_drafts/2024-04-09-Azure_education_and_github_copilot.md](_drafts/2024-04-09-Azure_education_and_github_copilot.md) |  |
+| 2024-03-16 | [朱元璋的宏伟蓝图，刘德华的匠心独运：南京城墙博物馆震撼揭秘！](https://lmmsoft.github.io/nanjing_city_wall_museum/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-03-16-nanjing_city_wall_museum.md](_posts/2024/2024-03-16-nanjing_city_wall_museum.md) |  |
+| 2024-03-01 | [微信机器人技术分享](https://lmmsoft.github.io/wechat_robot_technical/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-03-01-wechat_robot_technical.md](_posts/2024/2024-03-01-wechat_robot_technical.md) |  |
+| 2024-02-25 | [我们三周岁咯！](https://lmmsoft.github.io/babies_3_years_old_birthday/) | ✅ | post | 🖼️ | md | [_posts/2024/2024-02-26-babies_3_years_old_birthday.md](_posts/2024/2024-02-26-babies_3_years_old_birthday.md) |  |
+| 2024-02-18 | Welcome to Jekyll! | ❌ | draft | ➖ | md | [_drafts/2024-02-19-mysql_dump_recovery.md](_drafts/2024-02-19-mysql_dump_recovery.md) |  |
+| 2024-01-31 | [2024-01小结](https://lmmsoft.github.io/2024_01/) | ✅ | post | ➖ | md | [_posts/2024/2024-02-01-2024_01.md](_posts/2024/2024-02-01-2024_01.md) |  |
+| 2024-01-30 | [搭建 copilot-gpt4-service](https://lmmsoft.github.io/setup_copilot-gpt4-service/) | ✅ | post | ➖ | md | [_posts/2024/2024-01-03-setup_copilot-gpt4-service.md](_posts/2024/2024-01-03-setup_copilot-gpt4-service.md) |  |
+
+## 2023（发布: 37, 待发布: 4, 草稿: 27）
+| 日期 | 标题 | 是否发布 | 类型 | 有图片 | 格式 | 相对路径 | 备注 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2023-12-31 | 2023年最后一行代码，完成了今年最想做的项目 | ❌ | draft | ➖ | md | [_drafts/2024-01-01_last_line_of_code_in_2023.md](_drafts/2024-01-01_last_line_of_code_in_2023.md) |  |
+| 2023-12-31 | 2024珊瑚海兔 | ❌ | draft | ➖ | md | [_drafts/2025-01-01-2024_baby.md](_drafts/2025-01-01-2024_baby.md) |  |
+| 2023-12-31 | 2024清单 | ❌ | draft | ➖ | md | [_drafts/2024-12-31-2024_list.md](_drafts/2024-12-31-2024_list.md) |  |
+| 2023-12-31 | 2023清单 | ❌ | draft | ➖ | md | [_drafts/2023-12-31-2023_list.md](_drafts/2023-12-31-2023_list.md) |  |
+| 2023-12-31 | 2023大事记 | ❌ | draft | ➖ | md | [_drafts/2023-12-31-2023_monthly_review.md](_drafts/2023-12-31-2023_monthly_review.md) |  |
+| 2023-12-31 | 2023清单 | ❌ | draft | ➖ | md | [_drafts/2023-12-31-2023.md](_drafts/2023-12-31-2023.md) |  |
+| 2023-12-30 | 2023每月回顾 宝宝 | ❌ | draft | ➖ | md | [_drafts/2023-12-31-2023_monthly_review_baby.md](_drafts/2023-12-31-2023_monthly_review_baby.md) |  |
+| 2023-12-27 | Welcome to Jekyll! | ❌ | draft | ➖ | md | [_drafts/2023-12-28-ttrss_fever_issue.md](_drafts/2023-12-28-ttrss_fever_issue.md) |  |
+| 2023-12-27 | [Azure 免费虚拟机增加 swap 空间提高性能](https://lmmsoft.github.io/azure_vm_add_swap/) | ✅ | post | ➖ | md | [_posts/2023/2023-12-27-azure_vm_add_swap.md](_posts/2023/2023-12-27-azure_vm_add_swap.md) |  |
+| 2023-12-26 | [降级 tiny tiny RSS 镜像版本，解决 Awesome-TTRSS 部署问题](https://lmmsoft.github.io/downgrade_ttrss/) | ✅ | post | ➖ | md | [_posts/2023/2023-12-26-downgrade-ttrss.md](_posts/2023/2023-12-26-downgrade-ttrss.md) |  |
+| 2023-12-23 | 《生成式 AI 如何改变知识工作》\|读书笔记 | ❌ | draft | ➖ | md | [_drafts/2023-12-23-AIGC_for_knowledge_work.md](_drafts/2023-12-23-AIGC_for_knowledge_work.md) |  |
+| 2023-12-20 | [梅家坞茶园漫步，法喜寺寻觅禅意](https://lmmsoft.github.io/meijiawu_tea_garden_faxi_temple/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-12-20-meijiawu_tea_garden_faxi_temple.md](_posts/2023/2023-12-20-meijiawu_tea_garden_faxi_temple.md) |  |
+| 2023-12-18 | [上海博物馆：实证中国——崧泽·良渚文明考古大展](https://lmmsoft.github.io/shanghai_museum_songze_liangzhu_civilization_show/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-12-18-shanghai_museum_songze_liangzhu_civilization_show.md](_posts/2023/2023-12-18-shanghai_museum_songze_liangzhu_civilization_show.md) |  |
+| 2023-12-12 | 上海博物馆：书画常设展 | ❌ | post | ➖ | md | [_posts/2023/2023-12-13-shanghai_painting_show.md](_posts/2023/2023-12-13-shanghai_painting_show.md) |  |
+| 2023-12-11 | [主场输国安，海港提前夺冠落空](https://lmmsoft.github.io/shanghai_vs_beijing/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-10-20-shanghai_vs_beijing.md](_posts/2023/2023-10-20-shanghai_vs_beijing.md) |  |
+| 2023-12-06 | [五个问题打开生活中的概率思维](https://lmmsoft.github.io/probability_theory_thinking/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-12-06-probability_theory_thinking.md](_posts/2023/2023-12-06-probability_theory_thinking.md) |  |
+| 2023-12-05 | [程十发美术馆：不仅能看展，还有上海第一家书画自习室](https://lmmsoft.github.io/chengshifa_art_museum/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-12-05-chengshifa_art_museum.md](_posts/2023/2023-12-05-chengshifa_art_museum.md) |  |
+| 2023-12-02 | [被暴雷开发商拖累，同病相怜](https://lmmsoft.github.io/housing_projects/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-12-02-housing_projects.md](_posts/2023/2023-12-02-housing_projects.md) |  |
+| 2023-12-01 | [裁员斗争：一位HR眼中的最难搞的员工](https://lmmsoft.github.io/anti_layoff/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-12-01-anti_layoff.md](_posts/2023/2023-12-01-anti_layoff.md) |  |
+| 2023-11-29 | [患甲流记](https://lmmsoft.github.io/suffering_from_Influenza_A/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-11-29-suffering_from_Influenza_A.md](_posts/2023/2023-11-29-suffering_from_Influenza_A.md) |  |
+| 2023-11-18 | [亲子运动会：小手牵大手，快乐一起走](https://lmmsoft.github.io/children_sports_meeting/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-11-18-child_sports_meeting.md](_posts/2023/2023-11-18-child_sports_meeting.md) |  |
+| 2023-11-14 | 香港幼儿园申请全记录：一路艰辛终圆梦 | ❌ | post | ➖ | md | [_posts/2023/2023-11-15-hk_kindergarten_interview_00.md](_posts/2023/2023-11-15-hk_kindergarten_interview_00.md) |  |
+| 2023-11-13 | [香港幼儿园面试经历之六：小世界幼儿园](https://lmmsoft.github.io/hk_kindergarten_interview_small_world_Kindergarten/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-11-14-hk_kindergarten_interview_06.md](_posts/2023/2023-11-14-hk_kindergarten_interview_06.md) |  |
+| 2023-11-10 | [香港幼儿园面试经历之五：圣士提反堂幼稚园](https://lmmsoft.github.io/hk_kindergarten_interview_san_stephine_church_kindergarten/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-11-11-hk_kindergarten_interview_05.md](_posts/2023/2023-11-11-hk_kindergarten_interview_05.md) |  |
+| 2023-11-10 | [走进上海书展，畅游书海，感受文化盛宴](https://lmmsoft.github.io/shanghai_book_fair/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-11-11-shanghai_book_fair.md](_posts/2023/2023-11-11-shanghai_book_fair.md) |  |
+| 2023-11-05 | [在深圳与宝宝共度美好的一天：红树林与欢乐海岸](https://lmmsoft.github.io/visit_shenzhen_mangrove_forest_seashore_ecology_park_with_baby/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-11-05-visit_shenzhen_mangrove_forest_seashore_ecology_park_with_baby.md](_posts/2023/2023-11-05-visit_shenzhen_mangrove_forest_seashore_ecology_park_with_baby.md) |  |
+| 2023-11-04 | [香港幼儿园面试经历之四：铜锣湾维多利亚幼稚园](https://lmmsoft.github.io/hk_kindergarten_interview_Causeway_Bay_Victoria_Kindergarten/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-11-05-hk_kindergarten_interview_04.md](_posts/2023/2023-11-05-hk_kindergarten_interview_04.md) |  |
+| 2023-11-03 | [香港幼儿园面试经历之三：崇真小学暨幼稚园](https://lmmsoft.github.io/hk_kindergarten_interview_Tsung_Tsin_Primary_School_Kindergarten/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-11-04-hk_kindergarten_interview_03.md](_posts/2023/2023-11-04-hk_kindergarten_interview_03.md) |  |
+| 2023-11-02 | [香港幼儿园面试经历之二：嘉诺撒圣心幼稚园](https://lmmsoft.github.io/hk_kindergarten_interview_Sacred_Heart_Canossian_Kindergarten/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-11-03-hk_kindergarten_interview_02.md](_posts/2023/2023-11-03-hk_kindergarten_interview_02.md) |  |
+| 2023-10-28 | [见证苏州河的华丽蜕变：苏州河工业文明展示馆参观记](https://lmmsoft.github.io/shanghai_suzhou_creek_industrial_civilization_museum/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-10-29-shanghai_suzhou_creek_industrial_civilization_museum.md](_posts/2023/2023-10-29-shanghai_suzhou_creek_industrial_civilization_museum.md) |  |
+| 2023-10-27 | 香港幼儿园面试经历之一：民生幼稚园 | ❌ | post | ➖ | md | [_posts/2023/2023-10-28-hk_kindergarten_interview_01.md](_posts/2023/2023-10-28-hk_kindergarten_interview_01.md) |  |
+| 2023-10-18 | [旅行达人的秘密武器：迂回获得免签，国际驾照这么拿](https://lmmsoft.github.io/travel_tricks/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-10-19-travel_tricks.md](_posts/2023/2023-10-19-travel_tricks.md) |  |
+| 2023-10-15 | 亚运观赛记之四：观看亚运会女子蹦床决赛的十条感想 | ❌ | draft | ➖ | md | [_drafts/2023-10-16-hangzhou_asian_games_4_蹦床.md](_drafts/2023-10-16-hangzhou_asian_games_4_蹦床.md) |  |
+| 2023-10-15 | 亚运观赛记之六：女儿体育规划 + 买票那些事 | ❌ | draft | ➖ | md | [_drafts/2023-10-18-hangzhou_asian_games_6_总结.md](_drafts/2023-10-18-hangzhou_asian_games_6_总结.md) |  |
+| 2023-10-15 | 亚运观赛记之五：女排男足 | ❌ | draft | ➖ | md | [_drafts/2023-10-17-hangzhou_asian_games_5_排球足球.md](_drafts/2023-10-17-hangzhou_asian_games_5_排球足球.md) |  |
+| 2023-10-15 | 亚运观赛记之二：张之臻🎾网球男单金牌🏅 | ❌ | draft | ➖ | md | [_drafts/2023-10-14-hangzhou_asian_games_2.md](_drafts/2023-10-14-hangzhou_asian_games_2.md) |  |
+| 2023-10-14 | 亚运观赛记之三：田径+曲棍球 | ❌ | draft | ➖ | md | [_drafts/2023-10-15-hangzhou_asian_games_3.md](_drafts/2023-10-15-hangzhou_asian_games_3.md) |  |
+| 2023-09-29 | [亚运观赛记之一：游泳决赛，黄牛加价 1100 元的门票，太值了！](https://lmmsoft.github.io/hangzhou_asian_games_swimming_final_day/) | ✅ | post | ➖ | md | [_posts/2023/2023-09-29-hangzhou_asian_games_swimming_final_day.md](_posts/2023/2023-09-29-hangzhou_asian_games_swimming_final_day.md) |  |
+| 2023-09-20 | [这个中超主场，没有骂声，全是掌声，简直是中国足球的一股清流](https://lmmsoft.github.io/shanghai_pudong_football_stadium/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-09-20-shanghai_pudong_football_stadium.md](_posts/2023/2023-09-20-shanghai_pudong_football_stadium.md) |  |
+| 2023-09-06 | '宋韵今辉'展览抢票记 | ❌ | draft | ➖ | md | [_drafts/2023-09-06-ticket_business.md](_drafts/2023-09-06-ticket_business.md) |  |
+| 2023-09-03 | [平民视角体验2023上海国际电影节](https://lmmsoft.github.io/shanghai_international_film_festival_2023/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-09-03-shanghai-international-film-festival.md](_posts/2023/2023-09-03-shanghai-international-film-festival.md) |  |
+| 2023-08-29 | [出租屋换洗衣机那些事](https://lmmsoft.github.io/switch_washing_machine/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-08-29-switch_washing_machine.md](_posts/2023/2023-08-29-switch_washing_machine.md) |  |
+| 2023-08-19 | [开放式学习笔记001: 卡塔尔世界杯前的《足球周刊》](https://lmmsoft.github.io/notes_001/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-08-20-notes_001.md](_posts/2023/2023-08-20-notes_001.md) |  |
+| 2023-08-09 | [护照应急资料页怎么写？](https://lmmsoft.github.io/passport_emergencies_page/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-08-10-passport-emergencies-page.md](_posts/2023/2023-08-10-passport-emergencies-page.md) |  |
+| 2023-07-22 | 刘若英飞行日演唱会苏州站 | ❌ | draft | ➖ | md | [_drafts/2023-07-23-rene_liu_concert_suzhou.md](_drafts/2023-07-23-rene_liu_concert_suzhou.md) |  |
+| 2023-07-15 | [2023上海潜水展参观记](https://lmmsoft.github.io/drt_shanghai_show/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-07-16-drt_shanghai_show.md](_posts/2023/2023-07-16-drt_shanghai_show.md) |  |
+| 2023-07-13 | 线上配付好的眼镜 | ❌ | draft | ➖ | md | [_drafts/2023-07-14-glass.md](_drafts/2023-07-14-glass.md) |  |
+| 2023-06-30 | [刘海粟美术馆参观记](https://lmmsoft.github.io/liuhaisu_art_museum/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-07-01-liuhalsu_art_museum.md](_posts/2023/2023-07-01-liuhalsu_art_museum.md) |  |
+| 2023-06-10 | Welcome to Jekyll! | ❌ | draft | ➖ | md | [_drafts/2023-06-11-weekly-001.md](_drafts/2023-06-11-weekly-001.md) |  |
+| 2023-06-02 | 龙坞户外婚礼见闻 | ❌ | draft | ➖ | md | [_drafts/2023-06-03-longwu_marriage.md](_drafts/2023-06-03-longwu_marriage.md) |  |
+| 2023-04-22 | 制作个人数字分身(附Python代码) | ❌ | draft | ➖ | md | [_drafts/2023-04-22-个人数字分身.md](_drafts/2023-04-22-个人数字分身.md) |  |
+| 2023-04-11 | [MacOS上使用Charles抓包，再用 ChatGPT 写爬虫抢票](https://lmmsoft.github.io/charles_crawler/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-04-12-charles-crawler.md](_posts/2023/2023-04-12-charles-crawler.md) |  |
+| 2023-04-07 | [拥抱未来：如何跟上新事物的步伐？](https://lmmsoft.github.io/play_with_new_things/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-04-08-play_with_new_things.md](_posts/2023/2023-04-08-play_with_new_things.md) |  |
+| 2023-04-04 | [OpenAI修改了查询API余额的方式(附Python代码)](https://lmmsoft.github.io/openai_update_check_balance_api/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-04-05-openai_update_check_balance_api.md](_posts/2023/2023-04-05-openai_update_check_balance_api.md) |  |
+| 2023-03-29 | [参观上海市历史博物馆](https://lmmsoft.github.io/shanghai_history_museum/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-03-30-shanghai_history_museum.md](_posts/2023/2023-03-30-shanghai_history_museum.md) |  |
+| 2023-03-19 | mongodb自动备份与恢复 | ❌ | post | ➖ | md | [_posts/2023/2023-03-20-mongodb_backup.md](_posts/2023/2023-03-20-mongodb_backup.md) |  |
+| 2023-03-18 | 借助chatgpt的写代码能力，把博客图床从flickr迁移到github | ❌ | draft | ➖ | md | [_drafts/2023-03-19-migrate_flickr_images_to_github_with_chatgpt.md](_drafts/2023-03-19-migrate_flickr_images_to_github_with_chatgpt.md) |  |
+| 2023-03-14 | [地理信息API推荐: Nominatim/MapQuest/GoogleMap](https://lmmsoft.github.io/geo_api/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-03-15-geo_api.md](_posts/2023/2023-03-15-geo_api.md) |  |
+| 2023-03-13 | 购回lmm333.com域名，并配置转发 | ❌ | draft | ➖ | md | [_drafts/2023-03-14-buy_domain.md](_drafts/2023-03-14-buy_domain.md) |  |
+| 2023-03-12 | [动手玩AI系列之一：免费使用谷歌的云上机器画小姐姐，有手机就能用](https://lmmsoft.github.io/aigc_colab_stable_diffusion/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-03-13-stable_diffusion_generate_ai_beauty.md](_posts/2023/2023-03-13-stable_diffusion_generate_ai_beauty.md) |  |
+| 2023-03-11 | [上海电信获取公网 IP，超管密码，通过 DMZ 映射内网 nas，折腾记录](https://lmmsoft.github.io/china_telecommunication_shanghai_public_ip/) | ✅ | post | ➖ | md | [_posts/2023/2023-03-12-china_telecommunication_shanghai_public_ip.md](_posts/2023/2023-03-12-china_telecommunication_shanghai_public_ip.md) |  |
+| 2023-03-07 | Page View in static page | ❌ | draft | ➖ | md | [_drafts/2023-03-07-page_view_in_static_pages.md](_drafts/2023-03-07-page_view_in_static_pages.md) |  |
+| 2023-03-01 | [mac 电脑访达 finder 如何按照照片的拍摄时间排序？](https://lmmsoft.github.io/mac_finder_sort_photos_by_taken_time/) | ✅ | post | 🖼️ | md | [_posts/2023/2023-03-01-mac_finder_sort_photos_by_taken_time.md](_posts/2023/2023-03-01-mac_finder_sort_photos_by_taken_time.md) |  |
+| 2023-02-25 | GitHub & Azure学生福利 | ❌ | draft | ➖ | md | [_drafts/2023-02-26_student_sponsorship.md](_drafts/2023-02-26_student_sponsorship.md) |  |
+| 2023-02-14 | 宝宝守护钉钉机器人开发日记 | ❌ | draft | ➖ | md | [_drafts/2023-02-?-ding_robot_develop_diary.md](_drafts/2023-02-?-ding_robot_develop_diary.md) |  |
+| 2023-01-29 | 将 Markdown 格式文章发布到微信公众号! | ❌ | draft | ➖ | md | [_drafts/2023-01-30-markdown_to_wechat_post.md](_drafts/2023-01-30-markdown_to_wechat_post.md) |  |
+| 2023-01-19 | Running Page | ❌ | draft | ➖ | md | [_drafts/2023-01-20-running_page.md](_drafts/2023-01-20-running_page.md) |  |
+| 2023-01-11 | [Fix Synology Web Clipper Login Issue 修复群晖笔记剪藏插件登陆问题](https://lmmsoft.github.io/fix_synology_web_clipper_login_issue/) | ✅ | post | ➖ | markdown | [_posts/2023/2023-01-11-fix_synology_web_clipper_login_issue.markdown](_posts/2023/2023-01-11-fix_synology_web_clipper_login_issue.markdown) |  |
+
+## 2022（发布: 11, 待发布: 0, 草稿: 1）
+| 日期 | 标题 | 是否发布 | 类型 | 有图片 | 格式 | 相对路径 | 备注 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2022-12-31 | 2022清单 | ❌ | draft | ➖ | md | [_drafts/2022-12-31-2022.md](_drafts/2022-12-31-2022.md) |  |
+| 2022-11-20 | [上海生活Day8：宋庆龄故居+武康路](https://lmmsoft.github.io/shanghai_day_8/) | ✅ | post | ➖ | md | [_posts/2022/2022-11-20-shanghai_day8.md](_posts/2022/2022-11-20-shanghai_day8.md) |  |
+| 2022-11-18 | [上海生活Day6：不负岁月](https://lmmsoft.github.io/shanghai_day_6/) | ✅ | post | ➖ | md | [_posts/2022/2022-11-18-shanghai_day6.md](_posts/2022/2022-11-18-shanghai_day6.md) |  |
+| 2022-11-17 | [上海生活Day5：预案+多多买菜](https://lmmsoft.github.io/shanghai_day_5/) | ✅ | post | ➖ | md | [_posts/2022/2022-11-17-shanghai_day5.md](_posts/2022/2022-11-17-shanghai_day5.md) |  |
+| 2022-11-16 | [上海生活Day4：装宽带+图书馆](https://lmmsoft.github.io/shanghai_day_4/) | ✅ | post | ➖ | md | [_posts/2022/2022-11-16-shanghai_day4.md](_posts/2022/2022-11-16-shanghai_day4.md) |  |
+| 2022-11-15 | [上海生活Day3：装马桶](https://lmmsoft.github.io/shanghai_day_3/) | ✅ | post | ➖ | md | [_posts/2022/2022-11-15-shanghai_day3.md](_posts/2022/2022-11-15-shanghai_day3.md) |  |
+| 2022-11-14 | [上海生活Day2：新公司报道](https://lmmsoft.github.io/shanghai_day_2/) | ✅ | post | ➖ | md | [_posts/2022/2022-11-14-shanghai_day2.md](_posts/2022/2022-11-14-shanghai_day2.md) |  |
+| 2022-11-13 | [上海生活Day1：租房和搬家](https://lmmsoft.github.io/shanghai_day_1/) | ✅ | post | ➖ | md | [_posts/2022/2022-11-13-shanghai_day1.md](_posts/2022/2022-11-13-shanghai_day1.md) |  |
+| 2022-10-31 | [2022年10月读书](https://lmmsoft.github.io/2022_10_books/) | ✅ | post | 🖼️ | md | [_posts/2022/2022-10-31-2022_10_books.md](_posts/2022/2022-10-31-2022_10_books.md) |  |
+| 2022-10-10 | [人生首场铁人三项比赛记录](https://lmmsoft.github.io/my_first_triathlon_race/) | ✅ | post | 🖼️ | md | [_posts/2022/2022-10-10-my_first_triathlon_race.md](_posts/2022/2022-10-10-my_first_triathlon_race.md) |  |
+| 2022-09-27 | [如何备战第一场铁人三项比赛](https://lmmsoft.github.io/how_to_prepare_triathlon.md/) | ✅ | post | 🖼️ | md | [_posts/2022/2022-09-27-how_to_prepare_triathlon.md](_posts/2022/2022-09-27-how_to_prepare_triathlon.md) |  |
+| 2022-04-18 | [为什么要开始写公众号](https://lmmsoft.github.io/start_wechat_mp_v2/) | ✅ | post | ➖ | md | [_posts/2022/2022-04-18-start_wechat_mp.md](_posts/2022/2022-04-18-start_wechat_mp.md) |  |
+
+## 2021（发布: 0, 待发布: 0, 草稿: 1）
+| 日期 | 标题 | 是否发布 | 类型 | 有图片 | 格式 | 相对路径 | 备注 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2021-12-31 | 2021清单 | ❌ | draft | ➖ | md | [_drafts/2021-12-31-2021.md](_drafts/2021-12-31-2021.md) |  |
+
+## 2020（发布: 0, 待发布: 0, 草稿: 2）
+| 日期 | 标题 | 是否发布 | 类型 | 有图片 | 格式 | 相对路径 | 备注 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2020-12-31 | 2020清单 | ❌ | draft | ➖ | md | [_drafts/2020-12-31-2020.md](_drafts/2020-12-31-2020.md) |  |
+| 2020-01-05 | 疫情前的最后旅行：北海道，名古屋之旅 | ❌ | draft | ➖ | md | [_drafts/2020-01-05-hokkaido-nagoya.md](_drafts/2020-01-05-hokkaido-nagoya.md) |  |
+
+## 2019（发布: 0, 待发布: 0, 草稿: 1）
+| 日期 | 标题 | 是否发布 | 类型 | 有图片 | 格式 | 相对路径 | 备注 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2019-12-31 | 2019清单 | ❌ | draft | ➖ | md | [_drafts/2019-12-31-2019.md](_drafts/2019-12-31-2019.md) |  |
+
+## 2018（发布: 2, 待发布: 0, 草稿: 2）
+| 日期 | 标题 | 是否发布 | 类型 | 有图片 | 格式 | 相对路径 | 备注 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2018-12-31 | 2018清单 | ❌ | draft | ➖ | md | [_drafts/2018-12-31-2018.md](_drafts/2018-12-31-2018.md) |  |
+| 2018-05-13 | Welcome to Jekyll! | ❌ | draft | ➖ | md | [_drafts/2018-05-13-welcome-to-jekyll.md](_drafts/2018-05-13-welcome-to-jekyll.md) |  |
+| 2018-01-29 | [越野 \| 我的2018 HK100 比赛回忆](https://lmmsoft.github.io/hk100_2018_memory/) | ✅ | post | 🖼️ | md | [_posts/2018/2018-01-29-hk100_2018.md](_posts/2018/2018-01-29-hk100_2018.md) |  |
+| 2018-01-28 | [铁人娄明明：人生第一个百公里“港百”完赛啦！](https://lmmsoft.github.io/hk100_2018/) | ✅ | post | 🖼️ | md | [_posts/2018/2018-01-28-hk100_2018.md](_posts/2018/2018-01-28-hk100_2018.md) |  |
+
+## 2017（发布: 2, 待发布: 0, 草稿: 1）
+| 日期 | 标题 | 是否发布 | 类型 | 有图片 | 格式 | 相对路径 | 备注 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2017-12-31 | 2017清单 | ❌ | draft | ➖ | md | [_drafts/2017-12-31-2017.md](_drafts/2017-12-31-2017.md) |  |
+| 2017-06-30 | [Challenge Taiwan226km 明明的铁人三项流水账](https://lmmsoft.github.io/challenge_taiwan_226km/) | ✅ | post | 🖼️ | md | [_posts/2017/2017-06-30-challenge_taiwan_226km.md](_posts/2017/2017-06-30-challenge_taiwan_226km.md) |  |
+| 2017-01-23 | [2016清单](https://lmmsoft.github.io/2016list/) | ✅ | post | ➖ | md | [_posts/2017/2017-01-23-2016.md](_posts/2017/2017-01-23-2016.md) |  |
+
+## 2016（发布: 3, 待发布: 0, 草稿: 0）
+| 日期 | 标题 | 是否发布 | 类型 | 有图片 | 格式 | 相对路径 | 备注 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2016-06-30 | [Wordpress修改固定链接，配好重定向，依然404的解决方法](https://lmmsoft.github.io/wordpress-404-redirct-cache-plugin/) | ✅ | post | ➖ | markdown | [_posts/2016/2016-06-30-wordpress-404-redirct-cache-plugin.markdown](_posts/2016/2016-06-30-wordpress-404-redirct-cache-plugin.markdown) |  |
+| 2016-05-09 | [2016泰州标铁流水账](https://lmmsoft.github.io/taizhou_olympic_distance_triathlon_race/) | ✅ | post | 🖼️ | md | [_posts/2016/2016-05-09-taizhou_olympic_distance_triathlon_race.md](_posts/2016/2016-05-09-taizhou_olympic_distance_triathlon_race.md) |  |
+| 2016-01-21 | [越野 \| 我的2016 HK100 比赛回忆](https://lmmsoft.github.io/hk100_2016/) | ✅ | post | 🖼️ | md | [_posts/2016/2016-01-21-hk100_2016.md](_posts/2016/2016-01-21-hk100_2016.md) |  |
+
+## 2015（发布: 15, 待发布: 0, 草稿: 0）
+| 日期 | 标题 | 是否发布 | 类型 | 有图片 | 格式 | 相对路径 | 备注 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2015-12-29 | [2015清单](https://lmmsoft.github.io/2015list/) | ✅ | post | ➖ | md | [_posts/2016/2016-01-01-2015.md](_posts/2016/2016-01-01-2015.md) |  |
+| 2015-12-18 | [醉美杭州雪景，最虐比赛经历——记2015杭州西部越野](https://lmmsoft.github.io/2015-hangzhou-west-trail/) | ✅ | post | 🖼️ | md | [_posts/2015/2015-12-18-2015-hangzhou-west-trail.md](_posts/2015/2015-12-18-2015-hangzhou-west-trail.md) |  |
+| 2015-12-05 | [My wordpress blog on Azure](https://lmmsoft.github.io/My-wordpress-blog-on-azure/) | ✅ | post | ➖ | md | [_posts/2015/2015-12-05-wordpress-blog-on-azure.md](_posts/2015/2015-12-05-wordpress-blog-on-azure.md) |  |
+| 2015-12-02 | [My MediaWiki on Azure](https://lmmsoft.github.io/my-mediawiki-on-azure/) | ✅ | post | ➖ | md | [_posts/2015/2015-12-02-my-mediawiki-on-azure.md](_posts/2015/2015-12-02-my-mediawiki-on-azure.md) |  |
+| 2015-12-01 | [2015-11](https://lmmsoft.github.io/2015-11/) | ✅ | post | ➖ | md | [_posts/2015/2015-12-01-2015-11.md](_posts/2015/2015-12-01-2015-11.md) |  |
+| 2015-11-01 | [2015-10](https://lmmsoft.github.io/2015-10/) | ✅ | post | ➖ | md | [_posts/2015/2015-11-01-2015-10.md](_posts/2015/2015-11-01-2015-10.md) |  |
+| 2015-10-01 | [2015-09](https://lmmsoft.github.io/2015-09/) | ✅ | post | ➖ | md | [_posts/2015/2015-10-01-2015-09.md](_posts/2015/2015-10-01-2015-09.md) |  |
+| 2015-09-06 | [人生首次奥运标准距离铁人三项记录](https://lmmsoft.github.io/my_first_olympic_distance_triathlon_race/) | ✅ | post | 🖼️ | md | [_posts/2015/2015-09-06-my_first_olympic_distance_triathlon_race.md](_posts/2015/2015-09-06-my_first_olympic_distance_triathlon_race.md) |  |
+| 2015-09-01 | [2015-08](https://lmmsoft.github.io/2015-08/) | ✅ | post | ➖ | md | [_posts/2015/2015-09-01-2015-08.md](_posts/2015/2015-09-01-2015-08.md) |  |
+| 2015-08-31 | [人生首次半铁流水账](https://lmmsoft.github.io/my_first_half_olympic_distance_triathlon_rance/) | ✅ | post | 🖼️ | md | [_posts/2015/2015-08-31-my_first_half_olympic_distance_triathlon_rance.md](_posts/2015/2015-08-31-my_first_half_olympic_distance_triathlon_rance.md) |  |
+| 2015-08-01 | [2015-07](https://lmmsoft.github.io/2015-07/) | ✅ | post | ➖ | md | [_posts/2015/2015-08-01-2015-07.md](_posts/2015/2015-08-01-2015-07.md) |  |
+| 2015-07-01 | [2015-06](https://lmmsoft.github.io/2015-06/) | ✅ | post | ➖ | md | [_posts/2015/2015-07-01-2015-06.md](_posts/2015/2015-07-01-2015-06.md) |  |
+| 2015-04-21 | [徽州游记之【南屏】](https://lmmsoft.github.io/nanping/) | ✅ | post | 🖼️ | md | [_posts/2015/2015-04-21-nanping.md](_posts/2015/2015-04-21-nanping.md) |  |
+| 2015-04-19 | [环澄湖骑行](https://lmmsoft.github.io/cycling-chenghu-lake/) | ✅ | post | 🖼️ | md | [_posts/2015/2015-04-19-cycling-chenghu-lake.md](_posts/2015/2015-04-19-cycling-chenghu-lake.md) |  |
+| 2015-01-10 | [MAC通过SMB访问windows文件夹，密码正确，无法登陆](https://lmmsoft.github.io/mac-smb-login-issue/) | ✅ | post | ➖ | html | [_posts/2015/2015-01-10-mac通过smb访问windows文件夹，密码正确，无法登陆.html](_posts/2015/2015-01-10-mac通过smb访问windows文件夹，密码正确，无法登陆.html) |  |
+
+## 2014（发布: 16, 待发布: 0, 草稿: 0）
+| 日期 | 标题 | 是否发布 | 类型 | 有图片 | 格式 | 相对路径 | 备注 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2014-12-31 | [2014别人总结](https://lmmsoft.github.io/2014review/) | ✅ | post | ➖ | md | [_posts/2014/2014-12-31-2014review.md](_posts/2014/2014-12-31-2014review.md) |  |
+| 2014-12-29 | [2014清单](https://lmmsoft.github.io/2014list/) | ✅ | post | ➖ | md | [_posts/2014/2014-12-29-2014.md](_posts/2014/2014-12-29-2014.md) |  |
+| 2014-10-29 | [2014Q4](https://lmmsoft.github.io/2014Q4/) | ✅ | post | ➖ | md | [_posts/2014/2014-10-29-2014Q4.md](_posts/2014/2014-10-29-2014Q4.md) |  |
+| 2014-07-08 | [虎丘，定园游记](https://lmmsoft.github.io/huqiu-dingyuan/) | ✅ | post | 🖼️ | md | [_posts/2014/2014-07-08-huqiu-dingyuan.md](_posts/2014/2014-07-08-huqiu-dingyuan.md) |  |
+| 2014-06-29 | [2014Q3](https://lmmsoft.github.io/2014Q3/) | ✅ | post | ➖ | md | [_posts/2014/2014-06-29-2014Q3.md](_posts/2014/2014-06-29-2014Q3.md) |  |
+| 2014-05-04 | [雨中的周庄](https://lmmsoft.github.io/zhouzhuang/) | ✅ | post | 🖼️ | md | [_posts/2014/2014-05-04-zhouzhuang.md](_posts/2014/2014-05-04-zhouzhuang.md) |  |
+| 2014-04-25 | [环阳澄湖骑行](https://lmmsoft.github.io/cycling-yangcheng-lake/) | ✅ | post | 🖼️ | md | [_posts/2014/2014-04-25-cycling-yangcheng-lake.md](_posts/2014/2014-04-25-cycling-yangcheng-lake.md) |  |
+| 2014-04-24 | [太湖西山 + 木渎古镇，观景美食游](https://lmmsoft.github.io/taihu_lake_and_mudu_historic_town/) | ✅ | post | 🖼️ | md | [_posts/2014/2014-04-24-taihu_lake_and_mudu_historic_town.md](_posts/2014/2014-04-24-taihu_lake_and_mudu_historic_town.md) |  |
+| 2014-04-14 | [台州，仙居，皤摊古镇，公盂岩，椒江入海口，石塘千年曙光碑游记](https://lmmsoft.github.io/taizhou/) | ✅ | post | 🖼️ | md | [_posts/2014/2014-04-14-taizhou.md](_posts/2014/2014-04-14-taizhou.md) |  |
+| 2014-04-12 | [One-one with boss](https://lmmsoft.github.io/one-one-with-boss/) | ✅ | post | ➖ | md | [_posts/2014/2014-04-12-one-one-with-boss.md](_posts/2014/2014-04-12-one-one-with-boss.md) |  |
+| 2014-04-10 | [每年我最喜欢的T恤评选](https://lmmsoft.github.io/my_favourite_tshirt/) | ✅ | post | 🖼️ | md | [_posts/2014/2014-04-10-my_favourite_tshirt.md](_posts/2014/2014-04-10-my_favourite_tshirt.md) |  |
+| 2014-04-02 | [2014Q2](https://lmmsoft.github.io/2014Q2/) | ✅ | post | ➖ | md | [_posts/2014/2014-04-02-2014Q2.md](_posts/2014/2014-04-02-2014Q2.md) |  |
+| 2014-04-01 | [2014Q1](https://lmmsoft.github.io/2014Q1/) | ✅ | post | ➖ | md | [_posts/2014/2014-04-01-2014Q1.md](_posts/2014/2014-04-01-2014Q1.md) |  |
+| 2014-03-22 | [Viewed TED](https://lmmsoft.github.io/viewed-ted/) | ✅ | post | ➖ | md | [_posts/2014/2014-03-22-viewd-ted.md](_posts/2014/2014-03-22-viewd-ted.md) |  |
+| 2014-02-08 | [2013下半年我做过哪些有意思的事情+2013盘点](https://lmmsoft.github.io/2013q3q4/) | ✅ | post | 🖼️ | md | [_posts/2014/2014-02-08-2013q3q4.md](_posts/2014/2014-02-08-2013q3q4.md) |  |
+| 2014-02-05 | [博客搬家到lmm333.com](https://lmmsoft.github.io/blog-move-to-lmm333-com/) | ✅ | post | ➖ | html | [_posts/2014/2014-02-06-博客搬家lmm333.com.html](_posts/2014/2014-02-06-博客搬家lmm333.com.html) |  |
+
+## 2013（发布: 13, 待发布: 0, 草稿: 0）
+| 日期 | 标题 | 是否发布 | 类型 | 有图片 | 格式 | 相对路径 | 备注 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2013-12-28 | [2013上半年我做过哪些有意思的事情](https://lmmsoft.github.io/review-2013-q1-q2/) | ✅ | post | 🖼️ | md | [_posts/2013/2013-12-28-2013q1q2.md](_posts/2013/2013-12-28-2013q1q2.md) |  |
+| 2013-11-28 | [chrome USB耳机没有声音](https://lmmsoft.github.io/chrome-usb-headset-no-sound/) | ✅ | post | ➖ | html | [_posts/2013/2013-11-28-chrome-usb耳机没有声音.html](_posts/2013/2013-11-28-chrome-usb耳机没有声音.html) |  |
+| 2013-09-15 | [日记,新手机,饯行,骑行,生日会](https://lmmsoft.github.io/bike_trip_and_fantuan_party/) | ✅ | post | ➖ | markdown | [_posts/2013/2013-09-14-日记_新手机_饯行_骑行_生日会.markdown](_posts/2013/2013-09-14-日记_新手机_饯行_骑行_生日会.markdown) |  |
+| 2013-09-11 | [疲惫的一天](https://lmmsoft.github.io/a_tired_day/) | ✅ | post | 🖼️ | markdown | [_posts/2013/2013-09-11-疲惫的一天.markdown](_posts/2013/2013-09-11-疲惫的一天.markdown) |  |
+| 2013-09-10 | [浓缩青春](https://lmmsoft.github.io/concentrated_youth/) | ✅ | post | 🖼️ | markdown | [_posts/2013/2013-09-10-浓缩青春.markdown](_posts/2013/2013-09-10-浓缩青春.markdown) |  |
+| 2013-09-09 | [杂思1](https://lmmsoft.github.io/my_strange_thought_1/) | ✅ | post | ➖ | markdown | [_posts/2013/2013-09-09-杂思.markdown](_posts/2013/2013-09-09-杂思.markdown) |  |
+| 2013-09-08 | [就这样开始吧](https://lmmsoft.github.io/start_wechat_mp/) | ✅ | post | ➖ | md | [_posts/2013/2013-09-08-就这样开始吧.md](_posts/2013/2013-09-08-就这样开始吧.md) |  |
+| 2013-03-22 | [开始行动](https://lmmsoft.github.io/take-action-now/) | ✅ | post | ➖ | html | [_posts/2013/2013-03-22-开始行动.html](_posts/2013/2013-03-22-开始行动.html) |  |
+| 2013-02-27 | [南理工【课表打印】小工具发布啦](https://lmmsoft.github.io/njust-curriculum-schedule-print-tool-published/) | ✅ | post | 🌐 | html | [_posts/2013/2013-02-27-njust-curriculum-schedule-print-tool-published.html](_posts/2013/2013-02-27-njust-curriculum-schedule-print-tool-published.html) | 含外链图片 |
+| 2013-01-31 | [【学习笔记】斯坦福大学>机器学习>1-机器学习的动机与应用](https://lmmsoft.github.io/ml-motivation-and-applications/) | ✅ | post | ➖ | html | [_posts/2013/2013-01-31-1-机器学习的动机与应用.html](_posts/2013/2013-01-31-1-机器学习的动机与应用.html) |  |
+| 2013-01-30 | [【学习笔记】宾夕法尼亚州立大学>华尔街训练营>华尔街礼仪](https://lmmsoft.github.io/wall-street-etiquette-notes/) | ✅ | post | ➖ | html | [_posts/2013/2013-01-30-华尔街礼仪学习笔记.html](_posts/2013/2013-01-30-华尔街礼仪学习笔记.html) |  |
+| 2013-01-29 | [【zz】程序员究竟该如何提高效率](https://lmmsoft.github.io/how-programmers-improve-efficiency/) | ✅ | post | 🌐 | html | [_posts/2013/2013-01-29-【zz】程序员究竟该如何提高效率.html](_posts/2013/2013-01-29-【zz】程序员究竟该如何提高效率.html) | 含外链图片 |
+| 2013-01-04 | [《Item-to-Item Collaborative Filtering》笔记](https://lmmsoft.github.io/item-to-item-collaborative-filtering-note/) | ✅ | post | ➖ | html | [_posts/2013/2013-01-04-《item-to-item-collaborative-filtering》笔记.html](_posts/2013/2013-01-04-《item-to-item-collaborative-filtering》笔记.html) |  |
+
+## 2012（发布: 33, 待发布: 2, 草稿: 0）
+| 日期 | 标题 | 是否发布 | 类型 | 有图片 | 格式 | 相对路径 | 备注 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2012-12-22 | [某位入行40年的高管被裁后的farewell email, 分享下他的建议和忠告](https://lmmsoft.github.io/farewell-email-from-senior-exec/) | ✅ | post | ➖ | html | [_posts/2012/2012-12-22-某位入行40年的高管被裁后的farewell-email.html](_posts/2012/2012-12-22-某位入行40年的高管被裁后的farewell-email.html) |  |
+| 2012-12-20 | [关于读书的同题回答](https://lmmsoft.github.io/thoughts-on-reading/) | ✅ | post | ➖ | html | [_posts/2012/2012-12-20-关于读书的同题回答.html](_posts/2012/2012-12-20-关于读书的同题回答.html) |  |
+| 2012-12-11 | [数据工程师面经](https://lmmsoft.github.io/data-engineer-interview-notes/) | ✅ | post | ➖ | html | [_posts/2012/2012-12-11-数据工程师面经.html](_posts/2012/2012-12-11-数据工程师面经.html) |  |
+| 2012-12-09 | [MacOS密码重设](https://lmmsoft.github.io/macos-password-reset/) | ✅ | post | 🌐 | html | [_posts/2012/2012-12-09-macos密码重设.html](_posts/2012/2012-12-09-macos密码重设.html) | 含外链图片 |
+| 2012-12-06 | [【挖坑】职业规划](https://lmmsoft.github.io/career-planning-notes/) | ✅ | post | ➖ | html | [_posts/2012/2012-12-06-【挖坑】职业规划.html](_posts/2012/2012-12-06-【挖坑】职业规划.html) |  |
+| 2012-12-06 | [Talk given by Prof. Heather Zheng: Network Design for Big-Data](https://lmmsoft.github.io/network-design-for-big-data/) | ✅ | post | ➖ | html | [_posts/2012/2012-12-06-talk-given-by-prof-heather-zheng-network-design-for-big-data.html](_posts/2012/2012-12-06-talk-given-by-prof-heather-zheng-network-design-for-big-data.html) |  |
+| 2012-12-04 | MSTCBlogReader隐私策略 | ❌ | post | ➖ | html | [_posts/2012/2012-12-04-MSTCBlogReader隐私策略.html](_posts/2012/2012-12-04-MSTCBlogReader隐私策略.html) |  |
+| 2012-12-04 | resysChina forum 2012 | ❌ | post | ➖ | html | [_posts/2012/2012-12-04-resyschina-forum-2012.html](_posts/2012/2012-12-04-resyschina-forum-2012.html) |  |
+| 2012-12-03 | [乱写点东西，关于PM](https://lmmsoft.github.io/random-notes-about-pm/) | ✅ | post | ➖ | html | [_posts/2012/2012-12-03-乱写点东西，关于pm.html](_posts/2012/2012-12-03-乱写点东西，关于pm.html) |  |
+| 2012-11-19 | [pull knowledge rather than push knowledge](https://lmmsoft.github.io/pull-knowledge-not-push/) | ✅ | post | ➖ | html | [_posts/2012/2012-11-19-pull-knowledge-rather-than-push-knowledge.html](_posts/2012/2012-11-19-pull-knowledge-rather-than-push-knowledge.html) |  |
+| 2012-11-09 | [有意思的工作](https://lmmsoft.github.io/interesting-job/) | ✅ | post | ➖ | html | [_posts/2012/2012-11-09-有意思的工作.html](_posts/2012/2012-11-09-有意思的工作.html) |  |
+| 2012-11-07 | [转眼间开博客一年了](https://lmmsoft.github.io/one-year-of-blogging/) | ✅ | post | ➖ | html | [_posts/2012/2012-11-07-转眼间开博客一年了.html](_posts/2012/2012-11-07-转眼间开博客一年了.html) |  |
+| 2012-11-07 | [为什么写博客](https://lmmsoft.github.io/why-write-a-blog/) | ✅ | post | ➖ | html | [_posts/2012/2012-11-07-为什么写博客.html](_posts/2012/2012-11-07-为什么写博客.html) |  |
+| 2012-10-24 | [对话图灵奖获得者John Hopcroft](https://lmmsoft.github.io/talk-with-john-hopcroft/) | ✅ | post | ➖ | html | [_posts/2012/2012-10-24-对话图灵奖获得者johnhopcroft.html](_posts/2012/2012-10-24-对话图灵奖获得者johnhopcroft.html) |  |
+| 2012-10-07 | [HTTP协议学习](https://lmmsoft.github.io/http-protocol-notes/) | ✅ | post | ➖ | html | [_posts/2012/2012-10-07-http协议学习.html](_posts/2012/2012-10-07-http协议学习.html) |  |
+| 2012-09-29 | [【双人海南行】筹备篇](https://lmmsoft.github.io/hainan-trip-prep/) | ✅ | post | ➖ | html | [_posts/2012/2012-09-29-【双人海南行】筹备篇.html](_posts/2012/2012-09-29-【双人海南行】筹备篇.html) |  |
+| 2012-06-02 | [2012儿童节](https://lmmsoft.github.io/childrens-day-2012/) | ✅ | post | ➖ | html | [_posts/2012/2012-06-02-2012儿童节.html](_posts/2012/2012-06-02-2012儿童节.html) |  |
+| 2012-05-24 | [开始闭关生活](https://lmmsoft.github.io/start-quiet-retreat/) | ✅ | post | ➖ | html | [_posts/2012/2012-05-24-开始闭关生活.html](_posts/2012/2012-05-24-开始闭关生活.html) |  |
+| 2012-05-09 | [趁夜深乱水点废话](https://lmmsoft.github.io/late-night-random-thoughts/) | ✅ | post | ➖ | html | [_posts/2012/2012-05-09-趁夜深乱水点废话.html](_posts/2012/2012-05-09-趁夜深乱水点废话.html) |  |
+| 2012-04-09 | [zz离理性太近，离灵魂太远](https://lmmsoft.github.io/too-rational-too-far-from-soul/) | ✅ | post | ➖ | html | [_posts/2012/2012-04-09-zz离理性太近，离灵魂太远.html](_posts/2012/2012-04-09-zz离理性太近，离灵魂太远.html) |  |
+| 2012-04-01 | [中了一个愚人彩蛋](https://lmmsoft.github.io/april-fools-easter-egg/) | ✅ | post | 🌐 | html | [_posts/2012/2012-04-01-中了一个愚人彩蛋.html](_posts/2012/2012-04-01-中了一个愚人彩蛋.html) | 含外链图片 |
+| 2012-03-25 | [7102次绿皮车，南京西站告别之旅](https://lmmsoft.github.io/nanjing_west_station/) | ✅ | post | 🖼️ | html | [_posts/2012/2012-03-25-南京西站告别之旅.html](_posts/2012/2012-03-25-南京西站告别之旅.html) |  |
+| 2012-03-20 | [极客们这么用电脑](https://lmmsoft.github.io/geeks-use-computers-like-this/) | ✅ | post | ➖ | html | [_posts/2012/2012-03-20-极客们这么用电脑.html](_posts/2012/2012-03-20-极客们这么用电脑.html) |  |
+| 2012-03-08 | [南理工图书馆chrome插件升级啦！现在支持豆瓣、亚马逊、当当、京东](https://lmmsoft.github.io/njust-library-chrome-extension/) | ✅ | post | 🌐 | html | [_posts/2012/2012-03-08-南理工图书馆chrome插件.html](_posts/2012/2012-03-08-南理工图书馆chrome插件.html) | 含外链图片 |
+| 2012-03-04 | [南理工图书馆豆瓣插件发布了](https://lmmsoft.github.io/njust-library-douban-extension/) | ✅ | post | 🌐 | html | [_posts/2012/2012-03-04-南理工图书馆豆瓣插件发布了.html](_posts/2012/2012-03-04-南理工图书馆豆瓣插件发布了.html) | 含外链图片 |
+| 2012-02-10 | [MySQL Migration Toolkit  jre 问题](https://lmmsoft.github.io/mysql-migration-toolkit-jre-issue/) | ✅ | post | ➖ | html | [_posts/2012/2012-02-10-mysql-migration-toolkit-jre-问题.html](_posts/2012/2012-02-10-mysql-migration-toolkit-jre-问题.html) |  |
+| 2012-02-09 | [为什么要读计算机的研究生](https://lmmsoft.github.io/why-study-computer-science-grad/) | ✅ | post | ➖ | html | [_posts/2012/2012-02-09-为什么要读计算机的研究生.html](_posts/2012/2012-02-09-为什么要读计算机的研究生.html) |  |
+| 2012-02-08 | [Pandoc —— 文档格式转换利器](https://lmmsoft.github.io/pandoc-conversion-tool/) | ✅ | post | ➖ | html | [_posts/2012/2012-02-08-pandoc-文档格式转换利器.html](_posts/2012/2012-02-08-pandoc-文档格式转换利器.html) |  |
+| 2012-02-06 | [一个网页闯关游戏](https://lmmsoft.github.io/web-puzzle-game/) | ✅ | post | ➖ | html | [_posts/2012/2012-02-06-一个网页闯关游戏.html](_posts/2012/2012-02-06-一个网页闯关游戏.html) |  |
+| 2012-02-03 | [cf105 div2 解题报告](https://lmmsoft.github.io/cf105-div2-solution/) | ✅ | post | ➖ | html | [_posts/2012/2012-02-03-cf105-div解题报告.html](_posts/2012/2012-02-03-cf105-div解题报告.html) |  |
+| 2012-01-26 | [cf104 div2 A 几个漂亮的代码](https://lmmsoft.github.io/cf104-div2-a-solutions/) | ✅ | post | ➖ | html | [_posts/2012/2012-01-26-cf104-div2-a-几个漂亮的代码.html](_posts/2012/2012-01-26-cf104-div2-a-几个漂亮的代码.html) |  |
+| 2012-01-25 | [cf97div2 D计算几何 暴力](https://lmmsoft.github.io/cf97-div2-d-geometry/) | ✅ | post | ➖ | html | [_posts/2012/2012-01-25-cf97div2-d计算几何-暴力.html](_posts/2012/2012-01-25-cf97div2-d计算几何-暴力.html) |  |
+| 2012-01-23 | [Python 代码风格PEP8](https://lmmsoft.github.io/python-pep8-style/) | ✅ | post | 🌐 | html | [_posts/2012/2012-01-23-python-代码风格pep8.html](_posts/2012/2012-01-23-python-代码风格pep8.html) | 含外链图片 |
+| 2012-01-20 | [7 days plans](https://lmmsoft.github.io/seven-day-plans/) | ✅ | post | ➖ | html | [_posts/2012/2012-01-20-25.html](_posts/2012/2012-01-20-25.html) |  |
+| 2012-01-17 | [netbeans 7.1 安装 python](https://lmmsoft.github.io/netbeans-7-1-install-python/) | ✅ | post | ➖ | html | [_posts/2012/2012-01-17-netbeans-7-1-安装-python.html](_posts/2012/2012-01-17-netbeans-7-1-安装-python.html) |  |
+
+## 2011（发布: 37, 待发布: 8, 草稿: 0）
+| 日期 | 标题 | 是否发布 | 类型 | 有图片 | 格式 | 相对路径 | 备注 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2011-12-24 | 【转】PHP与Python的比较 | ❌ | post | ➖ | html | [_posts/2011/2011-12-25-【转】PHP与Python的比较.html](_posts/2011/2011-12-25-【转】PHP与Python的比较.html) |  |
+| 2011-11-05 | [SAE中使用代码高亮插件WP-CodeBox](https://lmmsoft.github.io/sae-wp-codebox-highlight/) | ✅ | post | 🌐 | html | [_posts/2011/2011-11-05-sae中使用代码高亮插件wp-codebox.html](_posts/2011/2011-11-05-sae中使用代码高亮插件wp-codebox.html) | 含外链图片 |
+| 2011-11-04 | [欢迎使用 WordPress 3.2.1 for SAE](https://lmmsoft.github.io/use-workpress-in-sae/) | ✅ | post | ➖ | html | [_posts/2011/2011-11-04-hello-world.html](_posts/2011/2011-11-04-hello-world.html) |  |
+| 2011-08-14 | [我的“晨间日记”android应用设计](https://lmmsoft.github.io/morning-diary-android-design/) | ✅ | post | ➖ | html | [_posts/2011/2011-08-14-我的“晨间日记”android应用设计.html](_posts/2011/2011-08-14-我的“晨间日记”android应用设计.html) |  |
+| 2011-07-29 | [poj不支持hash_map了](https://lmmsoft.github.io/poj-no-hash-map/) | ✅ | post | ➖ | html | [_posts/2011/2011-07-29-poj不支持hash_map了.html](_posts/2011/2011-07-29-poj不支持hash_map了.html) |  |
+| 2011-07-16 | [草蛋的杭电OJ](https://lmmsoft.github.io/hdu-oj-story/) | ✅ | post | 🖼️ | html | [_posts/2011/2011-07-17-草蛋的杭电OJ.html](_posts/2011/2011-07-17-草蛋的杭电OJ.html) |  |
+| 2011-07-16 | [poj2263 数据弱，方法多](https://lmmsoft.github.io/poj2263-weak-data-many-ways/) | ✅ | post | ➖ | html | [_posts/2011/2011-07-16-poj2263 数据弱，方法多.html](_posts/2011/2011-07-16-poj2263 数据弱，方法多.html) |  |
+| 2011-07-15 | [我的成长日记](https://lmmsoft.github.io/my-growth-diary/) | ✅ | post | 🖼️ | html | [_posts/2011/2011-07-16-我的成长日记.html](_posts/2011/2011-07-16-我的成长日记.html) |  |
+| 2011-07-14 | [我也不想这样](https://lmmsoft.github.io/i-dont-want-this/) | ✅ | post | ➖ | html | [_posts/2011/2011-07-14-我也不想这样.html](_posts/2011/2011-07-14-我也不想这样.html) |  |
+| 2011-07-06 | [最近的二b错误汇总](https://lmmsoft.github.io/recent-silly-bugs/) | ✅ | post | 🖼️ | html | [_posts/2011/2011-07-06-最近的二b错误汇总.html](_posts/2011/2011-07-06-最近的二b错误汇总.html) |  |
+| 2011-07-05 | 【转】GNU GPL V2_简体中文翻译版 | ❌ | post | ➖ | html | [_posts/2011/2011-07-05-【转】GNU GPL V2_简体中文翻译版.html](_posts/2011/2011-07-05-【转】GNU GPL V2_简体中文翻译版.html) |  |
+| 2011-06-30 | [sql查询笔记](https://lmmsoft.github.io/sql-query-notes/) | ✅ | post | ➖ | html | [_posts/2011/2011-06-30-sql查询笔记.html](_posts/2011/2011-06-30-sql查询笔记.html) |  |
+| 2011-06-27 | [【转】JAVA大数](https://lmmsoft.github.io/java-big-integer-notes/) | ✅ | post | ➖ | html | [_posts/2011/2011-06-27-【转】JAVA大数.html](_posts/2011/2011-06-27-【转】JAVA大数.html) |  |
+| 2011-06-19 | [【转】调整phpmyadmin中的Cookie会话过期时间1440](https://lmmsoft.github.io/phpmyadmin-session-timeout-1440/) | ✅ | post | ➖ | html | [_posts/2011/2011-06-19-【转】调整phpmyadmin中的Cookie会话过期时间1440.html](_posts/2011/2011-06-19-【转】调整phpmyadmin中的Cookie会话过期时间1440.html) |  |
+| 2011-05-22 | [期待暑假爆发](https://lmmsoft.github.io/hope-summer-breakthrough/) | ✅ | post | ➖ | html | [_posts/2011/2011-05-22-期待暑假爆发.html](_posts/2011/2011-05-22-期待暑假爆发.html) |  |
+| 2011-05-22 | [ACRush Topcoder问答语录](https://lmmsoft.github.io/acrush-topcoder-qa/) | ✅ | post | ➖ | html | [_posts/2011/2011-05-22-ACRush Topcoder问答语录.html](_posts/2011/2011-05-22-ACRush Topcoder问答语录.html) |  |
+| 2011-04-29 | [《程序员应该知道的97件事》读书笔记](https://lmmsoft.github.io/97-things-programmers-should-know-notes/) | ✅ | post | ➖ | html | [_posts/2011/2011-04-30-《程序员应该知道的97件事》读书笔记.html](_posts/2011/2011-04-30-《程序员应该知道的97件事》读书笔记.html) |  |
+| 2011-04-26 | [无意中发现的UVA 数据生成系统](https://lmmsoft.github.io/uva-data-generation-system/) | ✅ | post | ➖ | html | [_posts/2011/2011-04-27-无意中发现的UVA 数据生成系统.html](_posts/2011/2011-04-27-无意中发现的UVA 数据生成系统.html) |  |
+| 2011-04-26 | 2011年7月30日 | ❌ | post | ➖ | html | [_posts/2011/2011-04-27-2011年7月30日.html](_posts/2011/2011-04-27-2011年7月30日.html) |  |
+| 2011-04-26 | 【转】哪本书是对程序员最有影响 | ❌ | post | ➖ | html | [_posts/2011/2011-04-27-【转】哪本书是对程序员最有影响.html](_posts/2011/2011-04-27-【转】哪本书是对程序员最有影响.html) |  |
+| 2011-03-29 | [课程设计那点事](https://lmmsoft.github.io/course-design-notes/) | ✅ | post | ➖ | html | [_posts/2011/2011-03-29-课程设计那点事.html](_posts/2011/2011-03-29-课程设计那点事.html) |  |
+| 2011-02-28 | [记一次被java虐的经过](https://lmmsoft.github.io/java-bug-hunt-experience/) | ✅ | post | ➖ | html | [_posts/2011/2011-03-01-记一次被java虐的经过.html](_posts/2011/2011-03-01-记一次被java虐的经过.html) |  |
+| 2011-02-27 | [【转】ICPC大爆炸 —— 曾经POJ的那些牛贴](https://lmmsoft.github.io/icpc-classic-poj-posts/) | ✅ | post | ➖ | html | [_posts/2011/2011-02-27-【转】ICPC大爆炸 —— 曾经POJ的那些牛贴.html](_posts/2011/2011-02-27-【转】ICPC大爆炸 —— 曾经POJ的那些牛贴.html) |  |
+| 2011-02-18 | [【转】Topcoder之汇编入门——白衣少年原创](https://lmmsoft.github.io/topcoder-assembly-intro/) | ✅ | post | 🖼️ | html | [_posts/2011/2011-02-18-【转】Topcoder之汇编入门——白衣少年原创.html](_posts/2011/2011-02-18-【转】Topcoder之汇编入门——白衣少年原创.html) |  |
+| 2011-02-12 | [poj3543](https://lmmsoft.github.io/poj3543/) | ✅ | post | ➖ | html | [_posts/2011/2011-02-12-poj3543.html](_posts/2011/2011-02-12-poj3543.html) |  |
+| 2011-02-10 | [NetBeans添加中文javadoc](https://lmmsoft.github.io/netbeans-chinese-javadoc/) | ✅ | post | ➖ | html | [_posts/2011/2011-02-10-NetBeans添加中文javadoc.html](_posts/2011/2011-02-10-NetBeans添加中文javadoc.html) |  |
+| 2011-02-10 | [【java学习笔记02】特殊的“值的传递”](https://lmmsoft.github.io/java-notes-pass-by-value/) | ✅ | post | ➖ | html | [_posts/2011/2011-02-10-【java学习笔记02】特殊的“值的传递”.html](_posts/2011/2011-02-10-【java学习笔记02】特殊的“值的传递”.html) |  |
+| 2011-02-10 | [【java学习笔记01】swing入门](https://lmmsoft.github.io/java-notes-swing-intro/) | ✅ | post | ➖ | html | [_posts/2011/2011-02-10-【java学习笔记01】swing入门.html](_posts/2011/2011-02-10-【java学习笔记01】swing入门.html) |  |
+| 2011-02-06 | 【转】sql经典查询 | ❌ | post | ➖ | html | [_posts/2011/2011-02-06-【转】sql经典查询.html](_posts/2011/2011-02-06-【转】sql经典查询.html) |  |
+| 2011-02-06 | [【看视频笔记02】北京圣思园Java就业培训整体课程介绍](https://lmmsoft.github.io/java-training-video-notes-02/) | ✅ | post | ➖ | html | [_posts/2011/2011-02-06-【看视频笔记02】北京圣思园Java就业培训整体课程介绍.html](_posts/2011/2011-02-06-【看视频笔记02】北京圣思园Java就业培训整体课程介绍.html) |  |
+| 2011-02-05 | [【看视频笔记01】《编程方法》第一课 by YYeTs人人影视](https://lmmsoft.github.io/programming-methods-video-notes-01/) | ✅ | post | ➖ | html | [_posts/2011/2011-02-05-【看视频笔记01】《编程方法》第一课 by YYeTs人人影视.html](_posts/2011/2011-02-05-【看视频笔记01】《编程方法》第一课 by YYeTs人人影视.html) |  |
+| 2011-02-04 | [我到底喜欢什么？](https://lmmsoft.github.io/what-do-i-really-like/) | ✅ | post | ➖ | html | [_posts/2011/2011-02-04-我到底喜欢什么？.html](_posts/2011/2011-02-04-我到底喜欢什么？.html) |  |
+| 2011-02-03 | 【转】南京找实习攻略 | ❌ | post | ➖ | html | [_posts/2011/2011-02-03-【转】南京找实习攻略.html](_posts/2011/2011-02-03-【转】南京找实习攻略.html) |  |
+| 2011-01-31 | [盒子里的梦想](https://lmmsoft.github.io/dream-in-a-box/) | ✅ | post | ➖ | html | [_posts/2011/2011-01-31-盒子里的梦想.html](_posts/2011/2011-01-31-盒子里的梦想.html) |  |
+| 2011-01-31 | [除夕](https://lmmsoft.github.io/lunar-new-years-eve-2011/) | ✅ | post | ➖ | html | [_posts/2011/2011-01-31-除夕.html](_posts/2011/2011-01-31-除夕.html) |  |
+| 2011-01-31 | 【转】SQL 高性能查询优化语句 | ❌ | post | ➖ | html | [_posts/2011/2011-01-31-【转】SQL 高性能查询优化语句.html](_posts/2011/2011-01-31-【转】SQL 高性能查询优化语句.html) |  |
+| 2011-01-29 | [初次进行php开发感受](https://lmmsoft.github.io/first-php-dev-experience/) | ✅ | post | ➖ | html | [_posts/2011/2011-01-29-初次进行php开发感受.html](_posts/2011/2011-01-29-初次进行php开发感受.html) |  |
+| 2011-01-25 | [php学习笔记](https://lmmsoft.github.io/php-study-notes/) | ✅ | post | ➖ | html | [_posts/2011/2011-01-25-php学习笔记.html](_posts/2011/2011-01-25-php学习笔记.html) |  |
+| 2011-01-24 | [html学习](https://lmmsoft.github.io/html-study-notes/) | ✅ | post | ➖ | html | [_posts/2011/2011-01-24-html学习.html](_posts/2011/2011-01-24-html学习.html) |  |
+| 2011-01-24 | [training diary 2011-01-22](https://lmmsoft.github.io/training-diary-2011-01-22/) | ✅ | post | ➖ | html | [_posts/2011/2011-01-24-training diary 2011-01-22.html](_posts/2011/2011-01-24-training diary 2011-01-22.html) |  |
+| 2011-01-22 | [我来到博客园了！](https://lmmsoft.github.io/joined-cnblogs/) | ✅ | post | ➖ | html | [_posts/2011/2011-01-22-我来到博客园了！.html](_posts/2011/2011-01-22-我来到博客园了！.html) |  |
+| 2011-01-04 | 【转】SPOJ简介 | ❌ | post | ➖ | html | [_posts/2011/2011-01-04-【转】SPOJ简介.html](_posts/2011/2011-01-04-【转】SPOJ简介.html) |  |
+| 2011-01-04 | [一种ws的计算几何方法](https://lmmsoft.github.io/ws-computational-geometry-method/) | ✅ | post | ➖ | html | [_posts/2011/2011-01-04-一种ws的计算几何方法.html](_posts/2011/2011-01-04-一种ws的计算几何方法.html) |  |
+| 2011-01-01 | [努力决定下限，天赋成就上限](https://lmmsoft.github.io/effort-sets-floor-talent-sets-ceiling/) | ✅ | post | ➖ | html | [_posts/2011/2011-01-01-努力决定下限，天赋成就上限.html](_posts/2011/2011-01-01-努力决定下限，天赋成就上限.html) |  |
+| 2011-01-01 | [晚安，2010 - 橙衣少年的2010纪念册](https://lmmsoft.github.io/goodnight-2010/) | ✅ | post | ➖ | html | [_posts/2011/2011-01-01-晚安，2010 - 橙衣少年的2010纪念册.html](_posts/2011/2011-01-01-晚安，2010 - 橙衣少年的2010纪念册.html) |  |
+
+## 2010（发布: 33, 待发布: 5, 草稿: 0）
+| 日期 | 标题 | 是否发布 | 类型 | 有图片 | 格式 | 相对路径 | 备注 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2010-12-31 | [2011计划](https://lmmsoft.github.io/plan-2011/) | ✅ | post | ➖ | html | [_posts/2011/2011-01-01-2011计划.html](_posts/2011/2011-01-01-2011计划.html) |  |
+| 2010-12-28 | [速度水一下刚才的srm492](https://lmmsoft.github.io/srm492/) | ✅ | post | ➖ | html | [_posts/2010/2010-12-29-速度水一下刚才的srm492.html](_posts/2010/2010-12-29-速度水一下刚才的srm492.html) |  |
+| 2010-12-21 | [windows下配置netbeans   C++的几点细节](https://lmmsoft.github.io/netbeans-cpp-setup-notes-windows/) | ✅ | post | ➖ | html | [_posts/2010/2010-12-21-windows下配置netbeans   C++的几点细节.html](_posts/2010/2010-12-21-windows下配置netbeans   C++的几点细节.html) |  |
+| 2010-12-17 | [Self introduction and plan for winter holiday](https://lmmsoft.github.io/self-intro-winter-plan/) | ✅ | post | ➖ | html | [_posts/2010/2010-12-17-Self introduction and plan for winter holiday.html](_posts/2010/2010-12-17-Self introduction and plan for winter holiday.html) |  |
+| 2010-12-15 | [滚动数组](https://lmmsoft.github.io/rolling-array-notes/) | ✅ | post | ➖ | html | [_posts/2010/2010-12-16-滚动数组.html](_posts/2010/2010-12-16-滚动数组.html) |  |
+| 2010-12-15 | [poj2255给定二叉树的前序和中序，输出后序](https://lmmsoft.github.io/poj2255-preorder-inorder-to-postorder/) | ✅ | post | ➖ | html | [_posts/2010/2010-12-15-poj2255给定二叉树的前序和中序，输出后序.html](_posts/2010/2010-12-15-poj2255给定二叉树的前序和中序，输出后序.html) |  |
+| 2010-12-14 | [bnuoj4058 pell数 佩尔数](https://lmmsoft.github.io/bnuoj4058-pell-numbers/) | ✅ | post | ➖ | html | [_posts/2010/2010-12-14-bnuoj4058 pell数 佩尔数.html](_posts/2010/2010-12-14-bnuoj4058 pell数 佩尔数.html) |  |
+| 2010-12-13 | [练习计划](https://lmmsoft.github.io/practice-plan-2010/) | ✅ | post | ➖ | html | [_posts/2010/2010-12-14-练习计划.html](_posts/2010/2010-12-14-练习计划.html) |  |
+| 2010-12-11 | 【转】hdu题目分类（转） | ❌ | post | ➖ | html | [_posts/2010/2010-12-11-【转】hdu题目分类（转）.html](_posts/2010/2010-12-11-【转】hdu题目分类（转）.html) |  |
+| 2010-12-10 | [关于“跟着我勇敢地走下去”的一些思考](https://lmmsoft.github.io/thoughts-on-following-bravely/) | ✅ | post | ➖ | html | [_posts/2010/2010-12-10-关于“跟着我勇敢地走下去”的一些思考.html](_posts/2010/2010-12-10-关于“跟着我勇敢地走下去”的一些思考.html) |  |
+| 2010-12-09 | [跟着我勇敢地走下去 #1](https://lmmsoft.github.io/follow-me-bravely-1/) | ✅ | post | ➖ | html | [_posts/2010/2010-12-09-跟着我勇敢地走下去 #1.html](_posts/2010/2010-12-09-跟着我勇敢地走下去 #1.html) |  |
+| 2010-12-05 | [rejudge很有趣](https://lmmsoft.github.io/rejudge-is-fun/) | ✅ | post | ➖ | html | [_posts/2010/2010-12-05-rejudge很有趣.html](_posts/2010/2010-12-05-rejudge很有趣.html) |  |
+| 2010-12-04 | [题目：求1+2+…+n，要求不能使用乘除法、for、while、if、else、switch](https://lmmsoft.github.io/sum-1-to-n-without-loops/) | ✅ | post | ➖ | html | [_posts/2010/2010-12-04-题目：求1+2+…+n，要求不能使用乘除法、for、while、if、else、switch.html](_posts/2010/2010-12-04-题目：求1+2+…+n，要求不能使用乘除法、for、while、if、else、switch.html) |  |
+| 2010-12-04 | [顶嵌杯是世界上最假的比赛](https://lmmsoft.github.io/dingqian-cup-is-rigged/) | ✅ | post | 🖼️ | html | [_posts/2010/2010-12-04-顶嵌杯是世界上最假的比赛.html](_posts/2010/2010-12-04-顶嵌杯是世界上最假的比赛.html) |  |
+| 2010-12-03 | [poj3984](https://lmmsoft.github.io/poj3984/) | ✅ | post | ➖ | html | [_posts/2010/2010-12-04-poj3984.html](_posts/2010/2010-12-04-poj3984.html) |  |
+| 2010-11-28 | [CUGB第四届程序设计大赛解题报告](https://lmmsoft.github.io/cugb-contest4-solution/) | ✅ | post | 🖼️ | html | [_posts/2010/2010-11-28-CUGB第四届程序设计大赛解题报告.html](_posts/2010/2010-11-28-CUGB第四届程序设计大赛解题报告.html) |  |
+| 2010-11-26 | [【转】疯狂提交找错法](https://lmmsoft.github.io/crazy-submit-bug-finding/) | ✅ | post | 🖼️ | html | [_posts/2010/2010-11-26-【转】疯狂提交找错法.html](_posts/2010/2010-11-26-【转】疯狂提交找错法.html) |  |
+| 2010-11-19 | [Java开发工具大比拼](https://lmmsoft.github.io/java-ide-pk/) | ✅ | post | ➖ | html | [_posts/2010/2010-11-20-Java开发工具大比拼.html](_posts/2010/2010-11-20-Java开发工具大比拼.html) |  |
+| 2010-11-02 | [真的简洁吗？](https://lmmsoft.github.io/is-it-really-simple/) | ✅ | post | ➖ | html | [_posts/2010/2010-11-03-真的简洁吗？.html](_posts/2010/2010-11-03-真的简洁吗？.html) |  |
+| 2010-10-31 | [【转】怎样才算熟练掌握数据结构、常用算法](https://lmmsoft.github.io/how-to-master-date-structure/) | ✅ | post | ➖ | html | [_posts/2010/2010-10-31-【转】怎样才算熟练掌握数据结构、常用算法.html](_posts/2010/2010-10-31-【转】怎样才算熟练掌握数据结构、常用算法.html) |  |
+| 2010-10-31 | [poj2407 欧拉定理解题报告报告](https://lmmsoft.github.io/poj2407-euler-theorem/) | ✅ | post | ➖ | html | [_posts/2010/2010-10-31-poj2407 欧拉定理解题报告报告.html](_posts/2010/2010-10-31-poj2407 欧拉定理解题报告报告.html) |  |
+| 2010-10-28 | [该死的表达式求值](https://lmmsoft.github.io/damned-expression-eval/) | ✅ | post | ➖ | html | [_posts/2010/2010-10-28-该死的表达式求值.html](_posts/2010/2010-10-28-该死的表达式求值.html) |  |
+| 2010-10-23 | 【转】JOJ--ACM--1184  已知三个点的坐标，求过三个点的圆的周长 | ❌ | post | ➖ | html | [_posts/2010/2010-10-23-【转】JOJ--ACM--1184  已知三个点的坐标，求过三个点的圆的周长.html](_posts/2010/2010-10-23-【转】JOJ--ACM--1184  已知三个点的坐标，求过三个点的圆的周长.html) |  |
+| 2010-08-21 | [郁闷的ZOJ Monthly, August 2010](https://lmmsoft.github.io/zoj-monthly-2010-08-notes/) | ✅ | post | ➖ | html | [_posts/2010/2010-08-22-郁闷的ZOJ Monthly, August 2010.html](_posts/2010/2010-08-22-郁闷的ZOJ Monthly, August 2010.html) |  |
+| 2010-08-16 | [速度水一下第一次Codeforces经历](https://lmmsoft.github.io/first-codeforces-race/) | ✅ | post | ➖ | html | [_posts/2010/2010-08-16-速度水一下第一次Codeforces经历.html](_posts/2010/2010-08-16-速度水一下第一次Codeforces经历.html) |  |
+| 2010-08-14 | [【转】c/c++“Hello world!”的N种写法](https://lmmsoft.github.io/hello-world-in-many-ways/) | ✅ | post | ➖ | html | [_posts/2010/2010-08-14-【转】c_c++“Hello world!”的N种写法.html](_posts/2010/2010-08-14-【转】c_c++“Hello world!”的N种写法.html) |  |
+| 2010-08-12 | Scarky：发布你自己的OI/ACM题 | ❌ | post | ➖ | html | [_posts/2010/2010-08-12-Scarky：发布你自己的OI_ACM题.html](_posts/2010/2010-08-12-Scarky：发布你自己的OI_ACM题.html) |  |
+| 2010-08-04 | [第一次srm总结 (srm478)](https://lmmsoft.github.io/srm478-summary/) | ✅ | post | ➖ | html | [_posts/2010/2010-08-04-第一次srm总结 (srm478).html](_posts/2010/2010-08-04-第一次srm总结 (srm478).html) |  |
+| 2010-07-24 | [zoj月赛总结](https://lmmsoft.github.io/zoj-monthly-summary/) | ✅ | post | ➖ | html | [_posts/2010/2010-07-24-zoj月赛总结.html](_posts/2010/2010-07-24-zoj月赛总结.html) |  |
+| 2010-07-23 | [第一次组队赛总结](https://lmmsoft.github.io/first-team-contest-summary/) | ✅ | post | ➖ | html | [_posts/2010/2010-07-24-第一次组队赛总结.html](_posts/2010/2010-07-24-第一次组队赛总结.html) |  |
+| 2010-07-19 | [这两天状态不好](https://lmmsoft.github.io/bad-state-these-days/) | ✅ | post | ➖ | html | [_posts/2010/2010-07-20-这两天状态不好.html](_posts/2010/2010-07-20-这两天状态不好.html) |  |
+| 2010-07-14 | “招行助我走大运”关于参加2011年深圳世界大学生运动会记者的人选推荐苏欣 | ❌ | post | 🖼️ | html | [_posts/2010/2010-07-14-“招行助我走大运”关于参加2011年深圳世界大学生运动会记者的人选推荐苏欣.html](_posts/2010/2010-07-14-“招行助我走大运”关于参加2011年深圳世界大学生运动会记者的人选推荐苏欣.html) |  |
+| 2010-07-06 | [好久没有发日志啦](https://lmmsoft.github.io/long-time-no-blog/) | ✅ | post | ➖ | html | [_posts/2010/2010-07-06-好久没有发日志啦.html](_posts/2010/2010-07-06-好久没有发日志啦.html) |  |
+| 2010-02-13 | [南京雪下的很大，瑞雪兆丰年，期待收获！](https://lmmsoft.github.io/big-snow-in-nanjing/) | ✅ | post | ➖ | html | [_posts/2010/2010-02-13-南京雪下的很大，瑞雪兆丰年，期待收获！.html](_posts/2010/2010-02-13-南京雪下的很大，瑞雪兆丰年，期待收获！.html) |  |
+| 2010-01-31 | [下一阶段SNS使用计划](https://lmmsoft.github.io/sns-plan-next-stage/) | ✅ | post | ➖ | html | [_posts/2010/2010-01-31-下一阶段SNS使用计划.html](_posts/2010/2010-01-31-下一阶段SNS使用计划.html) |  |
+| 2010-01-13 | [刚才上百度知道，看到一个强大的问题！](https://lmmsoft.github.io/funny-baidu-zhidao-question/) | ✅ | post | ➖ | html | [_posts/2010/2010-01-13-刚才上百度知道，看到一个强大的问题！.html](_posts/2010/2010-01-13-刚才上百度知道，看到一个强大的问题！.html) |  |
+| 2010-01-02 | [09年趣味总结之【我在哪里烧过香】](https://lmmsoft.github.io/2009-fun-summary-incense/) | ✅ | post | 🌐 | html | [_posts/2010/2010-01-03-09年趣味总结之【我在哪里烧过香】.html](_posts/2010/2010-01-03-09年趣味总结之【我在哪里烧过香】.html) | 含外链图片 |
+| 2010-01-01 | 我喜欢的海滩 | ❌ | post | 🌐 | html | [_posts/2010/2010-01-01-我喜欢的海滩.html](_posts/2010/2010-01-01-我喜欢的海滩.html) | 含外链图片 |
+
+## 2009（发布: 30, 待发布: 7, 草稿: 0）
+| 日期 | 标题 | 是否发布 | 类型 | 有图片 | 格式 | 相对路径 | 备注 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2009-12-31 | [献给我未完成的旅行](https://lmmsoft.github.io/unfinished-journey/) | ✅ | post | 🖼️ | html | [_posts/2009/2009-12-31-献给我未完成的旅行.html](_posts/2009/2009-12-31-献给我未完成的旅行.html) |  |
+| 2009-10-30 | [09-10-21虽忙碌，但RP不错 v3.0](https://lmmsoft.github.io/busy-but-lucky-2009-10-21/) | ✅ | post | ➖ | html | [_posts/2009/2009-10-30-09-10-21虽忙碌，但RP不错 v3.0.html](_posts/2009/2009-10-30-09-10-21虽忙碌，但RP不错 v3.0.html) |  |
+| 2009-10-06 | [徽州游记之【南屏】](https://lmmsoft.github.io/huizhou-trip-nanping/) | ✅ | post | 🖼️ | html | [_posts/2009/2009-10-06-徽州游记之【南屏】.html](_posts/2009/2009-10-06-徽州游记之【南屏】.html) |  |
+| 2009-09-06 | [【草稿】最近军训](https://lmmsoft.github.io/military-training/) | ✅ | post | ➖ | html | [_posts/2009/2009-09-07-【草稿】最近军训.html](_posts/2009/2009-09-07-【草稿】最近军训.html) |  |
+| 2009-09-01 | [一个你不知道的朝鲜](https://lmmsoft.github.io/north-korea-you-didnt-know/) | ✅ | post | 🔀 | html | [_posts/2009/2009-09-01-一个你不知道的朝鲜.html](_posts/2009/2009-09-01-一个你不知道的朝鲜.html) | 含外链图片 |
+| 2009-08-30 | [大学生潮席卷珠江镇](https://lmmsoft.github.io/students-flood-zhujiang-town/) | ✅ | post | ➖ | html | [_posts/2009/2009-08-31-大学生潮席卷珠江镇.html](_posts/2009/2009-08-31-大学生潮席卷珠江镇.html) |  |
+| 2009-08-24 | [我在西安的流程](https://lmmsoft.github.io/my-xian-trip/) | ✅ | post | ➖ | html | [_posts/2009/2009-08-24-我在西安的流程.html](_posts/2009/2009-08-24-我在西安的流程.html) |  |
+| 2009-08-19 | [旅行终于结束了](https://lmmsoft.github.io/trip-finished/) | ✅ | post | ➖ | html | [_posts/2009/2009-08-20-旅行终于结束了.html](_posts/2009/2009-08-20-旅行终于结束了.html) |  |
+| 2009-08-15 | [不好意思，好久没有更新了！](https://lmmsoft.github.io/sorry-long-time-no-update/) | ✅ | post | ➖ | html | [_posts/2009/2009-08-15-不好意思，好久没有更新了！.html](_posts/2009/2009-08-15-不好意思，好久没有更新了！.html) |  |
+| 2009-08-09 | [镇江之行与钱有关的几个数字（图+文）](https://lmmsoft.github.io/zhenjiang-trip-numbers/) | ✅ | post | 🖼️ | html | [_posts/2009/2009-08-09-镇江之行与钱有关的几个数字（图+文）.html](_posts/2009/2009-08-09-镇江之行与钱有关的几个数字（图+文）.html) |  |
+| 2009-07-31 | [八月份来了，我之前在干嘛？？？](https://lmmsoft.github.io/what-was-i-doing-before-august/) | ✅ | post | ➖ | html | [_posts/2009/2009-07-31-八月份来了，我之前在干嘛？？？.html](_posts/2009/2009-07-31-八月份来了，我之前在干嘛？？？.html) |  |
+| 2009-07-26 | 看了韩国电影《红字》 | ❌ | post | ➖ | html | [_posts/2009/2009-07-27-看了韩国电影《红字》.html](_posts/2009/2009-07-27-看了韩国电影《红字》.html) |  |
+| 2009-07-26 | [关于看电影的一点建议（基于昨天失败地看了《冰河世纪3》）](https://lmmsoft.github.io/movie-tips-ice-age3/) | ✅ | post | ➖ | html | [_posts/2009/2009-07-27-关于看电影的一点建议（基于昨天失败地看了《冰河世纪3》）.html](_posts/2009/2009-07-27-关于看电影的一点建议（基于昨天失败地看了《冰河世纪3》）.html) |  |
+| 2009-07-16 | [09江苏高考一本线分析](https://lmmsoft.github.io/jiangsu-gaokao-2009-analysis/) | ✅ | post | 🖼️ | html | [_posts/2009/2009-07-16-09江苏高考一本线分析.html](_posts/2009/2009-07-16-09江苏高考一本线分析.html) |  |
+| 2009-07-14 | [看看你的名字古代字体怎么写！](https://lmmsoft.github.io/ancient-style-your-name/) | ✅ | post | ➖ | html | [_posts/2009/2009-07-15-看看你的名字古代字体怎么写！.html](_posts/2009/2009-07-15-看看你的名字古代字体怎么写！.html) |  |
+| 2009-07-14 | 北宋大相国寺 的＂酒色财气诗＂（东坡、佛印、王安石、神宗各做一首） | ❌ | post | ➖ | html | [_posts/2009/2009-07-15-北宋大相国寺 的＂酒色财气诗＂（东坡、佛印、王安石、神宗各做一首）.html](_posts/2009/2009-07-15-北宋大相国寺 的＂酒色财气诗＂（东坡、佛印、王安石、神宗各做一首）.html) |  |
+| 2009-07-13 | [换了房间，换了学习心情](https://lmmsoft.github.io/new-room-new-mood/) | ✅ | post | ➖ | html | [_posts/2009/2009-07-13-换了房间，换了学习心情.html](_posts/2009/2009-07-13-换了房间，换了学习心情.html) |  |
+| 2009-07-11 | [给小偷一个不偷你的理由（精华版）](https://lmmsoft.github.io/reason-for-thieves-not-to-steal/) | ✅ | post | ➖ | html | [_posts/2009/2009-07-12-给小偷一个不偷你的理由（精华版）.html](_posts/2009/2009-07-12-给小偷一个不偷你的理由（精华版）.html) |  |
+| 2009-07-11 | [今天学到一个新词：“山头主义”](https://lmmsoft.github.io/learned-new-term-mountainism/) | ✅ | post | ➖ | html | [_posts/2009/2009-07-12-今天学到一个新词：“山头主义”.html](_posts/2009/2009-07-12-今天学到一个新词：“山头主义”.html) |  |
+| 2009-07-11 | [我校内一好友在新街口的趣事](https://lmmsoft.github.io/xinjeikou-friend-story/) | ✅ | post | ➖ | html | [_posts/2009/2009-07-12-我校内一好友在新街口的趣事.html](_posts/2009/2009-07-12-我校内一好友在新街口的趣事.html) |  |
+| 2009-07-11 | [热烈庆祝空间点击达到10000次！](https://lmmsoft.github.io/celebrate-10000-hits/) | ✅ | post | ➖ | html | [_posts/2009/2009-07-12-热烈庆祝空间点击达到10000次！.html](_posts/2009/2009-07-12-热烈庆祝空间点击达到10000次！.html) |  |
+| 2009-07-03 | [《双瞳》观后感](https://lmmsoft.github.io/double-vision-review/) | ✅ | post | ➖ | html | [_posts/2009/2009-07-03-《双瞳》观后感.html](_posts/2009/2009-07-03-《双瞳》观后感.html) |  |
+| 2009-07-01 | [70后最难忘100首经典影视金曲](https://lmmsoft.github.io/top100-tv-songs-70s/) | ✅ | post | ➖ | html | [_posts/2009/2009-07-01-70后最难忘100首经典影视金曲.html](_posts/2009/2009-07-01-70后最难忘100首经典影视金曲.html) |  |
+| 2009-06-28 | 分享《爱情呼叫转移2》 里的经典台词 | ❌ | post | ➖ | html | [_posts/2009/2009-06-28-分享《爱情呼叫转移2》 里的经典台词.html](_posts/2009/2009-06-28-分享《爱情呼叫转移2》 里的经典台词.html) |  |
+| 2009-06-23 | [生活新观念：半糖主义](https://lmmsoft.github.io/half-sugar-lifestyle/) | ✅ | post | 🖼️ | html | [_posts/2009/2009-06-23-生活新观念：半糖主义.html](_posts/2009/2009-06-23-生活新观念：半糖主义.html) |  |
+| 2009-06-21 | 有趣 放大了10000000000000000倍的照片 | ❌ | post | 🖼️ | html | [_posts/2009/2009-06-21-有趣 放大了10000000000000000倍的照片.html](_posts/2009/2009-06-21-有趣 放大了10000000000000000倍的照片.html) |  |
+| 2009-06-16 | [我对南理工校园的失望之情](https://lmmsoft.github.io/disappointed-in-njust-campus/) | ✅ | post | ➖ | html | [_posts/2009/2009-06-16-我对南理工校园的失望之情.html](_posts/2009/2009-06-16-我对南理工校园的失望之情.html) |  |
+| 2009-06-14 | [李开复给女生的建议](https://lmmsoft.github.io/kai-fu-lee-advice-for-girls/) | ✅ | post | ➖ | html | [_posts/2009/2009-06-14-李开复给女生的建议.html](_posts/2009/2009-06-14-李开复给女生的建议.html) |  |
+| 2009-06-13 | 【转载】80后看了会哭的组图齐(80-89).... | ❌ | post | 🖼️ | html | [_posts/2009/2009-06-13-【转载】80后看了会哭的组图齐(80-89).....html](_posts/2009/2009-06-13-【转载】80后看了会哭的组图齐(80-89).....html) |  |
+| 2009-06-12 | [我的研究性学习：自选沙拉堆砌技巧的研究(二)](https://lmmsoft.github.io/salad-stacking-research-2/) | ✅ | post | 🖼️ | html | [_posts/2009/2009-06-12-我的研究性学习：自选沙拉堆砌技巧的研究(二).html](_posts/2009/2009-06-12-我的研究性学习：自选沙拉堆砌技巧的研究(二).html) |  |
+| 2009-06-12 | [我的研究性学习：自选沙拉堆砌技巧的研究](https://lmmsoft.github.io/salad-stacking-research/) | ✅ | post | 🖼️ | html | [_posts/2009/2009-06-12-我的研究性学习：自选沙拉堆砌技巧的研究.html](_posts/2009/2009-06-12-我的研究性学习：自选沙拉堆砌技巧的研究.html) |  |
+| 2009-06-11 | [预告](https://lmmsoft.github.io/comming-post/) | ✅ | post | ➖ | html | [_posts/2009/2009-06-12-预告.html](_posts/2009/2009-06-12-预告.html) |  |
+| 2009-06-11 | 七月天汉清如练，兰夜私语祭婵娟——汉民族传统七夕节复兴方 | ❌ | post | 🖼️ | html | [_posts/2009/2009-06-12-七月天汉清如练，兰夜私语祭婵娟——汉民族传统七夕节复兴方.html](_posts/2009/2009-06-12-七月天汉清如练，兰夜私语祭婵娟——汉民族传统七夕节复兴方.html) |  |
+| 2009-06-11 | 【转载】金庸小说的N大排名 | ❌ | post | ➖ | html | [_posts/2009/2009-06-12-【转载】金庸小说的N大排名.html](_posts/2009/2009-06-12-【转载】金庸小说的N大排名.html) |  |
+| 2009-01-25 | [新年致辞](https://lmmsoft.github.io/new-year-speech-2009/) | ✅ | post | ➖ | html | [_posts/2009/2009-01-25-新年致辞.html](_posts/2009/2009-01-25-新年致辞.html) |  |
+| 2009-01-23 | [我的myheritage人脸配对结果](https://lmmsoft.github.io/myheritage-face-match/) | ✅ | post | 🖼️ | html | [_posts/2009/2009-01-23-我的myheritage人脸配对结果.html](_posts/2009/2009-01-23-我的myheritage人脸配对结果.html) |  |
+| 2009-01-01 | [告别08 展望中](https://lmmsoft.github.io/farewell-2008/) | ✅ | post | 🖼️ | html | [_posts/2009/2009-01-01-告别08 展望中.html](_posts/2009/2009-01-01-告别08 展望中.html) |  |
+
+## 2008（发布: 43, 待发布: 8, 草稿: 0）
+| 日期 | 标题 | 是否发布 | 类型 | 有图片 | 格式 | 相对路径 | 备注 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2008-12-13 | [我回答普鲁斯特问卷 最新更新（不完整，以后想好再补充）](https://lmmsoft.github.io/proust-questionnaire-answers/) | ✅ | post | ➖ | html | [_posts/2008/2008-12-13-我回答普鲁斯特问卷 最新更新（不完整，以后想好再补充）.html](_posts/2008/2008-12-13-我回答普鲁斯特问卷 最新更新（不完整，以后想好再补充）.html) |  |
+| 2008-11-08 | [沿沿山大道去南大。。。（未完成，时间太久远，所以也不想完成了）](https://lmmsoft.github.io/yangshan-avenue-to-nju/) | ✅ | post | ➖ | html | [_posts/2008/2008-11-09-沿沿山大道去南大。。。（未完成，时间太久远，所以也不想完成了）.html](_posts/2008/2008-11-09-沿沿山大道去南大。。。（未完成，时间太久远，所以也不想完成了）.html) |  |
+| 2008-10-13 | 【草稿】诈鸡 | ❌ | post | ➖ | html | [_posts/2008/2008-10-13-【草稿】诈鸡.html](_posts/2008/2008-10-13-【草稿】诈鸡.html) |  |
+| 2008-09-02 | [今天有空，发一首诗，是我今年春天“造”出来的](https://lmmsoft.github.io/spring-poem/) | ✅ | post | ➖ | html | [_posts/2008/2008-09-02-今天有空，发一首诗，是我今年春天“造”出来的.html](_posts/2008/2008-09-02-今天有空，发一首诗，是我今年春天“造”出来的.html) |  |
+| 2008-08-30 | [【草稿】我在北京的“流程攻略”](https://lmmsoft.github.io/draft-beijing-itinerary/) | ✅ | post | ➖ | html | [_posts/2008/2008-08-30-【草稿】我在北京的“流程攻略”.html](_posts/2008/2008-08-30-【草稿】我在北京的“流程攻略”.html) |  |
+| 2008-08-30 | [一阵暴雨](https://lmmsoft.github.io/sudden-rainstorm/) | ✅ | post | ➖ | html | [_posts/2008/2008-08-30-一阵暴雨.html](_posts/2008/2008-08-30-一阵暴雨.html) |  |
+| 2008-08-28 | [【草稿】怀想天空 之 北京的蓝天白云](https://lmmsoft.github.io/missing-blue-skies-of-beijing/) | ✅ | post | ➖ | html | [_posts/2008/2008-08-29-【草稿】怀想天空 之 北京的蓝天白云.html](_posts/2008/2008-08-29-【草稿】怀想天空 之 北京的蓝天白云.html) |  |
+| 2008-08-27 | [新时代，新思维](https://lmmsoft.github.io/new-era-new-thinking/) | ✅ | post | ➖ | html | [_posts/2008/2008-08-28-新时代，新思维.html](_posts/2008/2008-08-28-新时代，新思维.html) |  |
+| 2008-08-25 | [昨天看了电影《莫斯科不相信眼泪》](https://lmmsoft.github.io/watched-moscow-does-not-believe-tears/) | ✅ | post | ➖ | html | [_posts/2008/2008-08-26-昨天看了电影《莫斯科不相信眼泪》.html](_posts/2008/2008-08-26-昨天看了电影《莫斯科不相信眼泪》.html) |  |
+| 2008-08-22 | [照片已发至相册](https://lmmsoft.github.io/photos-posted-to-album/) | ✅ | post | ➖ | html | [_posts/2008/2008-08-22-照片已发至相册.html](_posts/2008/2008-08-22-照片已发至相册.html) |  |
+| 2008-08-22 | [【推荐】我在北京的第四天“文化之旅”的游记](https://lmmsoft.github.io/beijing-day4-cultural-trip/) | ✅ | post | ➖ | html | [_posts/2008/2008-08-22-【推荐】我在北京的第四天“文化之旅”的游记.html](_posts/2008/2008-08-22-【推荐】我在北京的第四天“文化之旅”的游记.html) |  |
+| 2008-08-21 | [现在在友谊饭店里](https://lmmsoft.github.io/at-friendship-hotel/) | ✅ | post | 🖼️ | html | [_posts/2008/2008-08-21-现在在友谊饭店里.html](_posts/2008/2008-08-21-现在在友谊饭店里.html) |  |
+| 2008-08-21 | [我看电影Castle In The Sky（天空之城）后的感想](https://lmmsoft.github.io/thoughts-after-castle-in-the-sky/) | ✅ | post | 🖼️ | html | [_posts/2008/2008-08-21-我看电影Castle In The Sky（天空之城）后的感想.html](_posts/2008/2008-08-21-我看电影Castle In The Sky（天空之城）后的感想.html) |  |
+| 2008-08-21 | 五万人齐喊“谢亚龙下课”的壮观场面 | ❌ | post | ➖ | html | [_posts/2008/2008-08-21-五万人齐喊“谢亚龙下课”的壮观场面.html](_posts/2008/2008-08-21-五万人齐喊“谢亚龙下课”的壮观场面.html) |  |
+| 2008-08-19 | [【修订版】给尹欣杰的一封信（同时献给所有要去黄山旅游的人）](https://lmmsoft.github.io/letter-to-yxj-huangshan-tips/) | ✅ | post | ➖ | html | [_posts/2008/2008-08-19-【修订版】给尹欣杰的一封信（同时献给所有要去黄山旅游的人）.html](_posts/2008/2008-08-19-【修订版】给尹欣杰的一封信（同时献给所有要去黄山旅游的人）.html) |  |
+| 2008-08-19 | [现在在KTV里](https://lmmsoft.github.io/at-ktv-now/) | ✅ | post | ➖ | html | [_posts/2008/2008-08-19-现在在KTV里.html](_posts/2008/2008-08-19-现在在KTV里.html) |  |
+| 2008-08-19 | [告诉大家一件令人高兴的事：我今天通过了实际路考试！](https://lmmsoft.github.io/passed-driving-road-test/) | ✅ | post | ➖ | html | [_posts/2008/2008-08-19-告诉大家一件令人高兴的事：我今天通过了实际路考试！.html](_posts/2008/2008-08-19-告诉大家一件令人高兴的事：我今天通过了实际路考试！.html) |  |
+| 2008-08-17 | [北京归来后第一天发生的事](https://lmmsoft.github.io/first-day-back-from-beijing/) | ✅ | post | ➖ | html | [_posts/2008/2008-08-17-北京归来后第一天发生的事.html](_posts/2008/2008-08-17-北京归来后第一天发生的事.html) |  |
+| 2008-08-16 | [返回](https://lmmsoft.github.io/return-trip-2008/) | ✅ | post | ➖ | html | [_posts/2008/2008-08-16-返回.html](_posts/2008/2008-08-16-返回.html) |  |
+| 2008-08-16 | [到第六天凌晨了](https://lmmsoft.github.io/day6-early-morning/) | ✅ | post | ➖ | html | [_posts/2008/2008-08-16-到第六天凌晨了.html](_posts/2008/2008-08-16-到第六天凌晨了.html) |  |
+| 2008-08-15 | [已是第五天凌晨](https://lmmsoft.github.io/day5-early-morning/) | ✅ | post | ➖ | html | [_posts/2008/2008-08-15-已是第五天凌晨.html](_posts/2008/2008-08-15-已是第五天凌晨.html) |  |
+| 2008-08-15 | [【草稿】第四天](https://lmmsoft.github.io/trip-day4-draft/) | ✅ | post | ➖ | html | [_posts/2008/2008-08-15-【草稿】第四天.html](_posts/2008/2008-08-15-【草稿】第四天.html) |  |
+| 2008-08-14 | [【草稿】第三天晚](https://lmmsoft.github.io/trip-day3-night-draft/) | ✅ | post | ➖ | html | [_posts/2008/2008-08-14-【草稿】第三天晚.html](_posts/2008/2008-08-14-【草稿】第三天晚.html) |  |
+| 2008-08-13 | [第三天](https://lmmsoft.github.io/trip-day3-notes/) | ✅ | post | ➖ | html | [_posts/2008/2008-08-14-第三天.html](_posts/2008/2008-08-14-第三天.html) |  |
+| 2008-08-13 | 【草稿】第二天 | ❌ | post | ➖ | html | [_posts/2008/2008-08-13-【草稿】第二天.html](_posts/2008/2008-08-13-【草稿】第二天.html) |  |
+| 2008-08-12 | [【草稿】时间不早了，今晚早点睡，明天还要一大早去故宫呢！](https://lmmsoft.github.io/early-morning-forbidden-city/) | ✅ | post | ➖ | html | [_posts/2008/2008-08-12-【草稿】时间不早了，今晚早点睡，明天还要一大早去故宫呢！.html](_posts/2008/2008-08-12-【草稿】时间不早了，今晚早点睡，明天还要一大早去故宫呢！.html) |  |
+| 2008-08-12 | [【草稿】观看女足比赛见闻（第一天）](https://lmmsoft.github.io/womens-football-day1-draft/) | ✅ | post | ➖ | html | [_posts/2008/2008-08-12-【草稿】观看女足比赛见闻（第一天）.html](_posts/2008/2008-08-12-【草稿】观看女足比赛见闻（第一天）.html) |  |
+| 2008-08-12 | [【草稿】我在北京的第一天见闻](https://lmmsoft.github.io/beijing-day1-notes-draft/) | ✅ | post | ➖ | html | [_posts/2008/2008-08-12-【草稿】我在北京的第一天见闻.html](_posts/2008/2008-08-12-【草稿】我在北京的第一天见闻.html) |  |
+| 2008-08-11 | [明天就要去北京了](https://lmmsoft.github.io/heading-to-beijing-tomorrow/) | ✅ | post | 🖼️ | html | [_posts/2008/2008-08-11-明天就要去北京了.html](_posts/2008/2008-08-11-明天就要去北京了.html) |  |
+| 2008-08-11 | 《转》南京旅游：景点逃票全攻略 | ❌ | post | ➖ | html | [_posts/2008/2008-08-11-《转》南京旅游：景点逃票全攻略.html](_posts/2008/2008-08-11-《转》南京旅游：景点逃票全攻略.html) |  |
+| 2008-08-10 | [9th Aug.和yxj去林散之纪念馆](https://lmmsoft.github.io/visit-linsanzhi-museum/) | ✅ | post | 🖼️ | html | [_posts/2008/2008-08-11-9th Aug.和yxj去林散之纪念馆.html](_posts/2008/2008-08-11-9th Aug.和yxj去林散之纪念馆.html) |  |
+| 2008-08-10 | [我在环亚西文现代英语试听的感受](https://lmmsoft.github.io/huanya-english-trial-notes/) | ✅ | post | 🖼️ | html | [_posts/2008/2008-08-11-我在环亚西文现代英语试听的感受.html](_posts/2008/2008-08-11-我在环亚西文现代英语试听的感受.html) |  |
+| 2008-08-10 | [我的奥运观赛计划](https://lmmsoft.github.io/my-olympic-watching-plan/) | ✅ | post | ➖ | html | [_posts/2008/2008-08-11-我的奥运观赛计划.html](_posts/2008/2008-08-11-我的奥运观赛计划.html) |  |
+| 2008-08-07 | [我翻唱的《北京欢迎你》](https://lmmsoft.github.io/cover-beijing-welcomes-you/) | ✅ | post | 🖼️ | html | [_posts/2008/2008-08-08-我翻唱的《北京欢迎你》.html](_posts/2008/2008-08-08-我翻唱的《北京欢迎你》.html) |  |
+| 2008-08-06 | [皮肤上起了不少“包”，上午去看了中医](https://lmmsoft.github.io/skin-bumps/) | ✅ | post | 🖼️ | html | [_posts/2008/2008-08-07-皮肤上起了不少“包”，上午去看了中医.html](_posts/2008/2008-08-07-皮肤上起了不少“包”，上午去看了中医.html) |  |
+| 2008-08-05 | [江浦凤凰台](https://lmmsoft.github.io/jiangpu-phoenix-terrace/) | ✅ | post | 🖼️ | html | [_posts/2008/2008-08-05-江浦凤凰台.html](_posts/2008/2008-08-05-江浦凤凰台.html) |  |
+| 2008-07-20 | [最近在学驾驶，过两天发照片](https://lmmsoft.github.io/learning-driving/) | ✅ | post | 🖼️ | html | [_posts/2008/2008-07-20-最近在学驾驶，过两天发照片.html](_posts/2008/2008-07-20-最近在学驾驶，过两天发照片.html) |  |
+| 2008-07-08 | 【转载】《靠不住....终结版!!! 》 | ❌ | post | ➖ | html | [_posts/2008/2008-07-09-【转载】《靠不住....终结版!!! 》.html](_posts/2008/2008-07-09-【转载】《靠不住....终结版!!! 》.html) |  |
+| 2008-06-29 | 【转载】中国105个城市的必吃菜！ | ❌ | post | ➖ | html | [_posts/2008/2008-06-29-【转载】中国105个城市的必吃菜！.html](_posts/2008/2008-06-29-【转载】中国105个城市的必吃菜！.html) |  |
+| 2008-06-23 | [换了新发型](https://lmmsoft.github.io/new-haircut/) | ✅ | post | ➖ | html | [_posts/2008/2008-06-23-换了新发型.html](_posts/2008/2008-06-23-换了新发型.html) |  |
+| 2008-06-21 | 推荐一个网址，真的很有趣，强烈推荐！ | ❌ | post | ➖ | html | [_posts/2008/2008-06-21-推荐一个网址，真的很有趣，强烈推荐！.html](_posts/2008/2008-06-21-推荐一个网址，真的很有趣，强烈推荐！.html) |  |
+| 2008-06-21 | 最经典的十首毕业歌曲 | ❌ | post | ➖ | html | [_posts/2008/2008-06-21-最经典的十首毕业歌曲.html](_posts/2008/2008-06-21-最经典的十首毕业歌曲.html) |  |
+| 2008-06-19 | [大一那年，大四那年，我们变了多少（转+感想）](https://lmmsoft.github.io/from-freshman-to-senior-changes/) | ✅ | post | ➖ | html | [_posts/2008/2008-06-19-大一那年，大四那年，我们变了多少（转+感想）.html](_posts/2008/2008-06-19-大一那年，大四那年，我们变了多少（转+感想）.html) |  |
+| 2008-06-05 | [明天高考，给自己加油！](https://lmmsoft.github.io/gaokao-tomorrow/) | ✅ | post | ➖ | html | [_posts/2008/2008-06-06-明天高考，给自己加油！.html](_posts/2008/2008-06-06-明天高考，给自己加油！.html) |  |
+| 2008-05-27 | [铭记与前行](https://lmmsoft.github.io/remember-and-move-forward/) | ✅ | post | ➖ | html | [_posts/2008/2008-05-27-铭记与前行.html](_posts/2008/2008-05-27-铭记与前行.html) |  |
+| 2008-05-16 | [“适可而止”之我见](https://lmmsoft.github.io/stop-when-appropriate-notes/) | ✅ | post | ➖ | html | [_posts/2008/2008-05-16-“适可而止”之我见.html](_posts/2008/2008-05-16-“适可而止”之我见.html) |  |
+| 2008-03-23 | [很高兴我空间的点击率达到2000！](https://lmmsoft.github.io/space-hits-2000/) | ✅ | post | ➖ | html | [_posts/2008/2008-03-24-很高兴我空间的点击率达到2000！.html](_posts/2008/2008-03-24-很高兴我空间的点击率达到2000！.html) |  |
+| 2008-03-19 | [只是当时已惘然](https://lmmsoft.github.io/lost-in-that-moment/) | ✅ | post | ➖ | html | [_posts/2008/2008-03-19-只是当时已惘然.html](_posts/2008/2008-03-19-只是当时已惘然.html) |  |
+| 2008-03-16 | [今天是我十九周岁的生日，我虚岁都二十了！](https://lmmsoft.github.io/nineteenth-birthday/) | ✅ | post | ➖ | html | [_posts/2008/2008-03-16-今天是我十九周岁的生日，我虚岁都二十了！.html](_posts/2008/2008-03-16-今天是我十九周岁的生日，我虚岁都二十了！.html) |  |
+| 2008-03-16 | [倾听潮声(我写的盐城模拟卷作文)](https://lmmsoft.github.io/listen-to-tide-essay/) | ✅ | post | ➖ | html | [_posts/2008/2008-03-16-倾听潮声(我写的盐城模拟卷作文).html](_posts/2008/2008-03-16-倾听潮声(我写的盐城模拟卷作文).html) |  |
+| 2008-02-10 | [我的“冬歇期”](https://lmmsoft.github.io/my-winter-break/) | ✅ | post | ➖ | html | [_posts/2008/2008-02-10-我的“冬歇期”.html](_posts/2008/2008-02-10-我的“冬歇期”.html) |  |
+
+## 2007（发布: 8, 待发布: 1, 草稿: 0）
+| 日期 | 标题 | 是否发布 | 类型 | 有图片 | 格式 | 相对路径 | 备注 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2007-12-28 | [我对《记忆之城》的一张剧照的看法](https://lmmsoft.github.io/thoughts-on-city-of-memories/) | ✅ | post | 🖼️ | html | [_posts/2007/2007-12-28-我对《记忆之城》的一张剧照的看法.html](_posts/2007/2007-12-28-我对《记忆之城》的一张剧照的看法.html) |  |
+| 2007-12-22 | [嗨，大家好，今天竟然发现手机也可以上空间写博客，真是很惊奇！](https://lmmsoft.github.io/blogging-by-phone-surprise/) | ✅ | post | ➖ | html | [_posts/2007/2007-12-22-嗨，大家好，今天竟然发现手机也可以上空间写博客，真是很惊奇！.html](_posts/2007/2007-12-22-嗨，大家好，今天竟然发现手机也可以上空间写博客，真是很惊奇！.html) |  |
+| 2007-11-21 | [08届南京摸底作文题](https://lmmsoft.github.io/2008-nanjing-mock-essay-topic/) | ✅ | post | ➖ | html | [_posts/2007/2007-11-21-08届南京摸底作文题.html](_posts/2007/2007-11-21-08届南京摸底作文题.html) |  |
+| 2007-11-09 | [一只“乌鸦”(高考作文模拟)](https://lmmsoft.github.io/a-crow-gaokao-essay/) | ✅ | post | ➖ | html | [_posts/2007/2007-11-09-一只“乌鸦”(高考作文模拟).html](_posts/2007/2007-11-09-一只“乌鸦”(高考作文模拟).html) |  |
+| 2007-10-13 | [怀想天空（我写08江苏高考作文）](https://lmmsoft.github.io/missing-sky-essay-jiangsu-2008/) | ✅ | post | ➖ | html | [_posts/2007/2007-10-13-怀想天空（我写08江苏高考作文）.html](_posts/2007/2007-10-13-怀想天空（我写08江苏高考作文）.html) |  |
+| 2007-10-13 | [离高考还有整整八个月了](https://lmmsoft.github.io/eight-month-before-gaokao/) | ✅ | post | ➖ | html | [_posts/2007/2007-10-13-07.10.html](_posts/2007/2007-10-13-07.10.html) |  |
+| 2007-08-15 | 【转载】大学生喜欢的电影经典台词 | ❌ | post | ➖ | html | [_posts/2007/2007-08-16-【转载】大学生喜欢的电影经典台词.html](_posts/2007/2007-08-16-【转载】大学生喜欢的电影经典台词.html) |  |
+| 2007-03-16 | [我成年喽！](https://lmmsoft.github.io/i-turned-adult/) | ✅ | post | ➖ | html | [_posts/2007/2007-03-16-我成年喽.html](_posts/2007/2007-03-16-我成年喽.html) |  |
+| 2007-03-16 | [我成年咯(来自朋友们的祝福)](https://lmmsoft.github.io/i-turned-adult-greetings-from-friends/) | ✅ | post | ➖ | html | [_posts/2007/2007-03-16-我成年咯-祝福.html](_posts/2007/2007-03-16-我成年咯-祝福.html) |  |
+
+## 2006（发布: 7, 待发布: 1, 草稿: 0）
+| 日期 | 标题 | 是否发布 | 类型 | 有图片 | 格式 | 相对路径 | 备注 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2006-12-29 | [一道台湾的语文中考题](https://lmmsoft.github.io/taiwan-chinese-exam-question/) | ✅ | post | ➖ | html | [_posts/2006/2006-12-30-一道台湾的语文中考题.html](_posts/2006/2006-12-30-一道台湾的语文中考题.html) |  |
+| 2006-12-26 | [【转载】曾经的你与完美的1天 多少2世被叫做贝利马拉多纳](https://lmmsoft.github.io/perfect-day-and-football-legends/) | ✅ | post | ➖ | html | [_posts/2006/2006-12-26-【转载】曾经的你与完美的1天 多少2世被叫做贝利马拉多纳.html](_posts/2006/2006-12-26-【转载】曾经的你与完美的1天 多少2世被叫做贝利马拉多纳.html) |  |
+| 2006-11-26 | [2005-11-25放学后的所见所感](https://lmmsoft.github.io/after-school-notes-2005-11-25/) | ✅ | post | ➖ | html | [_posts/2006/2006-11-27-2005-11-25放学后的所见所感.html](_posts/2006/2006-11-27-2005-11-25放学后的所见所感.html) |  |
+| 2006-11-17 | [读书的感受](https://lmmsoft.github.io/reading-feelings/) | ✅ | post | ➖ | html | [_posts/2006/2006-11-18-读书的感受.html](_posts/2006/2006-11-18-读书的感受.html) |  |
+| 2006-11-17 | [“九寨归来不看水”————九寨沟和喀纳斯湖风景比较](https://lmmsoft.github.io/jiuzhaigou-vs-kanas-scenery/) | ✅ | post | ➖ | html | [_posts/2006/2006-11-18-“九寨归来不看水”————九寨沟和喀纳斯湖风景比较.html](_posts/2006/2006-11-18-“九寨归来不看水”————九寨沟和喀纳斯湖风景比较.html) |  |
+| 2006-11-07 | 【转载】国内赏红叶的9个好地方 | ❌ | post | ➖ | html | [_posts/2006/2006-11-07-【转载】国内赏红叶的9个好地方.html](_posts/2006/2006-11-07-【转载】国内赏红叶的9个好地方.html) |  |
+| 2006-10-30 | [冷笑话](https://lmmsoft.github.io/cold-jokes/) | ✅ | post | ➖ | html | [_posts/2006/2006-10-31-冷笑话.html](_posts/2006/2006-10-31-冷笑话.html) |  |
+| 2006-10-30 | [百度空间与新浪博客的区别](https://lmmsoft.github.io/baidu-space-vs-sina-blog/) | ✅ | post | ➖ | html | [_posts/2006/2006-10-31-百度空间与新浪博客的区别.html](_posts/2006/2006-10-31-百度空间与新浪博客的区别.html) |  |
+
+## 1970（发布: 0, 待发布: 0, 草稿: 2）
+| 日期 | 标题 | 是否发布 | 类型 | 有图片 | 格式 | 相对路径 | 备注 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1970-01-01 | template | ❌ | draft | ➖ | md | [_drafts/template.md](_drafts/template.md) | 日期需补充 |
+| 1970-01-01 | Welcome to Jekyll! | ❌ | draft | ➖ | md | [_drafts/2022-x-x-公众号第一篇.md](_drafts/2022-x-x-公众号第一篇.md) | 日期需补充 |

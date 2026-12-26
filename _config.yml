@@ -56,13 +56,24 @@ kramdown:
   auto_ids: true
   toc_levels: 1..6
 plugins:
-  - jekyll-paginate
+  - jekyll-paginate-v2
   - jekyll-feed
 feed: # https://github.com/jekyll/jekyll-feed 的确好用，简单配置，可以完全替代原有的裸写的feed.xml  atom可以认为是rss3.0 比原有的 <rss 要好一点
   path: /feed.atom
   posts_limit: 10000
-paginate: 5
+pagination:
+  enabled: true
+  per_page: 5
+  permalink: "/page/:num/"
+  first_page_url: "/"
+  title: ":title - page :num"
+  sort_field: "date"
+  sort_reverse: true
 excerpt_separator: <!--more-->
+exclude:
+  - vendor
+  - venv
+  - node_modules
 
 
 ### Site setting:
@@ -92,6 +103,7 @@ locales:
     ReadMore: "Continue Reading→"
     RunningPage: 'Running Page'
     List: 'My List'
+    Travel: 'Travel'
     TableOfContents: 'Table of Contents'
   cn:
     Aboutme: "关于我"
@@ -114,6 +126,7 @@ locales:
     ReadMore: "继续阅读→"
     RunningPage: '跑步记录'
     List: '我的清单'
+    Travel: '旅行'
     TableOfContents: '文章导航'
   jp:
     Aboutme: "著者"
@@ -136,6 +149,7 @@ locales:
     ReadMore: "Continue Reading→"
     RunningPage: 'Running Page'
     List: 'My List'
+    Travel: 'Travel'
     TableOfContents: '目次'
   pl:
     Aboutme: "O mnie"
@@ -158,6 +172,7 @@ locales:
     ReadMore: "Continue Reading→"
     RunningPage: 'Running Page'
     List: 'My List'
+    Travel: 'Travel'
     TableOfContents: 'Spis treści'
   kr:
     Aboutme: "저자 소개"
@@ -180,6 +195,7 @@ locales:
     ReadMore: "Continue Reading→"
     RunningPage: 'Running Page'
     List: 'My List'
+    Travel: 'Travel'
     TableOfContents: '목차'
   ru:
     Aboutme: "Обо мне" # = 'About me'
@@ -202,6 +218,7 @@ locales:
     ReadMore: "Continue Reading→"
     RunningPage: 'Running Page'
     List: 'My List'
+    Travel: 'Travel'
     TableOfContents: 'Содержание'
   tr:
     Aboutme: "Hakkımda"
@@ -224,6 +241,7 @@ locales:
     ReadMore: "Continue Reading→"
     RunningPage: 'Running Page'
     List: 'My List'
+    Travel: 'Travel'
     TableOfContents: 'İçindekiler'
   id:
     Aboutme: "Tentang Saya"
@@ -246,4 +264,5 @@ locales:
     ReadMore: "Continue Reading→"
     RunningPage: 'Running Page'
     List: 'My List'
+    Travel: 'Travel'
     TableOfContents: 'Daftar Isi'

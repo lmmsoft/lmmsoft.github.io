@@ -1,6 +1,12 @@
 _site
 .sass-cache
 .jekyll-metadata
+.jekyll-cache
 *.DS_Store
 .idea
 CLAUDE.local.md
+.bundle/
+vendor/
+vendor/bundle/
+venv/
+node_modules/
