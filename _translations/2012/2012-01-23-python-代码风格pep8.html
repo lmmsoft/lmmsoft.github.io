@@ -1,0 +1,111 @@
+---
+title: "Python Coding Style — PEP 8"
+categories:
+- 挨踢生涯
+tags: []
+published: true
+comments: true
+layout: post
+lang: en
+locale: en
+translation_of: '_posts/2012/2012-01-23-python-代码风格pep8.html'
+---
+<p>I've been learning Python lately and came across the PEP 8 style guide. Here's a repost of a Chinese introduction I thought was very good.</p>
+
+<p>Official documentation <a href="http://www.python.org/dev/peps/pep-0008/">http://www.python.org/dev/peps/pep-0008/</a></p>
+
+<p> </p>
+
+<p>Reposted from <a href="http://www.blogjava.net/lincode/archive/2011/02/02/343859.html">http://www.blogjava.net/lincode/archive/2011/02/02/343859.html</a></p>
+
+<p><strong><strong>1 Variables</strong>
+</strong>
+<strong>Constants</strong> — Uppercase with underscores</p>
+<pre><code>USER_CONSTANT</code></pre>
+<p>Use uppercase letters and underscores for global variables that won't change.
+<strong>Private variables</strong> — Lowercase with one leading underscore</p>
+<pre><code>_private_value</code></pre>
+<p>Python has no truly private variables. For a variable you want to protect, use lowercase with a single leading underscore. This is simply a convention among programmers, a warning that the variable is private and other classes should leave it alone. In practice other classes can still access it.
+<!--more-->
+<strong>Built-in variables</strong> — Lowercase with two leading and two trailing underscores</p>
+<pre><code>__class__</code></pre>
+<p>Two leading underscores cause the interpreter to rename variables. This helps avoid conflicts between built-in variables and other variables. Steer well clear of this style for user-defined variables to avoid confusion.</p>
+
+<p><strong><strong>2 Functions and methods
+</strong></strong>
+Generally use lowercase with underscores. Some older libraries use mixed case, with the first word lowercase and only the first letter of each subsequent word capitalized. Lowercase with underscores is now standard.</p>
+
+<p><strong>Private methods</strong> — Lowercase with one leading underscore</p>
+<pre><code>def _secrete(self):
+    print "don't test me."</code></pre>
+<p>As with private variables, this doesn't actually enforce private access. Bear in mind that ordinary functions shouldn't use two leading underscores either. Two leading underscores trigger Python's name mangling. We'll get to special functions shortly.</p>
+
+<p><strong>Special methods</strong> — Lowercase with two leading and two trailing underscores</p>
+<pre><code>def __add__(self, other):
+    return int.__add__(other)</code></pre>
+<p>Reserve this style for special functions, such as those that overload operators.</p>
+
+<p><strong>Function parameters</strong> — Lowercase with underscores, no spaces around the equals sign for default values</p>
+<pre><code>def connect(self, user=None):
+    self._user = user</code></pre>
+<strong>3 Classes</strong></p>
+
+<p>Always use CamelCase for class names, capitalizing the first letter of every word and leaving the rest lowercase. Class names should be concise and precise enough to tell you what the class does. A common approach is to append a suffix describing its type or properties, as in these examples.<br />
+SQLEngine<br />
+MimeTypes</p>
+
+<p>For base classes you can use the prefix Base or Abstract.<br />
+BaseCookie<br />
+AbstractGroup
+<pre><code>class UserProfile(object):
+    def __init__(self, profile):
+        return self._profile = profile
+
+    def profile(self):
+        return self._profile</code></pre>
+<strong>4 Modules and packages</strong></p>
+
+<p>Apart from the special module __init__, module names use lowercase letters without underscores.<br />
+Modules implementing a protocol generally take the suffix lib, for example<br />
+import smtplib
+<pre><code>import os
+import sys</code></pre>
+<strong>5 Parameters
+</strong>
+5.1 Don't use assertions for static type checking<br />
+Assertions can check parameters, but avoid using them just to check static types. Python is dynamically typed and static type checking goes against its design philosophy. Use assertions to prevent meaningless calls to a function.</p>
+
+<p>5.2 Don't overuse *args and **kwargs<br />
+The *args and **kwargs parameters can undermine a function's robustness. They obscure its signature and often lead to little argument parsers cropping up where they don't belong.</p>
+
+<p><strong>6 Other points
+</strong>
+6.1 Prefix Boolean names with has or is</p>
+<pre><code>is_connect = True
+has_member = False</code></pre>
+<p>6.2 Give sequences plural names</p>
+<pre><code>members = ['user_1', 'user_2']</code></pre>
+<p>6.3 Give dictionaries explicit names</p>
+<pre><code>person_address = {'user_1':'10 road WD', 'user_2' : '20 street huafu'}</code></pre>
+<p>6.4 Avoid generic names<br />
+Avoid names like list, dict, sequence and element.</p>
+
+<p>6.5 Avoid existing names<br />
+Avoid names already used by the system such as os and sys.</p>
+
+<p><strong>7 Some numbers</strong>
+Line length. PEP 8 specifies <strong>79 columns</strong>, which is a little strict. Adapt to your circumstances. For instance, stay within the width of your editor in full screen so you can read code comfortably without scrolling horizontally.</p>
+
+<p>Keep each function within <strong>30 lines</strong> of code so the entire function fits on one screen without vertical scrolling.<br />
+Keep each class within <strong>200 lines</strong> of code and no more than <strong>10</strong> methods.<br />
+Keep each module within <strong>500 lines</strong>。</p>
+
+<p><strong>8 Validation script</strong></p>
+
+<p>Install the pep8 script to check whether your coding style follows PEP 8.</p>
+
+<p>&gt;&gt;easy_install pep8</p>
+
+<p>&gt;&gt;pep8 -r --ignoire E501 Test.py</p>
+
+<p>This command reports repeated errors and ignores error 501 (lines longer than 79 characters).</p>

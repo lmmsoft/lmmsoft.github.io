@@ -38,9 +38,9 @@ module BilingualBlog
       %w[categories tags].each do |taxonomy|
         groups = Hash.new { |hash, key| hash[key] = [] }
         translations.reverse.each do |post|
-          Array(post.data[taxonomy]).each { |label| groups[label] << post }
+          Array(post.data[taxonomy]).each { |label| groups[label.to_s] << post }
         end
-        site.config["english_#{taxonomy}"] = groups.sort.to_h
+        site.config["english_#{taxonomy}"] = groups.sort_by { |label, _| label.downcase }.to_h
       end
       site.config['translation_urls'] = paired.transform_values { |post| post.data['permalink'] }
         .transform_keys { |key| originals.fetch(key).url }

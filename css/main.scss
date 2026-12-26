@@ -35,3 +35,26 @@
         outline-offset: 2px;
     }
 }
+
+// Long URLs and identifiers in technical articles must fit small screens.
+.post, .sidebar-module {
+    overflow-wrap: anywhere;
+}
+
+.post-content table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+@media (max-width: 600px) {
+    .site-title {
+        font-size: 32px;
+        line-height: 1.15;
+    }
+
+    .language-switch {
+        justify-content: center;
+        margin-top: 0;
+    }
+}
