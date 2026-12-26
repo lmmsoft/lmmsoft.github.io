@@ -1,0 +1,22 @@
+{% include i18n.html %}
+
+
+<ul class="tags-box">
+{% if language_posts != empty %}
+{% for tag in language_tags %}
+<a href="#{{ tag[0] }}" title="{{ tag[0] | taxonomy_label: current_lang | escape }}" rel="{{ tag[1].size }}">{{ tag[0] | taxonomy_label: current_lang }}<span class="size"> {{ tag[1].size }}</span></a>
+{% endfor %}
+</ul>
+
+<ul class="tags-box">
+{% for tag in language_tags %}
+<li  id="{{ tag[0] }}">{{ tag[0] | taxonomy_label: current_lang }}</li>
+{% for post in tag[1] %}
+<time datetime="{{ post.date | date:"%Y-%m-%d" }}">{{ post.date | date:"%Y-%m-%d" }}</time> &raquo;
+<a href="{{ site.baseurl }}{{ post.url }}" title="{{ post.title | escape }}">{{ post.title | escape }}</a><br />
+{% endfor %}
+{% endfor %}
+{% else %}
+<span>No posts</span>
+{% endif %}
+</ul>

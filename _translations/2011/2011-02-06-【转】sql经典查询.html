@@ -1,0 +1,262 @@
+---
+title: "[Repost] Classic SQL Queries"
+date: 2011-02-06 13:01:00
+published: false
+comments: true
+moveForm: cnblogs
+guid: http://www.cnblogs.com/un_estate/archive/2011/02/06/1949456.html
+layout: post
+lang: en
+locale: en
+translation_of: '_posts/2011/2011-02-06-【转】sql经典查询.html'
+---
+
+<p style="text-indent: 2em;">The following exercises will quickly get you familiar with SQL query syntax and the essentials of writing queries. Pay close attention to the key ideas and steps, and learn to break the process down yourself.</p>
+<p style="text-indent: 2em;">I. Single-table queries</p>
+<p style="text-indent: 2em;">1. Query the student information table for all basic details of Zhang San.</p>
+<p style="text-indent: 2em;">Select *</p>
+<p style="text-indent: 2em;">from A_studentinfo</p>
+<p style="text-indent: 2em;">where sname='张三'</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">2. Get the basic details of Zhang San and Li Si from the student information table.</p>
+<p style="text-indent: 2em;">Select *</p>
+<p style="text-indent: 2em;">from A_studentinfo</p>
+<p style="text-indent: 2em;">where sname='张三'</p>
+<p style="text-indent: 2em;">or sname='李四'</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">3. Find basic details for students surnamed Zhang in the student information table.</p>
+<p style="text-indent: 2em;">Select *</p>
+<p style="text-indent: 2em;">from A_studentinfo</p>
+<p style="text-indent: 2em;">where sname like '张%'</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">4. Find basic details for students whose names contain the character 四 (Si).</p>
+<p style="text-indent: 2em;">Select *</p>
+<p style="text-indent: 2em;">from A_studentinfo</p>
+<p style="text-indent: 2em;">where sname like '%四%'</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">5. Retrieve all details for students with three-character names beginning with 李 (Li) and ending with 强 (Qiang).</p>
+<p style="text-indent: 2em;">select *</p>
+<p style="text-indent: 2em;">from A_studentinfo</p>
+<p style="text-indent: 2em;">where sname like '李_强'</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">6. Look up basic details for students surnamed Zhang or Li.</p>
+<p style="text-indent: 2em;">Select *</p>
+<p style="text-indent: 2em;">from A_studentinfo</p>
+<p style="text-indent: 2em;">where sname like '张%'</p>
+<p style="text-indent: 2em;">or sname like '李%'</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">7. Find students surnamed Zhang whose home province is Beijing.</p>
+<p style="text-indent: 2em;">Select *</p>
+<p style="text-indent: 2em;">from A_studentinfo</p>
+<p style="text-indent: 2em;">where sname like '张%'</p>
+<p style="text-indent: 2em;">and province='北京'</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">8. Retrieve students whose home province is Beijing, Xinjiang, Shandong or Shanghai.</p>
+<p style="text-indent: 2em;">Select *</p>
+<p style="text-indent: 2em;">from A_studentinfo</p>
+<p style="text-indent: 2em;">where province in ('北京','上海','新疆','山东')</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">9. Find students surnamed Zhang from outside Beijing.</p>
+<p style="text-indent: 2em;">Select *</p>
+<p style="text-indent: 2em;">from A_studentinfo</p>
+<p style="text-indent: 2em;">where sname like '张%'</p>
+<p style="text-indent: 2em;">and province !='北京'</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">10. Retrieve all student information, sorting first by sex, then by home province within each sex, then by class within each province.</p>
+<p style="text-indent: 2em;">select *</p>
+<p style="text-indent: 2em;">from A_studentinfo</p>
+<p style="text-indent: 2em;">order by sex,province,class</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">11. Find the distinct provinces the current students come from.</p>
+<p style="text-indent: 2em;">select distinct province as home_province</p>
+<p style="text-indent: 2em;">from A_studentinfo</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">12. From the course enrollment table, retrieve student ID, course ID and score for records with no score entered.</p>
+<p style="text-indent: 2em;">Select *</p>
+<p style="text-indent: 2em;">from A_studentcourse</p>
+<p style="text-indent: 2em;">where score is null</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">13. Retrieve all enrollment records with scores entered and order them from highest to lowest score.</p>
+<p style="text-indent: 2em;">Select *</p>
+<p style="text-indent: 2em;">from A_studentcourse</p>
+<p style="text-indent: 2em;">where score is not null</p>
+<p style="text-indent: 2em;">order by score desc</p>
+<p style="text-indent: 2em;">&nbsp;&nbsp;</p>
+<p style="text-indent: 2em;">II. Aggregate functions</p>
+<p style="text-indent: 2em;">1. Count all students in the student information table.</p>
+<p style="text-indent: 2em;">Select count (*) as student_count</p>
+<p style="text-indent: 2em;">from A_studentinfo</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">2. Count students older than 20.</p>
+<p style="text-indent: 2em;">Select count(*)&nbsp;as student_count</p>
+<p style="text-indent: 2em;">from A_studentinfo</p>
+<p style="text-indent: 2em;">where (2008-yearofbirth)&gt;20</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">3. Count students who enrolled between 1980 and 1982.</p>
+<p style="text-indent: 2em;">select count(*) as student_count</p>
+<p style="text-indent: 2em;">from A_studentinfo</p>
+<p style="text-indent: 2em;">where enrollment between '1998-01-01' and '2003-12-30'</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">Compare the following query. What's different and why?</p>
+<p style="text-indent: 2em;">select count(*) as student_count</p>
+<p style="text-indent: 2em;">from A_studentinfo</p>
+<p style="text-indent: 2em;">where enrollment between '1998' and '2003'</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">4. Use the course enrollment table to calculate the average score for student S001.</p>
+<p style="text-indent: 2em;">Select&nbsp;avg(score)&nbsp;as average_score</p>
+<p style="text-indent: 2em;">from A_studentcourse</p>
+<p style="text-indent: 2em;">where sno='S001'</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">5. Calculate the total score for student S001.</p>
+<p style="text-indent: 2em;">select&nbsp;sum(score)&nbsp;as total_score</p>
+<p style="text-indent: 2em;">from A_studentcourse</p>
+<p style="text-indent: 2em;">where sno ='S001'</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">6. Find the highest score in course C001.</p>
+<p style="text-indent: 2em;">select max(score)&nbsp;as highest_score</p>
+<p style="text-indent: 2em;">from A_studentcourse</p>
+<p style="text-indent: 2em;">where cno='C001'</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">7. Find the oldest student's age in the student information table.</p>
+<p style="text-indent: 2em;">select&nbsp;2008-min(yearofbirth) as maximum_age</p>
+<p style="text-indent: 2em;">from&nbsp;A_studentinfo</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">III. Grouped queries</p>
+<p style="text-indent: 2em;">1. Count the students enrolled in each course using the enrollment table.</p>
+<p style="text-indent: 2em;">select cno,count(*)&nbsp;as student_count</p>
+<p style="text-indent: 2em;">from A_studentcourse</p>
+<p style="text-indent: 2em;">group by cno</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">2. Calculate each student's total score.</p>
+<p style="text-indent: 2em;">select sno,sum(score) as total_score</p>
+<p style="text-indent: 2em;">from A_studentcourse</p>
+<p style="text-indent: 2em;">group by sno</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">3. Use the student information table to count students by sex within each class and order the results by class.</p>
+<p style="text-indent: 2em;">select class as class_id,sex as student_sex, count(*) as student_count</p>
+<p style="text-indent: 2em;">from A_studentinfo</p>
+<p style="text-indent: 2em;">group by class,sex</p>
+<p style="text-indent: 2em;">order by class</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">4. Calculate each course's average score and sort in descending order by average.</p>
+<p style="text-indent: 2em;">Select cno,avg(score) as average_score</p>
+<p style="text-indent: 2em;">from A_studentcourse</p>
+<p style="text-indent: 2em;">group by cno</p>
+<p style="text-indent: 2em;">order by avg(score) desc</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">5. Show the IDs of students who failed two or more courses.</p>
+<p style="text-indent: 2em;">Select&nbsp;sno as failing_student_id</p>
+<p style="text-indent: 2em;">from A_studentcourse</p>
+<p style="text-indent: 2em;">where score&lt;60</p>
+<p style="text-indent: 2em;">group by sno</p>
+<p style="text-indent: 2em;">having count(*)&gt;1</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">6. Find the oldest student's age in each class.</p>
+<p style="text-indent: 2em;">select class as class_id, 2008-min(yearofbirth) as maximum_age</p>
+<p style="text-indent: 2em;">from A_studentinfo</p>
+<p style="text-indent: 2em;">group by class</p>
+<p style="text-indent: 2em;">&nbsp;&nbsp;</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">IV. Nested queries</p>
+<p style="text-indent: 2em;">1. Use a subquery to find the total score of all students taking Advanced Mathematics.</p>
+<p style="text-indent: 2em;">select sum(score) as advanced_math_total</p>
+<p style="text-indent: 2em;">from A_studentcourse</p>
+<p style="text-indent: 2em;">where cno =</p>
+<p style="text-indent: 2em;">&nbsp;&nbsp;(</p>
+<p style="text-indent: 2em;">&nbsp;&nbsp;&nbsp;&nbsp;select cno</p>
+<p style="text-indent: 2em;">&nbsp;&nbsp;&nbsp;&nbsp;from A_courseinfo</p>
+<p style="text-indent: 2em;">&nbsp;&nbsp;&nbsp;&nbsp;where subject='高等数学'</p>
+<p style="text-indent: 2em;">&nbsp;&nbsp;)</p>
+<p style="text-indent: 2em;">&nbsp;&nbsp;</p>
+<p style="text-indent: 2em;">&nbsp;&nbsp;</p>
+<p style="text-indent: 2em;">2. Use a subquery on the enrollment table to display the course ID and score corresponding to student S001's highest mark across all subjects.</p>
+<p style="text-indent: 2em;">select score,cno</p>
+<p style="text-indent: 2em;">from A_studentcourse</p>
+<p style="text-indent: 2em;">where sno='S001'</p>
+<p style="text-indent: 2em;">and score =</p>
+<p style="text-indent: 2em;">&nbsp;&nbsp;(</p>
+<p style="text-indent: 2em;">&nbsp;&nbsp;&nbsp;select max(score)</p>
+<p style="text-indent: 2em;">&nbsp;&nbsp;&nbsp;from A_studentcourse</p>
+<p style="text-indent: 2em;">&nbsp;&nbsp;&nbsp;where sno ='S001'</p>
+<p style="text-indent: 2em;">&nbsp;&nbsp;)</p>
+<p style="text-indent: 2em;">Think about what the query will return if this student has two courses tied at a top score of 100.</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">3. Use a subquery to find the sum of scores for all students in Class 2 taking Database<a></a> Technology.</p>
+<p style="text-indent: 2em;">select&nbsp;sum(score) as database_technology_total</p>
+<p style="text-indent: 2em;">from A_studentcourse</p>
+<p style="text-indent: 2em;">where cno =</p>
+<p style="text-indent: 2em;">&nbsp;(</p>
+<p style="text-indent: 2em;">&nbsp;&nbsp;&nbsp;select cno</p>
+<p style="text-indent: 2em;">&nbsp;&nbsp;&nbsp;from A_courseinfo</p>
+<p style="text-indent: 2em;">&nbsp;&nbsp;&nbsp;where subject='数据库技术')</p>
+<p style="text-indent: 2em;">and sno in</p>
+<p style="text-indent: 2em;">&nbsp;(</p>
+<p style="text-indent: 2em;">&nbsp;&nbsp;&nbsp;select sno</p>
+<p style="text-indent: 2em;">&nbsp;&nbsp;&nbsp;from A_studentinfo</p>
+<p style="text-indent: 2em;">&nbsp;&nbsp;&nbsp;where class='2'</p>
+<p style="text-indent: 2em;">&nbsp;)</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">4. Use a subquery to find Zhang San's score in Test<a></a> Management in Class 3.</p>
+<p style="text-indent: 2em;">select score</p>
+<p style="text-indent: 2em;">from A_studentcourse</p>
+<p style="text-indent: 2em;">where cno=</p>
+<p style="text-indent: 2em;">&nbsp;(</p>
+<p style="text-indent: 2em;">&nbsp;&nbsp;&nbsp;select cno</p>
+<p style="text-indent: 2em;">&nbsp;&nbsp;&nbsp;from A_courseinfo</p>
+<p style="text-indent: 2em;">&nbsp;&nbsp;&nbsp;where subject='测试管理'</p>
+<p style="text-indent: 2em;">&nbsp;)</p>
+<p style="text-indent: 2em;">and sno in</p>
+<p style="text-indent: 2em;">&nbsp;(</p>
+<p style="text-indent: 2em;">&nbsp;&nbsp;&nbsp;select sno</p>
+<p style="text-indent: 2em;">&nbsp;&nbsp;&nbsp;from A_studentinfo</p>
+<p style="text-indent: 2em;">&nbsp;&nbsp;&nbsp;where class='3'</p>
+<p style="text-indent: 2em;">&nbsp;&nbsp;&nbsp;and sname='张三'</p>
+<p style="text-indent: 2em;">&nbsp;)</p>
+<p style="text-indent: 2em;">&nbsp;&nbsp;</p>
+<p style="text-indent: 2em;">&nbsp;&nbsp;</p>
+<p style="text-indent: 2em;">V. Join queries</p>
+<p style="text-indent: 2em;">1. Find Zhang San's exam results in every subject. Display name, course ID and score.</p>
+<p style="text-indent: 2em;">select sname as student_name,cno as course_id,score as exam_score</p>
+<p style="text-indent: 2em;">from A_studentinfo,A_studentcourse</p>
+<p style="text-indent: 2em;">where A_studentinfo.sno=A_studentcourse.sno</p>
+<p style="text-indent: 2em;">and sname='张三'</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">2. Find which of Zhang San's courses have no recorded exam score. Display name, course ID and score.</p>
+<p style="text-indent: 2em;">select sname as student_name,cno as course_id,score as exam_score</p>
+<p style="text-indent: 2em;">from A_studentinfo,A_studentcourse</p>
+<p style="text-indent: 2em;">where A_studentinfo.sno=A_studentcourse.sno</p>
+<p style="text-indent: 2em;">and sname='张三'</p>
+<p style="text-indent: 2em;">and score is null</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">3. Find Zhang San's marks for each course. Display name, course name and score.</p>
+<p style="text-indent: 2em;">select sname as student_name,subject as course_name,score as exam_score</p>
+<p style="text-indent: 2em;">from&nbsp;A_studentinfo,A_courseinfo,A_studentcourse</p>
+<p style="text-indent: 2em;">where A_studentcourse.sno=A_studentinfo.sno</p>
+<p style="text-indent: 2em;">and&nbsp;&nbsp;A_studentcourse.cno=A_courseinfo.cno</p>
+<p style="text-indent: 2em;">and&nbsp;&nbsp;A_studentinfo.sname='张三'</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">4. Find the Test Management score for Zhang San in Class 3. Display name and score.</p>
+<p style="text-indent: 2em;">select sname as student_name,score as exam_score</p>
+<p style="text-indent: 2em;">from&nbsp;A_studentcourse,A_courseinfo,A_studentinfo</p>
+<p style="text-indent: 2em;">where A_studentcourse.cno=A_courseinfo.cno</p>
+<p style="text-indent: 2em;">and&nbsp;&nbsp;A_studentcourse.sno=A_studentinfo.sno</p>
+<p style="text-indent: 2em;">and subject='测试管理'</p>
+<p style="text-indent: 2em;">and class='3'</p>
+<p style="text-indent: 2em;">and sname='张三'</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">&nbsp;</p>
+<p style="text-indent: 2em;">5. Find the average exam score across subjects for male students in each class who enrolled before 2000.</p>
+<p style="text-indent: 2em;">select class as class_id,avg(score) as male_average_score</p>
+<p style="text-indent: 2em;">from&nbsp;A_studentcourse,A_courseinfo,A_studentinfo</p>
+<p style="text-indent: 2em;">where A_studentcourse.cno=A_courseinfo.cno</p>
+<p style="text-indent: 2em;">and&nbsp;&nbsp;</p>

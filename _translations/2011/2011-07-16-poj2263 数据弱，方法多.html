@@ -1,0 +1,13 @@
+---
+title: "POJ 2263 — Weak Tests, Lots of Solutions"
+date: 2011-07-16 08:10:00 +0800
+published: true
+comments: true
+category: acm比赛
+moveForm: baidu_qing
+layout: post
+lang: en
+locale: en
+translation_of: '_posts/2011/2011-07-16-poj2263 数据弱，方法多.html'
+---
+<div> <p><a rel="nofollow" href="http://poj.org/problem?id=2263"  >http://poj.org/problem?id=2263</a></p><p>The problem is simple:</p><p>Find a path between two given vertices in an undirected graph that maximizes the length of its shortest edge. Print that maximum.</p><p>&nbsp;</p><p>The test data is ridiculously weak.</p><p>&nbsp;</p><p>Some ideas:</p><p>1. BFS timed out. Switching to DP works, or you can just use Floyd.</p><p>2. DFS with the shortest edge so far as part of the state. (The tests are so weak it took 24 ms.)</p><p>3dijkstra</p><p>4. Binary search for the maximum edge length,</p><p>5. Sort edges by decreasing length and use a disjoint-set union. When the source and destination first belong to the same set, the current edge length is the largest possible minimum.</p><p>6. Some people used network flow. I don’t know how.</p><p>&nbsp;</p><p>The tests are so weak it’s almost impossible to tell which method works best. Binary search seems a little slower.</p><p>&nbsp;</p><p>Even weak problems have their charms. Look at all the different ideas they bring out!</p><p></p> </div>

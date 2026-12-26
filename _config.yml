@@ -6,7 +6,7 @@ email: lmm333@126.com
 description: "Mingming's blog" # You can edit this line in _config.yml. It will appear in your document head meta and in your feed.xml site description
 keywords: "Jekyll, blog, lmm333"
 baseurl: "" # the subpath of your site, e.g. /blog/
-url: "https://lmmsoft.github.io/" # the base hostname & protocol for your site
+url: "https://lmmsoft.github.io" # the base hostname & protocol for your site
 locale: en_US
 
 
@@ -28,18 +28,22 @@ Blogroll:
     href: https://www.byvoid.com/
     title: Byvoid's blog
     description: "环球旅行，语言学，程序员"
+    description_en: "World travel, linguistics and programming"
   - name: Bojie Li
     href: https://ring0.me/
     title: Bojie Li's blog
     description: "华为天才少年，计算机网络大拿，OI，数学竞赛"
+    description_en: "Huawei’s Top Minds program, networking, informatics and math olympiads"
   - name: Light Cube
     href: https://github.red/
     title: E99p1ant's blog
     description: "信息安全蒟蒟"
+    description_en: "An information security enthusiast"
   - name: skykens
     href: https://skykens.github.io/
     title: 现役程序员skykens的博客
     description: "程序员, 游戏, DevOps"
+    description_en: "Programming, games and DevOps"
 
 # 导航栏的外链
 header_link:
@@ -74,6 +78,7 @@ exclude:
   - vendor
   - venv
   - node_modules
+  - scripts/check_translations.rb
 
 
 ### Site setting:
@@ -266,3 +271,29 @@ locales:
     List: 'My List'
     Travel: 'Travel'
     TableOfContents: 'Daftar Isi'
+
+# English translations live separately from the original posts.
+collections:
+  translations:
+    output: true
+    permalink: /en/:path/
+defaults:
+  - scope:
+      path: ""
+    values:
+      lang: zh-CN
+      locale: cn
+  - scope:
+      path: ""
+      type: translations
+    values:
+      lang: en
+      locale: en
+      layout: post
+  - scope:
+      path: en
+    values:
+      lang: en
+      locale: en
+english_title: "Mingming's Growth Notes"
+english_aboutme: "Hi, I'm Mingming, a software engineer working on developer productivity, engineering efficiency, DevOps and CI/CD. Outside work, I enjoy triathlon, trail running and diving."

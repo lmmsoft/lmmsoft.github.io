@@ -1,0 +1,115 @@
+---
+title: "Talk by Prof. Heather Zheng on Network Design for Big Data"
+categories:
+- 学习笔记
+tags: []
+published: true
+comments: true
+layout: post
+lang: en
+locale: en
+translation_of: '_posts/2012/2012-12-06-talk-given-by-prof-heather-zheng-network-design-for-big-data.html'
+---
+<p>There are loads of talks and seminars at MSRA. I've attended quite a few but hardly ever put my notes in order afterward. All gone to waste T_T</p>
+
+<p><p>I'll try to write them up each time from now on to help things stick. My notes are pretty rough though. I'm the only one who can make sense of them~
+<!--more--></p></p>
+
+<p>———————— Here comes a divider ————————</p>
+
+<p><strong>Talk:</strong> Network Design for Big-Data<br />
+<strong>Speaker:</strong> Prof. Heather Zheng, U. C. Santa Barbara.<br />
+<strong>Time:</strong> 11:00AM, December 6, Thursday<br />
+<strong>Venue:</strong> Demo Room (14366, 14F)<br />
+The talk had two parts. First, using flexible wireless links for data center communications. Second, scalable social network analysis.</p>
+
+<p><h1>Part1.Network Design for Big-Data</h1></p>
+
+<p><h2>traffic hotspots</h2></p>
+
+<p><ol>
+<li>unpredictable</li>
+<li>double fee</li>
+</ol></p>
+
+<p><h2>Wireless links-flexible</h2></p>
+
+<p><h2>challenge #1 Link Blockage</h2></p>
+
+<p>3D beamforming, illustrated here.</p>
+
+<p><ol>
+<li>Bounce the signal off a reflector on the ceiling.</li>
+<li>An absorber below the receiver soaks up the signal to prevent further reflection.</li>
+</ol></p>
+
+<p><h2>challenge #2 Interference Footprint</h2></p>
+
+<p><h2>challenge #3 Robustness ti Alignment Error</h2></p>
+
+<p>concurrency</p>
+
+<p><h2>Takeaway</h2></p>
+
+<p>I know very little about wireless sensor networks so I missed a lot of the details, but I did get the idea of bouncing signals off the ceiling. Very clever~</p>
+
+<p>———————— Here comes a divider ————————</p>
+
+<p><h1>Part2.enable scalable graph processing for today’s massive online social networks</h1></p>
+
+<p><h2>distance ranked social</h2></p>
+
+<p>rank search result based on social distance</p>
+
+<p><h2>Key Limition Today:Scale</h2></p>
+
+<p><h2>A drastically different alternative</h2></p>
+
+<p><ol>
+<li>O(1) query time</li>
+<li>Parallelize</li>
+</ol></p>
+
+<p>Graph embedding</p>
+
+<p><h1>Approach for Embedding</h1></p>
+
+<p><h3>require:</h3></p>
+
+<p><ol>
+<li>BFS</li>
+<li>converge quickly</li>
+<li>optimize accuracy</li>
+</ol></p>
+
+<p><h1>shortest path search</h1></p>
+
+<p><p>She went through an algorithm too fast for me to catch it T_T<br />
+Rigel at 12 times Sketch Tree</p></p>
+
+<p><h2>Takeaways</h2></p>
+
+<p><p>I didn't follow the actual algorithm, but here's what I picked up.<br />
+1. Preprocessing can give great results in name searches on social networks. Search for Bob, for instance, and you get the Bob you're likely to know. Renren's people search is awful. It can barely sort by friend count.<br />
+1. Social networks take a huge amount of computation. Lots of interesting algorithms to explore~<br />
+1. Building a social network is hard. Renren's R&amp;D capabilities fall short of what it takes to deliver a flawless service.</p></p>
+
+<p>———————— Here comes a divider ————————</p>
+
+<p><h1>Appendix</h1></p>
+
+<p>Abstract:</p>
+
+<p><p>The arrival of big-data applications has created significant challenges to network design.  For example, batched data processing jobs are straining network capacity in data center networks, causing unexpected outages and service downtimes, while social network companies struggle to manage millions of users and billions of user events and queries in real time. In both cases, network architects must find new, novel ways to support traffic/service demands that display complex structure and vary significantly with time.<br />
+In this talk, I will discuss two of our recent works on big-data.</p></p>
+
+<p><ol>
+<li>First, I will talk about challenges in dealing with dynamic traffic hotspots in data centers, and our solution using flexible wireless interconnects to augment wired connections. We propose 3D beamforming 60GHz links that leverage ceiling reflection to overcome key challenges in deploying wireless links, creating parallel wireless links connecting any racks at wired data rates.</li>
+<li>Next, I will discuss our effort to enable scalable graph processing for today’s massive online social networks. We propose graph coordinate systems, a new approach that accurately approximates node distances in constant time by embedding graphs into coordinate spaces. Our design not only provides accurate results for massive graphs (43 million nodes), but also is naturally parallelizable across computer clusters. It answers node-distance queries in 10’s of microsecond, and produces shortest path results up to 18 times faster than prior solutions with similar accuracy.</li>
+<li>Finally, I will conclude with a brief summary of other ongoing projects.</li>
+</ol></p>
+
+<p>Bio:</p>
+
+<p>Haitao (Heather) Zheng is currently an Associate Professor at the Computer Science department, U. C. Santa Barbara. She completed her M.S. and Ph.D. degrees in Electrical and Computer Engineering at Univ. of Maryland, College Park (1998, 1999) and her B. S. degree from Xi’an Jiaotong University (gifted class). She is a recipient of the MIT Technology Review’s TR-35 Award (Young Innovators Under 35) and the World Technology Network Fellow Award. Her work has been covered by media outlets such as New York Times, Boston Globe, MIT Technology Review, and Computer World. Her work on cognitive radios was named as the top-10 Emerging Technologies by MIT Technology Review in 2006.  Her research spans areas of wireless networking, distributed systems, economics, data-intensive computing, and social networks.
+</p>

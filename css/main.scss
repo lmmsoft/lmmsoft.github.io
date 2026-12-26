@@ -13,3 +13,48 @@
 @import url('https://fonts.googleapis.com/css?family=Open+Sans');
 @import url('https://fonts.googleapis.com/css?family=Lato');
 @import url('https://cdn.staticfile.org/font-awesome/4.7.0/css/font-awesome.min.css');
+
+.language-switch {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.75rem;
+    margin: 0.75rem 0;
+    a, span {
+        display: inline-block;
+        padding: 0.4rem 0.65rem;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+    }
+    [aria-current] {
+        color: #fff;
+        background: #337ab7;
+        border-color: #337ab7;
+    }
+    a:focus-visible {
+        outline: 3px solid #337ab7;
+        outline-offset: 2px;
+    }
+}
+
+// Long URLs and identifiers in technical articles must fit small screens.
+.post, .sidebar-module {
+    overflow-wrap: anywhere;
+}
+
+.post-content table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+@media (max-width: 600px) {
+    .site-title {
+        font-size: 32px;
+        line-height: 1.15;
+    }
+
+    .language-switch {
+        justify-content: center;
+        margin-top: 0;
+    }
+}

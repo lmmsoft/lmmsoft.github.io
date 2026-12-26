@@ -1,0 +1,72 @@
+---
+title: "I Fell for an April Fools' Easter Egg"
+categories:
+- 挨踢生涯
+tags: []
+published: true
+comments: true
+layout: post
+lang: en
+locale: en
+translation_of: '_posts/2012/2012-04-01-中了一个愚人彩蛋.html'
+---
+<p>There's a handy Chrome extension for Renren called “You've Been Deleted” that automatically shows you who's unfriended you.</p>
+
+<p>It keeps your friends' details in local storage and checks your current friends list every time you open Renren. If someone's removed you, it sends a notification.
+<!--more-->
+<img src="https://lh3.googleusercontent.com/DMzA-ejsWnQvwOSBQWAn6vmH9F0irt2XVHmWX8S-J78-DxwgXf7UP65L1j9SOXafQKIYaI93=s640-h400-e365" alt="" border="0" /></p>
+
+<p>Just now, right at midnight on April 1, a notification popped up.</p>
+
+<p>“You've been deleted.” I nearly jumped out of my skin.<img src="http://s.xnimg.cn//imgpro/emotions/tie/7.gif?ver=1" alt="I Fell for an April Fools' Easter Egg" border="0" /><img src="http://s.xnimg.cn//imgpro/emotions/tie/7.gif?ver=1" alt="I Fell for an April Fools' Easter Egg" border="0" /><img src="http://s.xnimg.cn//imgpro/emotions/tie/7.gif?ver=1" alt="I Fell for an April Fools' Easter Egg" border="0" />Twelve people, all among my closest female friends!!!</p>
+
+<p>&nbsp;</p>
+
+<p>Then I thought, hang on, they wouldn't unfriend me, would they?</p>
+
+<p>On closer inspection, they were all people I'd marked as favorites. Oh, I bet I've stumbled on an Easter egg…</p>
+
+<p>&nbsp;</p>
+
+<p>I pulled up the source code and found this bit.<img src="http://s.xnimg.cn//imgpro/icons/statusface/16.gif?ver=1" alt="I Fell for an April Fools' Easter Egg" border="0" /><img src="http://s.xnimg.cn//imgpro/icons/statusface/16.gif?ver=1" alt="I Fell for an April Fools' Easter Egg" border="0" /><img src="http://s.xnimg.cn//imgpro/icons/statusface/16.gif?ver=1" alt="I Fell for an April Fools' Easter Egg" border="0" />:
+<pre class="brush:javascript">chrome.extension.sendRequest({call: "getUserId"}, function(response) {
+    var user_id = JSON.parse(response.result)["hostid"];</pre></p>
+
+<p>    if(!localStorage["is_fool_runned"] &amp;&amp; checkDate("2012/4/1")){<br />
+        chrome.extension.sendRequest({call: "getFocusFriends"}, function(response) {<br />
+            var friends = JSON.parse(response.result).candidate;</p>
+
+<p>            notify(friends);</p>
+
+<p>            var friends_div = document.getElementsByClassName("friends")[0];<br />
+            friends_div.onclick = function(){<br />
+                alert("Happy April Fools' Day!");<br />
+                return false;<br />
+            };</p>
+
+<p>            localStorage.is_fool_runned = true;<br />
+        });<br />
+    } else {<br />
+        chrome.extension.sendRequest({call: "getFriends"}, function(response) {<br />
+            var friends = JSON.parse(response.result)["candidate"];<br />
+            getLostFriends(friends, user_id);<br />
+        });<br />
+    }<br />
+});
+&nbsp;</p>
+
+<p>Sure enough, an April Fools' Easter egg. Hehe!<img src="http://s.xnimg.cn//imgpro/emotions/tie/4.gif?ver=1" alt="I Fell for an April Fools' Easter Egg" border="0" /><img src="http://s.xnimg.cn//imgpro/emotions/tie/4.gif?ver=1" alt="I Fell for an April Fools' Easter Egg" border="0" /><img src="http://s.xnimg.cn//imgpro/emotions/tie/4.gif?ver=1" alt="I Fell for an April Fools' Easter Egg" border="0" /></p>
+
+<p>——————————————————————————————————</p>
+
+<p>Then I dug into the version history.</p>
+
+<p>Version 2.0, updated January 24, 2012, had no April Fools' Easter egg.</p>
+
+<p>Version 2.1, updated March 31, 2012, added it.</p>
+
+<p>The developer must be a fun person!<img src="http://s.xnimg.cn//imgpro/icons/statusface/1.gif?ver=1" alt="I Fell for an April Fools' Easter Egg" border="0" /></p>
+
+<p>Give it a try if you're curious.</p>
+
+<p>Extension link — https://chrome.google.com/webstore/detail/kdhigkimclpgjcjbbbnlhndjopmpehoo</p>
