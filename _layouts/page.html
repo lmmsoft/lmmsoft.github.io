@@ -1,17 +1,19 @@
 ---
 layout: default
 ---
+{% include i18n.html %}
+
 <div class="post">
 
   <header class="post-header">
-    <h1 class="post-title">{{ page.title | replace: page.title, site.locales[site.default_locale][page.title] }}</h1>
+    <h1 class="post-title">{{ labels[page.title] | default: page.title }}</h1>
   </header>
 
   <article class="post-content"> 
-    {{ content }}
+    {{ content | translated_links: current_lang }}
   </article>
 
-  <h5><span id="busuanzi_container_page_pv" style='display:none'>本文总阅读量<span id="busuanzi_value_page_pv"></span>次</span></h5>
+  <h5><span id="busuanzi_container_page_pv" style='display:none'>{% if current_lang == 'en' %}Views: {% else %}本文总阅读量{% endif %}<span id="busuanzi_value_page_pv"></span>{% unless current_lang == 'en' %}次{% endunless %}</span></h5>
 
   {% if page.comments %}
   {% include comments.html %}

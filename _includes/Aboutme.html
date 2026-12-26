@@ -1,7 +1,7 @@
 <div class="sidebar-module about">
-  <h4>{{ site.locales[site.default_locale].Aboutme }}</h4>
-  <a href="{{ site.baseurl }}/about/"><img title="{{site.author}}" src="{{site.aboutme_photo}}" alt="{{site.author}}"/></a>
-  <span>{{site.aboutme}}</span>
+  <h4>{{ labels.Aboutme }}</h4>
+  <a href="{{ site.baseurl }}{{ language_prefix }}/about/"><img title="{{site.author}}" src="{{site.aboutme_photo}}" alt="{{site.author}}"/></a>
+  <span>{% if current_lang == 'en' %}{{ site.english_aboutme }}{% else %}{{ site.aboutme }}{% endif %}</span>
   <br />
 
   {% if site.ShowContactInfo == "True" %}
