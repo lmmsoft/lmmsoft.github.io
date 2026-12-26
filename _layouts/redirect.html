@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>文章已迁移</title>
+  <link rel="canonical" href="{{ page.redirect_to | absolute_url | escape }}">
+  <script>
+    const target = new URL(location.href);
+    target.pathname = {{ page.redirect_to | relative_url | jsonify }};
+    location.replace(target.href);
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url={{ page.redirect_to | relative_url | escape }}"></noscript>
+</head>
+<body>
+  <p>文章已迁移，<a href="{{ page.redirect_to | relative_url | escape }}">前往新地址</a>。</p>
+</body>
+</html>

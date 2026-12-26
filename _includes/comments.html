@@ -1,16 +1,27 @@
-<div id="disqus_thread"></div>
-
-<script type="text/javascript">
-{% if site.safe == false %}
-  var disqus_developer = 1;
+{% if site.giscus.enabled %}
+  {% assign giscus_repo = site.giscus.repo | default: '' | strip %}
+  {% assign giscus_repo_id = site.giscus.repo_id | default: '' | strip %}
+  {% assign giscus_category = site.giscus.category | default: '' | strip %}
+  {% assign giscus_category_id = site.giscus.category_id | default: '' | strip %}
+  {% if giscus_repo != '' and giscus_repo_id != '' and giscus_category != '' and giscus_category_id != '' %}
+    <script src="https://giscus.app/client.js"
+            data-repo="{{ giscus_repo | escape }}"
+            data-repo-id="{{ giscus_repo_id | escape }}"
+            data-category="{{ giscus_category | escape }}"
+            data-category-id="{{ giscus_category_id | escape }}"
+            data-mapping="{{ site.giscus.mapping | default: 'pathname' | escape }}"
+            data-strict="1"
+            data-reactions-enabled="1"
+            data-emit-metadata="0"
+            data-input-position="top"
+            data-theme="{{ site.giscus.theme | default: 'light' | escape }}"
+            data-lang="{{ site.giscus.lang | default: 'zh-CN' | escape }}"
+            data-loading="lazy"
+            crossorigin="anonymous"
+            async>
+    </script>
+    <noscript>{% if site.default_locale == 'cn' %}请启用 JavaScript 查看评论。{% else %}Please enable JavaScript to view comments.{% endif %}</noscript>
+  {% else %}
+    <p>{% if site.default_locale == 'cn' %}评论系统正在迁移，暂不可用。{% else %}Comments are temporarily unavailable during migration.{% endif %}</p>
+  {% endif %}
 {% endif %}
-var disqus_shortname ='{{ site.disqus_shortname }}';
-/* * * DON'T EDIT BELOW THIS LINE * * */
-(function() {
-  var dsq = document.createElement('script'); dsq.type = 'text/javascript'; dsq.async = true;
-  dsq.src = 'https://' + disqus_shortname + '.disqus.com/embed.js';
-  (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(dsq);
-})();
-</script>
-
-<noscript>Please enable JavaScript to view the <a href="http://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>

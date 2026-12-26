@@ -54,7 +54,7 @@
 - PR 需概述意图、列出执行的命令（如 `jekyll build`）、必要时附截图（UI 变更）。
 
 ## 工具与集成
-- 分析：Google Analytics 4、Plausible.io、不蒜子；评论：Disqus；订阅：jekyll-feed。
+- 分析：Google Analytics 4、Plausible.io、不蒜子；评论：Giscus（GitHub Discussions）；订阅：jekyll-feed。
 - Gemini CLI 通过 `.gemini/settings.json` 指定本文件为上下文（已在仓库内配置）：
   ```json
   { "contextFileName": "AGENTS.md" }
